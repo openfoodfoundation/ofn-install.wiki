@@ -10,7 +10,7 @@
 
 **Deployment**
 
-**Hosting services**
+**Supporting services**
 
 * [[File storage]]
 * [[Backups]]
