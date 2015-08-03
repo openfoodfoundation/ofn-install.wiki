@@ -12,6 +12,7 @@
 
 **Hosting services**
 
+* [[File storage]]
 * [[Backups]]
 * [[Server monitoring]]
 * [[Issue reporting]]
