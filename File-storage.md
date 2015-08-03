@@ -16,7 +16,7 @@ For each user:
 * Select **Policy Generator**.
 * Choose **AWS S3** in AWS Service.
 * Select **All actions** in Actions.
-* Enter arn:aws:s3:::ofn-uk-staging (or production) in ARN field.
+* Enter `arn:aws:s3:::ofn-uk-staging` (modify as needed for production) in ARN field.
 * Click **Add statement**.
 * Click **Next step** and then save.
 
@@ -26,7 +26,7 @@ For each server:
 
 * Go back to the Console homepage (click cube top left).
 * Click S3 service.
-* Click "Create Bucket".
+* Click **Create Bucket**.
 * Enter a suitable name, e.g. `ofn-uk-staging`.
 * Select a nearby region.
 * Click **Create**.
