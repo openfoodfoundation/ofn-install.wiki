@@ -1,0 +1,1 @@
+Backups are also managed in S3. Do run through the [[file storage]] steps first, particularly the last bit about creating buckets specifically for the backups!
