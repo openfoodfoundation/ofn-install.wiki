@@ -3,22 +3,22 @@ We suggest to use [Amazon S3](http://aws.amazon.com/s3/). Follow these steps to 
 ## Users and policies
 
 * Create an AWS account. This requires a debit/credit card and other account details.
-* Once you have access to the Amazon Web Services console, select **Identity and Access Management**
-* Click **Users** in sidebar.
-* Click **Create new users**.
+* Once you have access to the Amazon Web Services console, select "Identity and Access Management"
+* Click "Users" in sidebar.
+* Click "Create new users".
 * Enter a user for each server, e.g. `ofn-uk-staging`, `ofn-uk-production`.
-* Click **Create users**.
+* Click "Create users".
 
 For each user:
 
 * Open the user page.
 * Expand the Inline Policies section and click the link.
-* Select **Policy Generator**.
-* Choose **AWS S3** in AWS Service.
-* Select **All actions** in Actions.
+* Select "Policy Generator".
+* Choose "AWS S3" in AWS Service.
+* Select "All actions" in Actions.
 * Enter `arn:aws:s3:::ofn-uk-staging` (modify as needed for production) in ARN field.
-* Click **Add statement**.
-* Click **Next step** and then save.
+* Click "Add statement".
+* Click "Next step" and then save.
 
 ## S3 buckets
 
@@ -26,9 +26,9 @@ For each server:
 
 * Go back to the Console homepage (click cube top left).
 * Click S3 service.
-* Click **Create Bucket**.
+* Click "Create Bucket".
 * Enter a suitable name, e.g. `ofn-uk-staging`.
 * Select a nearby region.
-* Click **Create**.
+* Click "Create".
 
 Repeat this again for each server and add `-db-backups` on the end of each bucket name. 
