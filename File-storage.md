@@ -8,6 +8,7 @@ We suggest to use [Amazon S3](http://aws.amazon.com/s3/). Follow these steps to 
 * Click "Create new users".
 * Enter a user for each server, e.g. `ofn-uk-staging`, `ofn-uk-production`.
 * Click "Create users".
+* Click "Download credentials". **Make sure you download and store these!**
 
 For each user:
 
