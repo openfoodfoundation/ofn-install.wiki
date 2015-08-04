@@ -4,7 +4,7 @@
 
 **Provisioning**
 
-* [[Seed files]]
+* [[Seed data]]
 * [[Certificates]]
 * [[Provisioning servers]]
 
