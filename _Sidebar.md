@@ -5,8 +5,6 @@
 * [[Installation]]
 * [[Setup]]
 * [[Provisioning]]
-* [[Seed data]]
-* [[Certificates]]
 
 **Deployment**
 
