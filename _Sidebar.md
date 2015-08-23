@@ -1,16 +1,17 @@
 ### [[Home]]
 
-**Setup**
-
-* [[Installation]]
-
 **Provisioning**
 
+* [[Installation]]
+* [[Setup]]
+* [[Provisioning]]
 * [[Seed data]]
 * [[Certificates]]
-* [[Provisioning servers]]
 
 **Deployment**
+
+* [[Deployment with Ansible]]
+* [[Deployment with Buildkite]]
 
 **Supporting services**
 
