@@ -18,12 +18,6 @@ You will need to set up an instance of [Ubuntu "Precise Pangolin" x64 server](ht
 
 The DigitalOcean Ubuntu precise 64 image is solidly tested, and Amazon Ubuntu precise 64 images have also worked.
 
-### Vagrant
-
-For Vagrant, if you don't already have an Ubuntu Precise 64 box set up, run:
-
-`vagrant box add precise64 https://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-amd64-vagrant-disk1.box`
-
 
 ## Define the inventory
 
