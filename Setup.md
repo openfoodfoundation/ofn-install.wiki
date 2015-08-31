@@ -2,27 +2,30 @@
 
 Clone this project to create a local copy.
 
-## Setup vars.yml file
+## Setup host configuration
 
-The playbooks use values set in the `vars.yml` file to accomplish their tasks. Information includes such things as the specific domain name for your OFN system, the password to the database used by OFN, file names, paths, etc. If you haven't already created a `vars.yml` file, copy the provided `vars.yml.example` to `vars.yml` and fill in your site-specific variables:
+The playbooks use values set in `vars.yml` file(s) to accomplish their tasks. Information includes such things as the specific domain name for your OFN system, the password to the database used by OFN, file names, paths, etc. To support one `ofn_deployment` project being used for multiple servers, each server should have its own set of variables. These files are automatically loaded from the `hosts_vars` directory.
 
-`cp vars.yml.example vars.yml`
+For example, to create a configuration file for the "www.openfoodnetwork.au" server:
 
-Then you must edit the `vars.yml` file and put in the values that are appropriate for your system and set-up.
+* Copy the provided `vars.example.yml` to `host_vars/www.openfoodnetwork.au.yml`:
+
+`cp vars.example.yml host_vars/www.openfoodnetwork.au.yml`
+
+* Edit `host_vars/www.openfoodnetwork.au.yml` with values appropriate for this server.
 
 If you're not familiar with YAML, read more at [the official YAML site.](http://www.yaml.org/). You can validate the syntax of your vars.yml file with the [Online YAML Parser.](http://yaml-online-parser.appspot.com)
 
 
 ## Seed data
 
-If you don't want to use seed (initial) data specific to Australia, you need to provide your own country, state and postcode (a.k.a. suburb or zipcode) files for your location.
+If you don't want to use seed (initial) data specific to Australia, you need to provide your own country, state and suburb (a.k.a. postcode or zipcode) files for your location.
 
 These are the files that are used for seed data:
 
 * `db/default/spree/states.yml`
 * `db/default/spree/countries.yml`
-* `db/seeds.rb`
-* `db/suburb_seeds.rb` - This suburbs data is not currently used but may be again in future. But don't spend too much time on it!
+* `db/suburbs.csv`
 
 Look at the existing files in the `openfoodnetwork` repo for examples of how the files are used.
 
