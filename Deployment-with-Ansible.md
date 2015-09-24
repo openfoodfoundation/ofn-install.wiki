@@ -20,6 +20,7 @@ Make sure that the git repo has the OFN code (e.g. by pushing code to your repo 
 
 to deploy it onto the server(s).
 
+There is a timestamped backup process included in deployment and a rollback version saved each time.
 
 ### Rollback
 
