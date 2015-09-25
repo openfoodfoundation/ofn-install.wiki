@@ -1,15 +1,16 @@
-To use the **ofn_deployment** project, you need to install:
+## Install Ansible
 
-## Ansible
+You need Ansible on your computer to run the playbooks. You don't need to install Ansible on your server.
 
-Install Ansible by following the documentation on [the official Ansible site.]  If you are not already familiar with Ansible, check out the documentation on the site and keep it handy.
+Follow the [official Ansible installation] documentation. It describes the best way to install Ansible on your operating system. There are packages for apt, yum, portage and more.
 
-[the official Ansible site.]: http://docs.ansible.com/intro_installation.html
+Once you have Ansible, run the following commands to install the dependencies of the playbooks.
 
-## Additional Ansible modules
+```sh
+ansible-galaxy install zzet.rbenv,1.3.0
+ansible-galaxy install mortik.nginx-rails,v0.3
+```
 
-You will need to install the following additional Ansible modules before running the OFN provisioning playbooks: `zzet.rbenv` and `mortik.nginx-rails`.  Install by running:
+[[Continue with the Setup of the playbooks.|Setup]]
 
-`ansible-galaxy install zzet.rbenv,1.3.0`
-
-`ansible-galaxy install mortik.nginx-rails,v0.3`
+[official Ansible installation]: http://docs.ansible.com/intro_installation.html
