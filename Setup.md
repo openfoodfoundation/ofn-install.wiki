@@ -1,35 +1,50 @@
-## Clone ofn_deployment
+## Setup of the Ansible Playbooks
 
-Clone this project to create a local copy.
+If you haven't done it already, clone this repository:
+```
+git clone git@github.com:openfoodfoundation/ofn_deployment.git
+```
 
-## Setup host configuration
+### Setup Host Configuration
 
-The playbooks use values set in `vars.yml` file(s) to accomplish their tasks. Information includes such things as the specific domain name for your OFN system, the password to the database used by OFN, file names, paths, etc. To support one `ofn_deployment` project being used for multiple servers, each server should have its own set of variables. These files are automatically loaded from the `hosts_vars` directory.
+You will need a `vars.yml` file. It defines important customisations of your deployment like locale, domain name, database and admin passwords. Copy the example file and edit it:
+```sh
+cp vars.example.yml vars.yml
+# edit vars.yml with your favourite editor
+```
 
-For example, to create a configuration file for the "www.openfoodnetwork.au" server:
+If you want to deploy to multiple servers, you probably want to have a vars file for each of them. Place them in the `hosts_vars` directory, for example:
+```sh
+mkdir host_vars
+cp vars.example.yml host_vars/www.openfoodnetwork.au.yml
+cp vars.example.yml host_vars/staging.openfoodnetwork.au.yml
+# edit host_vars/*.yml with your favourite editor
+```
 
-* Copy the provided `vars.example.yml` to `host_vars/www.openfoodnetwork.au.yml`:
-
-`cp vars.example.yml host_vars/www.openfoodnetwork.au.yml`
-
-* Edit `host_vars/www.openfoodnetwork.au.yml` with values appropriate for this server.
-
-If you're not familiar with YAML, read more at [the official YAML site.](http://www.yaml.org/). You can validate the syntax of your vars.yml file with the [Online YAML Parser.](http://yaml-online-parser.appspot.com)
+If you're not familiar with YAML, read more at the [official YAML site](http://www.yaml.org/). You can validate the syntax of your vars file with the [Online YAML Parser](http://yaml-online-parser.appspot.com).
 
 
 ## Seed data
 
-If you don't want to use seed (initial) data specific to Australia, you need to provide your own country, state and suburb (a.k.a. postcode or zipcode) files for your location.
+By default, the OFN is installed with Australia specific data like states and postcodes.
+The Open Food Foundation collects more [localisation data repositories]. They follow the name scheme `i10n_<country-code>` like [i10n_gb] or [i10n_fr].
 
-These are the files that are used for seed data:
+If you are the first to run an OFN app for a country, you have to create a repository with that data first.
+It should contain the following files:
 
-* `db/default/spree/states.yml`
-* `db/default/spree/countries.yml`
-* `db/suburbs.csv`
+ * [countries.yml] - optional
+ * [states.yml]
+ * [suburbs.csv]
 
-Look at the existing files in the `openfoodnetwork` repo for examples of how the files are used.
+Publish that repository somewhere accessible for your server. The Open Food Foundation will be happy to put your repository amongst the others. Then change the `i10n_repo` variable in your vars file to match your repository.
 
-Put these seed files into a project that is named `i10n_<country-code>` as a convention, e.g. `i10n_gb`. The `i10n_repo` variable can be set to the git repo path, e.g. `https://github.com/openfoodfoundation/i10n_au.git`.
+[localisation data repositories]: https://github.com/openfoodfoundation/?query=i10n_
+[i10n_gb]: https://github.com/openfoodfoundation/i10n_gb
+[i10n_fr]: https://github.com/openfoodfoundation/i10n_fr
+[countries.yml]: https://github.com/openfoodfoundation/openfoodnetwork/blob/master/db/default/spree/countries.yml
+[states.yml]: https://github.com/openfoodfoundation/openfoodnetwork/blob/master/db/default/spree/states.yml
+[suburbs.csv]: https://github.com/openfoodfoundation/i10n_gb/blob/master/suburbs.csv
+
 
 
 ## SSL certificate files
@@ -45,3 +60,4 @@ Note: the formatting of these text blocks must be that there are no spaces other
 
 * Put these in the `files` folder.
 
+[[Continue with the Provisioning of your server.|Provisioning]]
