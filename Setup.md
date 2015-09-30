@@ -13,7 +13,7 @@ cp vars.example.yml vars.yml
 # edit vars.yml with your favourite editor
 ```
 
-If you want to deploy to multiple servers, you probably want to have a vars file for each of them. Place them in the `hosts_vars` directory, for example:
+If you want to deploy to multiple servers, you probably want to have a vars file for each of them. Place them in the `host_vars` directory, for example:
 ```sh
 mkdir host_vars
 cp vars.example.yml host_vars/www.openfoodnetwork.au.yml
