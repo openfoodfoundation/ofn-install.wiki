@@ -14,7 +14,7 @@ This list isn't comprehensive; those are the highlights.
 
 Make sure that the git repo has the OFN code (e.g. by pushing code to your repo or branch, or cloning from a different repo), then run:
 
-`ansible-playbook -i staging deploy.yml`
+`ansible-playbook deploy.yml -i staging`
 
 (with `-vvvv` for full debug output)
 
@@ -26,7 +26,7 @@ There is a timestamped backup process included in deployment and a rollback vers
 
 If the deployment script fails after the "Create a repo backup version" task you may need to roll it back to have a functional site, by running:
 
-`ansible-playbook -i staging rollback.yml`
+`ansible-playbook rollback.yml -i staging`
 
 Failures before this don't need rollback, and it will not run. Just run deployment again. This could be automated at some point.
 
@@ -37,6 +37,6 @@ Backups will be stored by default in `ofn_deployment/backups`.
 
 To backup on the server and to the local machine run:
 
-`ansible-playbook -i staging backup.yml`
+`ansible-playbook backup.yml -i staging`
 
 **Note**: This doesn't clean up old backups automatically yet.
