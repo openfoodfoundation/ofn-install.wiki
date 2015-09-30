@@ -6,6 +6,7 @@
 * [[Setup]]
 * [[Provisioning]]
 * [[Using Vagrant]]
+* [[Administration]]
 
 **Deployment**
 
