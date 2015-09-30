@@ -29,7 +29,7 @@ For each server:
 * Click S3 service.
 * Click "Create Bucket".
 * Enter a suitable name, e.g. `ofn-uk-staging`.
-* Select a nearby region.
+* Select region `US Standard` (assumption by current scripts)
 * Click "Create".
 
 Repeat this again for each server and add `-db-backups` on the end of each bucket name. 
