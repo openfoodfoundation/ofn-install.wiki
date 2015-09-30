@@ -18,7 +18,3 @@
 * [[Backups]]
 * [[Server monitoring]]
 * [[Issue reporting]]
-
-**Local development**
-
-* [[Local development]]
