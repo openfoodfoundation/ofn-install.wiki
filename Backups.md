@@ -19,4 +19,4 @@ But it must be set to `localhost` to work for backups.
 
 ### Files
 
-Files should be stored on S3 directly.
+Files should be [stored on S3](File storage) directly.
