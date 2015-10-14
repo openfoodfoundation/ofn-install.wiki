@@ -4,6 +4,10 @@ If you haven't done it already, clone this repository:
 ```
 git clone git@github.com:openfoodfoundation/ofn_deployment.git
 ```
+or 
+```
+git clone https://github.com/openfoodfoundation/ofn_deployment.git
+```
 
 ### Setup Host Configuration
 
