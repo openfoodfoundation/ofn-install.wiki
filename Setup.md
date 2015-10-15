@@ -1,10 +1,6 @@
 ## Setup of the Ansible Playbooks
 
-If you haven't done it already, clone this repository:
-```
-git clone git@github.com:openfoodfoundation/ofn_deployment.git
-```
-or 
+If you haven't done it already, clone the deployment repository:
 ```
 git clone https://github.com/openfoodfoundation/ofn_deployment.git
 ```
