@@ -32,6 +32,6 @@ For each server:
 * Select region `US Standard` (assumption by current scripts)
 * Click "Create".
 
-Repeat this again for each server and add `-db-backups` on the end of each bucket name. 
+You can use this setup for database [[backups]] as well.
 
 > **NOTE** - Command line client to manage S3 buckets: [s3cmd](http://s3tools.org/s3cmd "s3cmd")
