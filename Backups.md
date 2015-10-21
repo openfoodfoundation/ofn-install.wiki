@@ -1,13 +1,19 @@
-Backups are also managed in S3. Do run through the [[file storage]] steps first, particularly the last bit about creating buckets specifically for the backups!
-
 ### Database
 
-Automatic database backups are managed with the [db2fog](https://github.com/yob/db2fog) gem using the Amazon S3 configuration entered in the Spree Admin Configuration page under Image Settings. If you want to run a backup manually, run the following on your server:
+The Open Food Network installs the [db2fog](https://github.com/yob/db2fog) gem.
+
+If you define `s3_bucket` in your vars file, the deploy playbook will place a default configuration on your server. It uses the same S3 credentials as the [[file storage]]. Read it first if you haven't already. Then you need to create an additional bucket.
+
+* Create another bucket called as defined in `s3_bucket` but followed by `-backups`, e.g. `ofn-uk-staging-backups`.
+* Add another statement to your user's policy for the created bucket.
+
+If you need to, you can change the used S3 credentials later. Log into the OFN app with an admin account and visit *Administration/Configuration/Image Settings*. You can also run the backups manually:
 ```sh
 cd ~/apps/openfoodnetwork/current   # or where you installed the app
 bundle exec rake db2fog:backup RAILS_ENV=production
 ```
 You should see a backup file in your S3 bucket now.
+
 
 #### Known errors
 ```
