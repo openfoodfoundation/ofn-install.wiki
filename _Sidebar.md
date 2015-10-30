@@ -10,6 +10,7 @@
 
 **Deployment**
 
+* [[Deployment with Git]]
 * [[Deployment with Ansible]]
 * [[Deployment with Buildkite]]
 
