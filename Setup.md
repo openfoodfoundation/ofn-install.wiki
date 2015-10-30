@@ -46,6 +46,18 @@ Publish that repository somewhere accessible for your server. The Open Food Foun
 [suburbs.csv]: https://github.com/openfoodfoundation/i10n_gb/blob/master/suburbs.csv
 
 
+## Languages
+
+The OFN comes with several language files in `config/locales`. You choose the language in the vars file by setting the `locale` variable. If you want to change the language of the application at a later point, you can do that directly on the server:
+
+```sh
+ssh example.com
+cd apps/openfoodnetwork/current
+vi config/application.yml  # change LOCALE
+rm public/assets/darkswarm/all*.js
+service unicorn_openfoodnetwork restart
+```
+
 
 ## SSL certificate files
 
