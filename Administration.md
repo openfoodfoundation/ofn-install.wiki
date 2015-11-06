@@ -9,6 +9,19 @@ Visit the administration interface and click on *Configuration*.
 Enter a name for your site and check the other options.
 Add a **Mail Method** for a fully functional site.
 
+## Troubleshooting
+
+One common problem are timeouts. If a shop doesn't load after adding a bunch of products to the order cycle or you can't edit the cart while shopping a lot, the server might struggle dealing with these requests. If a timeout occurs, the server often seems to be very busy and the browser might receive a server error. These errors are not shown in the log file or reported to Bugsnag. The timeout is set by the `unicorn_timeout` variable in your vars file. You can change in on your server:
+```sh
+ssh example.com
+vi apps/openfoodnetwork/shared/config/unicorn.rb  # change timeout
+service unicorn_openfoodnetwork stop
+sleep 3
+service unicorn_openfoodnetwork start
+```
+
+If that solves the problem, you might want to upgrade your server or help us improve the performance of the code. Your problems may also be solved by [updating](#updates-and-deploying-new-releases) your version of OFN.
+
 ## Updates and Deploying new Releases
 
 There are a lot of ways how update your Open Food Network installation. Two methods are described here:
