@@ -54,6 +54,7 @@ The OFN comes with several language files in `config/locales`. You choose the la
 ssh example.com
 cd apps/openfoodnetwork/current
 vi config/application.yml  # change LOCALE
+rm public/assets/darkswarm/all*.js
 bundle exec rake RAILS_ENV=staging assets:precompile:primary RAILS_GROUPS=assets
 bundle exec rake RAILS_ENV=staging assets:precompile:nondigest RAILS_GROUPS=assets
 service unicorn_openfoodnetwork restart
