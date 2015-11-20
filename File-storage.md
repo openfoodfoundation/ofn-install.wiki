@@ -17,7 +17,7 @@ For each user:
 * Select "Policy Generator".
 * Choose "Amazon S3" in AWS Service.
 * Select "All actions" in Actions.
-* Enter `arn:aws:s3:::ofn-uk-staging` (modify as needed for production) in ARN field.
+* Enter `arn:aws:s3:::ofn-uk-staging,arn:aws:s3:::ofn-uk-staging/*` (modify as needed for production) in ARN field.
 * Click "Add statement".
 * Click "Next step" and then save.
 
