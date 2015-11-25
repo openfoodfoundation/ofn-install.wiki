@@ -7,7 +7,7 @@ Follow the [official Ansible installation] documentation. It describes the best 
 Once you have Ansible, run the following commands to install the dependencies of the playbooks.
 
 ```sh
-ansible-galaxy install zzet.rbenv,1.3.0
+ansible-galaxy install zzet.rbenv,2.1.6
 ansible-galaxy install mortik.nginx-rails,v0.3
 ```
 
