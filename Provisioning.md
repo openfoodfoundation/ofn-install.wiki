@@ -59,4 +59,6 @@ ansible-playbook install.yml -i staging
 # ansible-playbook install.yml -i staging -vvvv   # for full debug output
 ```
 
+This step can take a long time. And you might need to tweak your SSH configuration to [prevent timeouts](http://unix.stackexchange.com/questions/3026/what-do-the-options-serveraliveinterval-and-clientaliveinterval-in-sshd-conf).
+
 [[Continue with the Administration of your application server.|Administration]]
