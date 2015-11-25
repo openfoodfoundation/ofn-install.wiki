@@ -26,24 +26,18 @@ If you're not familiar with YAML, read more at the [official YAML site](http://w
 
 ## Seed data
 
-By default, the OFN is installed with Australia specific data like states and postcodes.
-The Open Food Foundation collects more [localisation data repositories]. They follow the name scheme `l10n_<country-code>` like [l10n_gb] or [l10n_fr].
+By default, the OFN is installed with Australia's states.
+The Open Food Foundation collects more [localisation data repositories] of other countries. They follow the name scheme `l10n_<country-code>` like [l10n_gb] or [l10n_fr].
 
 If you are the first to run an OFN app for a country, you have to create a repository with that data first.
-It should contain the following files:
-
- * [countries.yml] - optional
- * [states.yml]
- * [suburbs.csv]
+It should contain a file called [states.yml].
 
 Publish that repository somewhere accessible for your server. The Open Food Foundation will be happy to put your repository amongst the others. Then change the `l10n_repo` variable in your vars file to match your repository.
 
 [localisation data repositories]: https://github.com/openfoodfoundation/?query=l10n_
 [l10n_gb]: https://github.com/openfoodfoundation/l10n_gb
 [l10n_fr]: https://github.com/openfoodfoundation/l10n_fr
-[countries.yml]: https://github.com/openfoodfoundation/openfoodnetwork/blob/master/db/default/spree/countries.yml
 [states.yml]: https://github.com/openfoodfoundation/openfoodnetwork/blob/master/db/default/spree/states.yml
-[suburbs.csv]: https://github.com/openfoodfoundation/l10n_gb/blob/master/suburbs.csv
 
 
 ## Languages
