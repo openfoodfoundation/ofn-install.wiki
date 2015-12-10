@@ -1,4 +1,9 @@
-We suggest to use [Amazon S3](http://aws.amazon.com/s3/). Follow these steps to set this up:
+We suggest to use [Amazon S3](http://aws.amazon.com/s3/). A couple of reasons are:
+
+* S3 is cheaper (cost per storage, and also for data transfer) than hosting the images on a VPS.
+* Hosting the images on S3 reduces the number of requests the web server has to handle, increasing its overall responsiveness.
+
+Follow these steps to set this up:
 
 ## Users and policies
 
