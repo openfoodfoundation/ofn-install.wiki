@@ -36,3 +36,4 @@ The Open Food Network supports some external services. You need to configure the
 * [[Backups]]
 * [[Server monitoring]]
 * [[Issue reporting]]
+* [[Discourse integration]]
