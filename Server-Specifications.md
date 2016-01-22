@@ -1,4 +1,4 @@
-The Open Food Network is still developing quickly and the server requirements change from time to time. Here are the specifications of servers currently running OFN.
+The Open Food Network is still developing quickly and the server requirements change from time to time. Here are the specifications of servers currently running OFN. We observed that updating your OFN version can use more than 2GB in total and that uploading large images can use more than 4GB on your server. But 2GB seem fine for normal operations.
 
 ## Australia
 
