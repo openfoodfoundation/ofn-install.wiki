@@ -1,0 +1,20 @@
+The Open Food Network is still developing quickly and the server requirements change from time to time. Here are the specifications of servers currently running OFN.
+
+## Australia
+
+### Production
+
+* CPU: 4 x Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz
+* Memory: 7.5GB + 1GB swap
+* Provider: Amazon c3.xlarge
+
+### Staging
+
+* CPU: 2 x Intel(R) Xeon(R) CPU E5-2630 0 @ 2.30GHz
+* Memory: 2GB + 4GB swap
+
+## Canada
+
+* CPU: 2 x Intel(R) Xeon(R) CPU E5-2630L v2 @ 2.40GHz
+* Memory: 2GB
+* Provider: DigitalOcean
