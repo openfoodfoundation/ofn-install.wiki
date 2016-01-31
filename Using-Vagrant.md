@@ -3,9 +3,12 @@ Vagrant can be used for testing the provisioning and deployment processes locall
 ## Setup
 
 If you don't already have an Ubuntu Precise 64 box set up, run:
+
 ```sh
 vagrant box add precise64 https://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-amd64-vagrant-disk1.box
 ```
+
+**Note**: make sure to update `vars.yml` and set the `username` to `vagrant`.
 
 
 ## Building the Vagrant server
