@@ -8,3 +8,8 @@ Then restart unicorn:
 ```sh
 service unicorn_openfoodnetwork restart
 ```
+
+## Wormly
+
+[Wormly](https://www.wormly.com/) is used for basic monitoring to verify a site is alive. The Australian team maintains a shared account.
+
