@@ -2,7 +2,7 @@
 
 The Open Food Network installs the [db2fog](https://github.com/yob/db2fog) gem.
 
-If you define `s3_bucket` in your vars file, the deploy playbook will place a default configuration on your server. It uses the same S3 credentials as the [[file storage]]. Read it first if you haven't already. Then you need to create an additional bucket.
+If you define `s3_bucket` in your vars file, the deploy playbook will place a default configuration on your server. It uses the same S3 credentials as the [[file storage]]. Read it first if you haven't already. Then you need to create an additional bucket. Also read these [bucket naming rules](http://docs.aws.amazon.com/AmazonS3/latest/dev/BucketRestrictions.html).
 
 * Create another bucket called as defined in `s3_bucket` but followed by `-backups`, e.g. `ofn-uk-staging-backups`.
 * Add another statement to your user's policy for the created bucket.
