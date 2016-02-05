@@ -33,7 +33,7 @@ For each server:
 * Go back to the Console homepage (click cube top left).
 * Click S3 service.
 * Click "Create Bucket".
-* Enter a suitable name, e.g. `ofn-uk-staging` (check the [rules](http://docs.aws.amazon.com/AmazonS3/latest/dev/BucketRestrictions.html).
+* Enter a suitable name, e.g. `ofn-uk-staging` (check the [rules](http://docs.aws.amazon.com/AmazonS3/latest/dev/BucketRestrictions.html)).
 * Select region `US Standard` (assumption by current scripts)
 * Click "Create".
 
