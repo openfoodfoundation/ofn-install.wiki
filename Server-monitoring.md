@@ -13,3 +13,8 @@ service unicorn_openfoodnetwork restart
 
 [Wormly](https://www.wormly.com/) is used for basic monitoring to verify a site is alive. The Australian team maintains a shared account.
 
+
+## Monit
+
+Monit is configured to check that delayed job is running. See [here](https://github.com/openfoodfoundation/openfoodnetwork/wiki/Delayed-job) for more info.
+
