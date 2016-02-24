@@ -20,3 +20,4 @@
 * [[Backups]]
 * [[Server monitoring]]
 * [[Issue reporting]]
+* [[Discourse integration]]
