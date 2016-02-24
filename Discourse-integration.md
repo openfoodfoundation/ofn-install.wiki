@@ -1,4 +1,3 @@
-**Preview** This feature is under [development](http://community.openfoodnetwork.org/t/community-forum-for-ofn/450).
 
 The OFN can act as *Single-Sign-On* (SSO) provider for [Discourse]. So if you have a Discourse instance running somewhere, you can activate SSO so that users can login with their OFN account. There will also be a *Notices* link in the OFN menu that links to the Discourse instance. Enterprise users will be logged in automatically and admin users gain admin privileges on Discourse as well. Other users need to verify their email address with Discourse before they can log in.
 
@@ -26,3 +25,9 @@ There are more details of the [SSO for Discourse] implementation on Discourse Me
 
 [Discourse]: http://www.discourse.org/
 [SSO for Discourse]: https://meta.discourse.org/t/official-single-sign-on-for-discourse/13045
+
+## Development
+
+This feature is available since [version 1.5](https://github.com/openfoodfoundation/openfoodnetwork/releases/tag/v1.5.0).
+
+Discuss this feature in the [community forum](http://community.openfoodnetwork.org/t/community-forum-for-ofn/450).
