@@ -1,6 +1,6 @@
 ## Domains
 
-It is recommended to use `www` for the production domain and have the bare domain redirect to it. See [this](http://www.yes-www.org/why-use-www/) for more information.
+It is recommended to use `www` for the production domain and have the bare domain redirect to it. See "[Why use www?](http://www.yes-www.org/why-use-www/)" for more information.
 
 ## Server specifications
 
