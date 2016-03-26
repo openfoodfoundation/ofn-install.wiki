@@ -1,15 +1,21 @@
+## Domains
+
+It is recommended to use `www` for the production domain and have the bare domain redirect to it. See [this](http://www.yes-www.org/why-use-www/) for more information.
+
+## Server specifications
+
 The Open Food Network is still developing quickly and the server requirements change from time to time. Here are the specifications of servers currently running OFN. We observed that updating your OFN version can use more than 2GB in total and that uploading large images can use more than 4GB on your server. But 2GB seem fine for normal operations.
 
-## Australia
+### Australia
 
-### Production
+#### Production
 
 * CPU: 4 x Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz
 * Memory: 7.5GB + 1GB swap
 * Provider: Amazon c3.xlarge
 * Operating System: Ubuntu 12.04
 
-### Staging
+#### Staging
 
 * CPU: 2 x Intel(R) Xeon(R) CPU E5-2630 0 @ 2.30GHz
 * Memory: 2GB + 4GB swap
