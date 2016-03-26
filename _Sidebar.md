@@ -2,6 +2,7 @@
 
 **Provisioning**
 
+* [[Servers and domains]]
 * [[Installation]]
 * [[Setup]]
 * [[Provisioning]]
