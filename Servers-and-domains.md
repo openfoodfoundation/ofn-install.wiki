@@ -21,7 +21,23 @@ The Open Food Network is still developing quickly and the server requirements ch
 * Memory: 2GB + 4GB swap
 * Operating System: Ubuntu 12.04
 
-## Canada
+### UK
+
+#### Production
+
+* CPU: 2
+* Memory: 4GB
+* Provider: Digital Ocean
+* Operating System: Ubuntu 12.04
+
+#### Staging
+
+* CPU: 2
+* Memory: 2GB
+* Provider: Digital Ocean
+* Operating System: Ubuntu 12.04
+
+### Canada
 
 * CPU: 2 x Intel(R) Xeon(R) CPU E5-2630L v2 @ 2.40GHz
 * Memory: 2GB
