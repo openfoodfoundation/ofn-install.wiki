@@ -44,11 +44,11 @@ This is not needed for Vagrant.
 
 ### Add group_vars
 
-Copy a file in `inventory/group_vars` and edit it for your country.
+Copy and rename `inventory/group_vars/_example.yml` and add the configuration for your country.
 
 ## Add host_vars
 
-For your staging and production servers add a directory matching the domain and a `config.yml` file inside it, e.g.:
+For your staging and production servers copy the `_example` directory and rename it to match the domain. Edit the `config.yml` file inside it, e.g.:
 
 ```
 ---
@@ -59,10 +59,15 @@ rails_env: production
 
 Create a `secrets.yml` file in the same location. This is excluded from git.
 
+### Backups
+
+The default is to use AWS S3. To do this, add this to your `host_vars/<host>/secrets.yml` file:
+
+`s3_backups_bucket: {{ app }}-{{ rails_env }}-backups`
 
 ### Commit changes
 
-The `infrastructure` project stores all configuration for OFN instances. We recommend committing the config that can be public and creating a pull request to push it to the `openfoodfoundation/infrastructure` project.
+The `ofn-install` project stores all configuration for OFN instances. We recommend committing the config that can be public and creating a pull request to push it to the `openfoodfoundation/ofn-install` project.
 
 
 ## Running Ansible playbooks
@@ -70,24 +75,23 @@ The `infrastructure` project stores all configuration for OFN instances. We reco
 Add `-vvvv` for greater debug output.
 
 
-## Set up a default user
+## Default user
 
-Ansible needs at least one user created on the system so that it can run and install software as that user. You specify the user name and password user in your `vars.yml` file.  (On Ubuntu systems, it is standard practice to create a user named `ubuntu` for this purpose.)
+Ansible needs at least one user created on the system so that it can run and install software as that user. An `ofn-admin` user account is now created at the start of the provisioning playbook.
 
-On DigitalOcean servers and any system where there is no default user set up, you will need to run the `user.yml` playbook.
+
+## Run the site install playbook
+
+Run the provisioning and deploy plays with the `site.yml` playbook:
 
 ```sh
-ansible-playbook playbooks/user.yml -i inventory/hosts --limit=au-staging
+ansible-playbook -i inventory/hosts --limit=au-staging site.yml
 ```
 
-On standard Amazon (AWS) Ubuntu images that block root login, the `user.yml` playbook won't run, and doesn't need to.
+Or on Vagrant:
 
-
-## Run the install playbook
-
-Run the provisioning and the first deploy with the `install` playbook:
 ```sh
-ansible-playbook playbooks/install.yml -i inventory/hosts --limit=au-staging
+ansible-playbook -i inventory/dev --e user=vagrant site.yml
 ```
 
 This step can take a long time. And you might need to tweak your SSH configuration to [prevent timeouts](http://unix.stackexchange.com/questions/3026/what-do-the-options-serveraliveinterval-and-clientaliveinterval-in-sshd-conf).

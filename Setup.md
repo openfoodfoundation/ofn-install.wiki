@@ -50,4 +50,7 @@ Note: the formatting of these text blocks must be that there are no spaces other
 
 * Put these in the `files` folder.
 
+**Note:** This currently only supports configuring one server at a time.
+
+
 Next: [[Provisioning of your server|Provisioning]]

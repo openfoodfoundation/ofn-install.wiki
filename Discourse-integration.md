@@ -1,9 +1,10 @@
 
-The OFN can act as *Single-Sign-On* (SSO) provider for [Discourse]. So if you have a Discourse instance running somewhere, you can activate SSO so that users can login with their OFN account. There will also be a *Notices* link in the OFN menu that links to the Discourse instance. Enterprise users will be logged in automatically and admin users gain admin privileges on Discourse as well. Other users need to verify their email address with Discourse before they can log in.
+OFN can act as *Single-Sign-On* (SSO) provider for [Discourse]. So if you have a Discourse instance running somewhere, you can activate SSO so that users can login with their OFN account. There will also be a *Notices* link in the OFN menu that links to the Discourse instance. Enterprise users will be logged in automatically and admin users gain admin privileges on Discourse as well. Other users need to verify their email address with Discourse before they can log in.
 
 ## Configure OFN for Discourse SSO
 
 Edit `config/application.yml` on your server and add these two variables:
+
 ```yml
 # SingleSignOn login for Discourse
 #
