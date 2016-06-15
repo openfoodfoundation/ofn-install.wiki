@@ -1,4 +1,4 @@
-Vagrant can be used for testing the provisioning and deployment processes locally.
+Vagrant can be used for testing the provisioning and deployment processes locally. You will need a recent version of Vagrant. This process has been tested with Vagrant 1.8.4.
 
 ## Setup
 
