@@ -2,7 +2,7 @@
 
 If you haven't done it already, clone the deployment repository:
 ```
-git clone https://github.com/openfoodfoundation/ofn_deployment.git
+git clone https://github.com/openfoodfoundation/ofn-install.git
 ```
 
 ### Setup Host Configuration
