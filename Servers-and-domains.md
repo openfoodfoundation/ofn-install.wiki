@@ -42,3 +42,15 @@ The Open Food Network is still developing quickly and the server requirements ch
 * CPU: 2 x Intel(R) Xeon(R) CPU E5-2630L v2 @ 2.40GHz
 * Memory: 2GB
 * Provider: DigitalOcean
+
+### UK
+
+#### Production
+
+* Memory: 4GB
+* Provider: DigitalOcean
+
+#### Staging
+
+* Memory: 2GB
+* Provider: DigitalOcean
