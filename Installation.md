@@ -6,7 +6,7 @@ You will need a recent version of Ansible. These playbooks have been tested with
 
 Follow the [official Ansible installation] documentation. It describes the best way to install Ansible on your operating system. There are packages for apt, yum, portage and more.
 
-Once you have Ansible, run the following commands inside `/ofn-install` to install the role dependencies of the playbooks.
+Once you have Ansible, run this inside `/ofn-install` to install the role dependencies of the playbooks.
 
 ```sh
 bin/setup
