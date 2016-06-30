@@ -1,4 +1,4 @@
-## Setup of the Ansible Playbooks
+## Setup of the Ansible playbooks
 
 * Fork the `ofn-install` repository.
 * Clone the forked copy:
@@ -7,20 +7,17 @@
 git clone https://github.com/<your-org>/ofn-install.git
 ```
 
-### Setup host configuration
+Run this inside `/ofn-install` to install the community role dependencies of the playbooks.
 
-Host configuration is divided into `group_vars` and `host_vars`. A group stores all the configuration that is common to all servers in that group. For OFN they are typically based on the country.
+```sh
+bin/setup
+```
 
-* checkout_zone: See the [Spree User Guide for more](https://guides.spreecommerce.com/user/zones.html).
-* country_code: See the [list of 2-letter country codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
-* currency: See the [list of currency codes](http://en.wikipedia.org/wiki/ISO_4217)
-* locale: See the [list of locales](https://github.com/spree-contrib/spree_i18n/tree/master/config/locales) supported by Spree.
-* language: Use the locale and add `.UTF8`. Locale should be formatted as `en_GB`.
-* language_packages:
-* l10n_repo: Create a `l10n_xx` localization project (see Seed data below)
-* timezone: Run `bundle exec rake time:zones:all` to find an appropriate timezone value.
+## Setup a server instance
 
-If you're not familiar with YAML, read more at the [official YAML site](http://www.yaml.org/). You can validate the syntax of your vars file with the [Online YAML Parser](http://yaml-online-parser.appspot.com).
+You will need to set up an instance of [Ubuntu "Trusty Tahr" x64 server](https://wiki.ubuntu.com/TrustyTahr/ReleaseNotes) (a.k.a. *an Ubuntu Trusty 64 box*), though this may work on other Debian based systems too. See current [[servers and domains]] to get an idea of what other teams have used.
+
+If you are going through this process the first time, you probably want to test it on your local machine first. Jump to [[Using Vagrant]] to create a local virtual machine and run the provisioning on that. You will have a real installation of the Open Food Network app on that virtual machine and will be able to test everything first.
 
 
 ## Seed data
@@ -39,18 +36,8 @@ Publish that repository somewhere accessible for your server. The Open Food Foun
 
 ## SSL certificate files
 
-For production and staging environments, you will need SSL certificates for the domain name.  (The domain name is specified in the `inventory/hosts` file.)
-
-* Obtain a certificate from a provider. We recommend [Let's Encrypt](https://letsencrypt.org/).
-* Create two text files: `ssl.crt` and `ssl.key`.
-* In `ssl.crt` add the content of the certificate and chain bundle.
-* In `ssl.key` add the content of the private key.
-
-Note: the formatting of these text blocks must be that there are no spaces other than in the start/end lines and each line is 64 characters long.
-
-* Put these in the `files` folder.
-
-**Note:** This currently only supports configuring one server at a time.
+For production and staging environments, you will need SSL certificates for the domain name. ofn-install uses [Let's Encrypt](https://letsencrypt.org/) to automatically request a free certificate.
 
 
-Next: [[Provisioning of your server|Provisioning]]
+
+Next: [[Configuration of ofn-install|Configuration]]

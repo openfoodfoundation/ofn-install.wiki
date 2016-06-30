@@ -26,3 +26,12 @@ But it must be set to `localhost` to work for backups.
 ### Files
 
 Files should be [stored on S3](File storage) directly.
+
+
+## Backup to local
+
+A local backup of the database and files can be made using:
+
+```
+ansible-playbook --limit=au-staging playbooks/backup.yml
+```
