@@ -43,14 +43,3 @@ The Open Food Network is still developing quickly and the server requirements ch
 * Memory: 2GB
 * Provider: DigitalOcean
 
-### UK
-
-#### Production
-
-* Memory: 4GB
-* Provider: DigitalOcean
-
-#### Staging
-
-* Memory: 2GB
-* Provider: DigitalOcean
