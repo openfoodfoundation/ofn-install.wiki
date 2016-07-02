@@ -5,6 +5,7 @@
 * [[Servers and domains]]
 * [[Installation]]
 * [[Setup]]
+* [[Configuration]]
 * [[Provisioning]]
 * [[Using Vagrant]]
 * [[Administration]]
