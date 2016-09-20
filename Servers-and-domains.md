@@ -60,3 +60,12 @@ The Open Food Network is still developing quickly and the server requirements ch
 * Provider: OVH
 * Operating System: Ubuntu 14.04
 
+### Norway
+
+#### Production
+
+* CPU: 2
+* Memory: 2GB
+* Provider: DigitalOcean
+* Operating System: Ubuntu 14.04
+
