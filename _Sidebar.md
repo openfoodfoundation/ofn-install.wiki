@@ -18,6 +18,7 @@
 
 **Supporting services**
 
+* [[SSL certificates]]
 * [[File storage]]
 * [[Backups]]
 * [[Server monitoring]]
