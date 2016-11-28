@@ -1,4 +1,8 @@
-== Manually updating certificates
+## LetsEncrypt certificates
+
+This is the preferred way to provision certificates as it is free. The installation scripts should configure this automatically.
+
+## Manually updating certificates
 
 * Obtain the certificate, chain certificate and private key from the provider.
 * Append the chain certificate onto the site certificate.
