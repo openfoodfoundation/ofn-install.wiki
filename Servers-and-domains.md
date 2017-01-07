@@ -69,3 +69,12 @@ The Open Food Network is still developing quickly and the server requirements ch
 * Provider: DigitalOcean
 * Operating System: Ubuntu 14.04
 
+
+### Mexico
+
+#### Staging
+* CPU: 2
+* Memory: 3GB
+* Provider: [Ecobytes](https://ecobytes.net/)
+* Operating System: Ubuntu 14.04.4 LTS
+
