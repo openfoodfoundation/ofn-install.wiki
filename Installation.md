@@ -6,15 +6,10 @@ You will need a recent version of Ansible. These playbooks have been tested with
 
 Follow the [official Ansible installation] documentation. It describes the best way to install Ansible on your operating system. There are packages for apt, yum, portage and more.
 
-The playbooks also depend on a few community roles. You can install them locally:
+The playbooks also depend on a few community roles. Install these by running:
 
 ```sh
-ansible-galaxy install \
-    geerlingguy.security \
-    jdauphant.nginx \
-    thefinn93.letsencrypt \
-    zzet.rbenv \
-    --roles-path ./community
+bin/setup
 ```
 
 
