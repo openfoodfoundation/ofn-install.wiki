@@ -1,3 +1,12 @@
+## Install Ansible
+
+You need Ansible on your computer to run the playbooks. You don't need to install Ansible on your server.
+
+You will need a recent version of Ansible. These playbooks have been tested with Ansible 2.1.
+
+Follow the [official Ansible installation](http://docs.ansible.com/ansible/intro_installation.html) documentation. It describes the best way to install Ansible on your operating system. There are packages for apt, yum, portage and more.
+
+
 ## Setup of the Ansible playbooks
 
 * Fork the `ofn-install` repository.
