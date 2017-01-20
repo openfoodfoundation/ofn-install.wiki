@@ -9,41 +9,20 @@ Visit the administration interface and click on *Configuration*.
 Enter a name for your site and check the other options.
 Add a **Mail Method** for a fully functional site. We recommend [SendGrid](https://sendgrid.com/) as a mail transport service.
 
-## Troubleshooting
+## Taxonomies
 
-### Timeouts
-
-One common problem are timeouts. If a shop doesn't load after adding a bunch of products to the order cycle or you can't edit the cart while shopping a lot, the server might struggle dealing with these requests. If a timeout occurs, the server often seems to be very busy and the browser might receive a server error. These errors are not shown in the log file or reported to Bugsnag. The timeout is set by the `unicorn_timeout` variable in your vars file. You can change in on your server:
-```sh
-ssh example.com
-vi apps/openfoodnetwork/shared/config/unicorn.rb  # change timeout
-service unicorn_openfoodnetwork stop
-sleep 3
-service unicorn_openfoodnetwork start
+Add a taxonomy to classify products. An icon collection for these can be found in the OFN Design Dropbox folder in:
+```
+/HISTORICAL/designux/icon-font/design/taxon
 ```
 
-If that solves the problem, you might want to upgrade your server or help us improve the performance of the code. Your problems may also be solved by [updating](#updates-and-deploying-new-releases) your version of OFN.
-
-### Memory
-
-Your server might not have enough memory if you see a message like this:
-
-    Errno::ENOMEM: Cannot allocate memory
-
-There are several solutions to this.
-
-* *Add a swap file:* If you run out of memory during a deploy or other administration tasks, extending your memory with a swap file is the easiest solution. Your tasks will be slow, but not crash. So do this only for infrequent tasks.
-* *Restart the server / the app:* If your server is running for a long time, it might occupy more memory than it actually needs. While we are working on methods to reduce the long-term memory usage, a restart may still help in the short term.
-* *Upgrade the server:* If you face memory shortages frequently, you have to upgrade the server. Have a look at our current [[Server Specifications]] to get an idea of what is needed.
-* *Optimise the code:* You are more than welcome to improve the performance of the Open Food Network and open a pull request.
-
-## Updates and Deploying new Releases
+## Updates and deploying new releases
 
 There are a lot of ways how update your Open Food Network installation. Two methods are described here:
  * [[Deployment with Ansible]]
  * [[Deployment with BuildKite]]
 
-## Supporting Services
+## Supporting services
 
 Open Food Network supports several external services. You need to configure them if you want to use them.
 
