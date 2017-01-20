@@ -13,7 +13,7 @@ Add a **Mail Method** for a fully functional site. We recommend [SendGrid](https
 
 Add a taxonomy to classify products. An icon collection for these can be found in the OFN Design Dropbox folder in:
 ```
-/HISTORICAL/designux/icon-font/design/taxon
+/HISTORICAL/design-ux/icon-font/design/taxon
 ```
 
 ## Updates and deploying new releases
