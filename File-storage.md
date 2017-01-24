@@ -40,3 +40,25 @@ For each server:
 You can use this setup for database [[backups]] as well.
 
 > **NOTE** - Command line client to manage S3 buckets: [s3cmd](http://s3tools.org/s3cmd "s3cmd")
+
+## CORS configuration
+
+It is necessary to setup a CORS configuration on the S3 buckets:
+
+* Open the Properties tab in the bucket. Click Permissions.
+* Click "Add/Edit CORS Configuration"
+* Add a configuration similar to this:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<CORSConfiguration xmlns="http://s3.amazonaws.com/doc/2006-03-01/">
+    <CORSRule>
+        <AllowedOrigin>https://openfoodnetwork.org.uk</AllowedOrigin>
+        <AllowedMethod>GET</AllowedMethod>
+        <MaxAgeSeconds>3000</MaxAgeSeconds>
+        <AllowedHeader>Authorization</AllowedHeader>
+    </CORSRule>
+</CORSConfiguration>
+```
+(edit the AllowedOrigin as needed)
+* Click Save to close dialog, and click Save on Permissions.
