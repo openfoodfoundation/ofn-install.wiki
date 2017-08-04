@@ -12,13 +12,15 @@ This list isn't comprehensive; those are the highlights.
 
 ## Running the deploy playbook
 
-Make sure that the git repo has the OFN code (e.g. by pushing code to your repo or branch, or cloning from a different repo), then run:
+Edit `git_repo` and `git_version` in `inventory/group_vars/all.yml`.
 
-`ansible-playbook deploy.yml -i staging`
+Then, assuming you want to deploy to `es-staging` host, run the following command:
+
+`ansible-playbook playbooks/deploy.yml --limit es-staging`
 
 (with `-vvvv` for full debug output)
 
-to deploy it onto the server(s).
+Replace `es-staging` with your own host as specified in `inventory/hosts` file.
 
 There is a timestamped backup process included in deployment and a rollback version saved each time.
 
