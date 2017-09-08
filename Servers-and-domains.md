@@ -13,7 +13,7 @@ The Open Food Network is still developing quickly and the server requirements ch
 * CPU: 4 x Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz
 * Memory: 7.5GB + 1GB swap
 * Provider: Amazon c3.xlarge
-* Operating System: Ubuntu 12.04
+* Operating System: Ubuntu 14.04
 
 #### Staging
 
