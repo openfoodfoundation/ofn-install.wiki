@@ -14,6 +14,7 @@ The Open Food Network is still developing quickly and the server requirements ch
 * Memory: 7.5GB + 1GB swap
 * Provider: Amazon c3.xlarge
 * Operating System: Ubuntu 14.04
+* Monthly transfer: ~ 81 GB (31 GB visitor traffic + 30 GB backups + 20 GB assets on S3)
 
 #### Staging
 
