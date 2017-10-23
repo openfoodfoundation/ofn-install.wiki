@@ -24,6 +24,7 @@ Add `-vvvv` for greater debug output.
 
 Ansible needs at least one user created on the system so that it can run and install software as that user. An `ofn-admin` user account is now created at the start of the provisioning playbook.
 
+`ansible-playbook playbooks/default_user.yml --limit=staging`
 
 ## Run the site install playbook
 
