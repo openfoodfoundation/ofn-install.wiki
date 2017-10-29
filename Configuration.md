@@ -44,7 +44,7 @@ Copy and rename `inventory/group_vars/_example.yml` and add the configuration fo
 
 ### Add host_vars
 
-For your staging and production servers copy the `_example` directory and rename it to match the domain. Edit the `config.yml` file inside it, e.g.:
+For your staging and production servers copy the `_example.com` directory and rename it to match the domain. Edit the `config.yml` file inside it, e.g.:
 
 ```
 ---
@@ -53,7 +53,7 @@ domain: www.openfoodnetwork.org.au
 rails_env: production
 ```
 
-Create a `secrets.yml` file in the same location. This is excluded from git.
+Rename `secrets.example.yml` to `secrets.yml` file in the same location and add your credentials to it. This file will be automatically excluded from git, don't lose it.
 
 ## System administrators
 To get access to the server, system administrators must add their SSH public keys as separated files in `files/keys/username.pub`. Add the usernames used for the name of the files to the `users_sysadmin` list in your instance's `group_vars`.
