@@ -55,6 +55,8 @@ rails_env: production
 
 Create a `secrets.yml` file in the same location. This is excluded from git.
 
+## System administrators
+To get access to the server, system administrators must add their SSH public keys as separated files in `files/keys/username.pub`. Add the usernames used for the name of the files to the `users_sysadmin` list in your instance's `group_vars`.
 
 ## File storage and backups
 
