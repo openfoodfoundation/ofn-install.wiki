@@ -38,6 +38,8 @@ Copy and rename `inventory/group_vars/_example.yml` and add the configuration fo
 * language_packages:
 * l10n_repo: Create a `l10n_xx` localization project (see Seed data below)
 * timezone: Run `bundle exec rake time:zones:all` to find an appropriate timezone value.
+* developer_email: Used for the Let's Encrypt email settings (SSL certificate)
+* users_sysadmin: List of usernames of people that will have access to the server through SSH
 
 
 ### Add host_vars
