@@ -26,6 +26,8 @@ bin/setup
 
 You will need to set up an instance of [Ubuntu "Trusty Tahr" x64 server](https://wiki.ubuntu.com/TrustyTahr/ReleaseNotes) (a.k.a. *an Ubuntu Trusty 64 box*), though this may work on other Debian based systems too. See current [[servers and domains]] to get an idea of what other teams have used.
 
+You will need to ensure Python2.7 is installed on your server, and that /usr/bin/python points to Python2.7. 
+
 If you are going through this process the first time, you probably want to test it on your local machine first. Jump to [[Using Vagrant]] to create a local virtual machine and run the provisioning on that. You will have a real installation of the Open Food Network app on that virtual machine and will be able to test everything first.
 
 
