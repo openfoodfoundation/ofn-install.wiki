@@ -77,5 +77,5 @@ The Open Food Network is still developing quickly and the server requirements ch
 * CPU: 2
 * Memory: 3GB
 * Provider: [Ecobytes](https://ecobytes.net/)
-* Operating System: Ubuntu 16.04.1 LTS
+* Operating System: Ubuntu 16.04.1 LTS (in [LXD](https://linuxcontainers.org/lxd/introduction/) container)
 
