@@ -7,7 +7,7 @@ Go to your new website and login with your admin credentials.
 You defined them earlier in your vars file.
 Visit the administration interface and click on *Configuration*.
 Enter a name for your site and check the other options.
-Add a **Mail Method** for a fully functional site. We recommend [SendGrid](https://sendgrid.com/) as a mail transport service.
+Add a Mail Method for a fully functional site, more info in [[Sending emails from OFN]] page.
 
 ## Taxonomies
 
