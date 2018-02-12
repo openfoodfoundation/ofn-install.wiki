@@ -17,6 +17,7 @@
 
 **Supporting services**
 
+* [[Sending emails from OFN]]
 * [[SSL certificates]]
 * [[File storage]]
 * [[Backups]]
