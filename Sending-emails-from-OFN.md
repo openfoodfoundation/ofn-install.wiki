@@ -22,7 +22,7 @@ To properly configure OFN we need to be able to send emails from the application
 ### Test email shows an error
 Probably the SMTP settings are not correct or the SMTP provider is not able to send emails. Check the logs in the SMTP provider service for errors.
 ### Test email works but other emails don't get sent (signup, etc.)
-In `/admin/mail_methods`, on the right of each mail method listed there is a "send test email" button with an ✉️ icon. This button will send an email to the and it's useful to test the SMTP configuration BUT keep in mind that it will not send the email using `delayed_job`. This is important since you may receive the test email but if for whatever reason the `delayed_job` process is not running all the other email will not get sent.
+In `/admin/mail_methods`, on the right of each mail method listed there is a "send test email" button with an ✉️ icon. This button will send an email to the super admin and it's useful to test the SMTP configuration BUT keep in mind that it will not send the email using `delayed_job`. This is important since you may receive the test email but if for whatever reason the `delayed_job` process is not running all the other email will not get sent. Check that the `delayed_job` process is running.
 
 ### I need to send emails from staging server
 Many email services will not allow registering email accounts for sub-domains like `info@staging.ofn.coop`. The workaround is to use the same email account as in production (e.g. `info@ofn.coop`) and use a different API key. In this way, you'll be able to send emails from the same address but filter the SMTP logs by API key.
