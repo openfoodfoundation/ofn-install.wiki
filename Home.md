@@ -5,7 +5,7 @@ The [ofn-install] project contains [Ansible] playbooks (scripts) for managing an
 
 If you would like to run a local development environment, look at the [OFN GitHub repository].
 
-But if you would like to setup a staging or production server, continue with the [[Installation]] of Ansible and the [[Setup]] of the playbooks.
+But if you would like to setup a staging or production server, continue with the [[Setup]] of Ansible and the playbooks.
 
 
 [ofn-install]: https://github.com/openfoodfoundation/ofn-install
