@@ -82,6 +82,6 @@ You'll also need to ensure that the language files you are using contain a first
 
  `language_name: "English" # Localised name of this language`
 
-This will indicate how the language option is displayed to the user.
+This will indicate how the language option is displayed to the user. Best practice is to state the name of the language natively eg don't use 'French', use 'français'.
 
 Next: [[Provisioning the server|Provisioning]]
