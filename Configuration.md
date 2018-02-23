@@ -72,7 +72,13 @@ Note: Bucket names should be lowercase and dashes only.
 
 The `ofn-install` project stores all configuration for OFN instances. We recommend committing the config that can be public and creating a pull request to push it to the `openfoodfoundation/ofn-install` project.
 
+### Multilingual
 
+To enable the multilingual functionality you will need to ensure you have the following line in your application.yml file, specifying the language files you want to include. This example will enable default English (which is Australian English) and French:
+`AVAILABLE_LOCALES: en,fr`
 
+You'll also need to ensure that the language files you are using contain a first line like:
+ `language_name: "English" # Localised name of this language`
+This will indicate how the language option is displayed to the user.
 
 Next: [[Provisioning the server|Provisioning]]
