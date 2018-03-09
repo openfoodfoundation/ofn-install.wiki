@@ -24,3 +24,7 @@
 * [[Server monitoring]]
 * [[Issue reporting]]
 * [[Discourse integration]]
+
+**Contributing**
+
+*  [[Sys Admin Issue Severity]]
