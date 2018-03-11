@@ -11,9 +11,9 @@ Add a Mail Method for a fully functional site, more info in [[Sending emails fro
 
 ## Taxonomies
 
-Add a taxonomy to classify products. An icon collection for these can be found in the OFN Design Dropbox folder in:
+Add a taxonomy to classify products. An icon collection for these can be found in the OFN Drive in:
 ```
-/HISTORICAL/design-ux/icon-font/design/taxon
+> OFN global > 6 Communication > Designs&logos > taxons
 ```
 
 ## Updates and deploying new releases
