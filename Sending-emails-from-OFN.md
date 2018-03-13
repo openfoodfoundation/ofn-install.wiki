@@ -3,15 +3,17 @@ To properly configure OFN we need to be able to send emails from the application
 1. Create an account in an SMTP service provider like [SendGrid](https://sendgrid.com/), [Mandrill](https://mandrillapp.com), etc.
 2. Register your domain in the SMTP provider following its specific documentation
 3. Create a new mail method in OFN visiting `/admin/mail_methods` and clicking on ➕ **New mail method** button
-4. Set `Send mails as` as your domain email like `no-reply@ofn.coop`
-5. Set `SMTP domain` as your domain like `ofn.coop`
-6. Set `SMTP mail host` as your SMTP provider host like `smtp.mandrillapp.com`
-7. Set `SMTP port` as suggested by your SMTP provider like `587`
-8. Set `Secure connection type` to `None`
-9. Set `SMTP authentication type` to `login`
-10. Set `SMTP username` with your SMTP username
-11. Set `SMTP password` to your SMTP provider API key
-12. Save
+4. Select the appropriate environment from the list
+5. Check `Enable mail sending`
+6. Set `Send mails as` as your domain email like `no-reply@ofn.coop`
+7. Set `SMTP domain` as your domain like `ofn.coop`
+8. Set `SMTP mail host` as your SMTP provider host like `smtp.mandrillapp.com`
+9. Set `SMTP port` as suggested by your SMTP provider like `587`
+10. Set `Secure connection type` to `None`
+11. Set `SMTP authentication type` to `login`
+12. Set `SMTP username` with your SMTP username
+13. Set `SMTP password` to your SMTP provider API key
+14. Save
 
 ## Test
 1. Click on ✉️ icon on the right of the recently created mail method
