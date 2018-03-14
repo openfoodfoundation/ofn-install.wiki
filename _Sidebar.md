@@ -15,10 +15,11 @@
 * [[Deployment with Ansible]]
 * [[Deployment with Buildkite]]
 
-**Supporting services**
+**External services**
 
 * [[Sending emails from OFN]]
 * [[SSL certificates]]
+* [[Google Maps]]
 * [[File storage]]
 * [[Backups]]
 * [[Server monitoring]]
