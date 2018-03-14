@@ -22,10 +22,13 @@ There are a lot of ways how update your Open Food Network installation. Two meth
  * [[Deployment with Ansible]]
  * [[Deployment with BuildKite]]
 
-## Supporting services
+## External services
 
-Open Food Network supports several external services. You need to configure them if you want to use them.
+Open Food Network needs several external services. You need to configure them if you want to use them.
 
+* [[Sending emails from OFN]]
+* [[SSL certificates]]
+* [[Google Maps]]
 * [[File storage]]
 * [[Backups]]
 * [[Server monitoring]]
