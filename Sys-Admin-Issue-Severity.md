@@ -19,7 +19,7 @@ Once you have created this issue, please post in Slack #deployment calling for i
 **Timeframe**: as soon as possible
 
 **Examples**:
-- Monitoring is not working (?)
+TBD
 
 ## Severity 3 😷 
 **Description**: the issue is stopping a critical or non-critical feature but there is a usable workaround. Some users are impacted.
@@ -27,7 +27,7 @@ Once you have created this issue, please post in Slack #deployment calling for i
 **Timeframe**: when you can
 
 **Examples**:
-- Some gems are out of date but not critical (?)
+TBD
 
 ## Severity 4 🤒 
 **Description**: the issue is annoying, but doesn't prevent from deploying or using the platform. Not so many users are impacted.
@@ -35,7 +35,7 @@ Once you have created this issue, please post in Slack #deployment calling for i
 **Timeframe**: maybe one day
 
 **Examples**:
-- ?
+TBD
 
 ## Severity 5 😞 
 **Description**: we can live with it... Few users are impacted.
@@ -43,4 +43,4 @@ Once you have created this issue, please post in Slack #deployment calling for i
 **Timeframe**: not likely ever
 
 **Examples**:
-- ?
+TBD
