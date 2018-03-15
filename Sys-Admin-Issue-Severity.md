@@ -6,6 +6,7 @@ Note: a triage session is done each week by XX(?) to confirm severity level and 
 **Description**: this issue is stopping someone's instance from deploying or working, and there is no workaround. Lots of users are impacted and the affected feature is one of the critical ones: checkout, payments, signup, login.
 
 **Timeframe**: immediately
+
 Once you have created this issue, please post in Slack #deployment calling for immediate help
 
 **Examples**:
