@@ -43,3 +43,7 @@ In `/admin/mail_methods`, on the right of each mail method listed there is a "se
 
 ### I need to send emails from staging server
 Many email services will not allow registering email accounts for sub-domains like `info@staging.ofn.coop`. The workaround is to use the same email account as in production (e.g. `info@ofn.coop`) and use a different API key. In this way, you'll be able to send emails from the same address but filter the SMTP logs by API key.
+
+### SMTP ports are blocked by your server provider
+
+Some server providers are known to block SMTP ports by default. If you see the email successfully sent from `log/staging.log` or `log/production.log` check out its security settings and allow connections to the SMTP ports. You might need to reboot the machine; that's the case for Scaleway.
