@@ -13,6 +13,8 @@ In the [secrets.yml](https://github.com/openfoodfoundation/ofn-install/blob/mast
 
 Once done, you need to provision your instance. This will make them available for the OFN app. When deploying from `ofn-install` the `db:seed` rake task will create and configure the mail method with these values.
 
+ :warning: **Delayed Job needs to be restarted for these new values to be picked up** :warning: 
+
 ## Creating a mail method from the UI
 
 You still can add the mail method yourself from the UI following the steps below:
