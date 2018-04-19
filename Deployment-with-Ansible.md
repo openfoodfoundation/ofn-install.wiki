@@ -9,12 +9,14 @@ This gets a copy of [openfoodnetwork](https://github.com/openfoodfoundation/open
 
 This list isn't comprehensive; those are the highlights.
 
+## Setting the version to deploy
+By [default](https://github.com/openfoodfoundation/ofn-install/blob/master/inventory/group_vars/all.yml#L16) the `deploy` playbook will deploy OFN as it is in `master` branch.
+
+To deploy a specific version just modifiy the `git_version` in `inventory/group_vars/all.yml`.
 
 ## Running the deploy playbook
 
-Edit `git_repo` and `git_version` in `inventory/group_vars/all.yml`.
-
-Then, assuming you want to deploy to `es-staging` host, run the following command:
+Assuming you want to deploy to `es-staging` host, run the following command:
 
 `ansible-playbook playbooks/deploy.yml --limit es-staging`
 
