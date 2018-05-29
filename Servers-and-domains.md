@@ -10,23 +10,13 @@ The Open Food Network is still developing quickly and the server requirements ch
 
 #### Production
 
-* name: ip-10-244-3-155, openfoodnetwork.org.au
-* CPU: 4 x Intel(R) Xeon(R) CPU E5-2680 v2 @ 2.80GHz
-* [CPU benchmark](#example): total time: 10.5587s, event min: 1.05ms
-* Memory: 7.5GB + 1GB swap
-* Provider: Amazon c3.xlarge
-* Operating System: Ubuntu 14.04
-* Monthly transfer: ~ 81 GB (31 GB visitor traffic + 30 GB backups + 20 GB assets on S3)
-
-#### Production
-
 * name: prod2.openfoodnetwork.org.au
 * CPU: 4 x Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz
 * CPU benchmark: total time: 13.0084s, event min: 1.29ms
 * Memory: 7.5GB + 1GB swap
 * Provider: Rimu hosting VPS with SSD
 * Operating System: Ubuntu 16.04.3 LTS
-* Monthly transfer: ?
+* Monthly transfer: ~ 100 GB (before on AWS we got this brakedown: 31 GB visitor traffic + 30 GB backups + 20 GB assets on S3)
 
 #### Staging
 
