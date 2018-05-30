@@ -28,10 +28,11 @@ The Open Food Network is still developing quickly and the server requirements ch
 
 #### Production
 
+* name: production18 (openfoodnetwork.org.uk)
 * CPU: 2
 * Memory: 8GB
 * Provider: Digital Ocean
-* Operating System: Ubuntu 12.04
+* Operating System: Ubuntu 16.04.4
 
 #### Staging
 
@@ -45,6 +46,7 @@ The Open Food Network is still developing quickly and the server requirements ch
 * CPU: 2 x Intel(R) Xeon(R) CPU E5-2630L v2 @ 2.40GHz
 * Memory: 2GB
 * Provider: DigitalOcean
+* Operating System: Ubuntu 14.04
 
 
 ### France
