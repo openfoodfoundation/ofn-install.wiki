@@ -10,7 +10,9 @@ The Open Food Network is still developing quickly and the server requirements ch
 
 #### Production
 
-* name: prod2.openfoodnetwork.org.au
+##### prod2.openfoodnetwork.org.au
+
+* URL: https://openfoodnetwork.org.au
 * CPU: 4 x Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz
 * CPU benchmark: total time: 13.0084s, event min: 1.29ms
 * Memory: 7.5GB + 1GB swap
@@ -20,15 +22,21 @@ The Open Food Network is still developing quickly and the server requirements ch
 
 #### Staging
 
+##### staging1.openfood.com.au
+
+* URL: https://staging1.openfood.com.au/
 * CPU: 2 x Intel(R) Xeon(R) CPU E5-2630 0 @ 2.30GHz
 * Memory: 2GB + 4GB swap
+* Provider: [Web24](https://hspc.web24.net.au/)
 * Operating System: Ubuntu 12.04
 
 ### UK
 
 #### Production
 
-* name: production18 (openfoodnetwork.org.uk)
+##### production18
+
+* URL: https://openfoodnetwork.org.uk
 * CPU: 2
 * Memory: 8GB
 * Provider: Digital Ocean
@@ -36,6 +44,9 @@ The Open Food Network is still developing quickly and the server requirements ch
 
 #### Staging
 
+##### staging.openfoodnetwork.org.uk
+
+* URL: https://staging.openfoodnetwork.org.uk/
 * CPU: 2
 * Memory: 2GB
 * Provider: Digital Ocean
@@ -43,6 +54,7 @@ The Open Food Network is still developing quickly and the server requirements ch
 
 ### Canada
 
+* URL: https://openfoodnetwork.ca/
 * CPU: 2 x Intel(R) Xeon(R) CPU E5-2630L v2 @ 2.40GHz
 * Memory: 2GB
 * Provider: DigitalOcean
@@ -53,6 +65,7 @@ The Open Food Network is still developing quickly and the server requirements ch
 
 #### Production
 
+* URL: https://openfoodfrance.org/
 * CPU: 1
 * Memory: 2GB
 * Provider: OVH
@@ -60,6 +73,7 @@ The Open Food Network is still developing quickly and the server requirements ch
 
 #### Staging
 
+* URL: https://staging.openfoodfrance.fr/
 * CPU: 1
 * Memory: 4GB
 * Provider: OVH
@@ -69,6 +83,7 @@ The Open Food Network is still developing quickly and the server requirements ch
 
 #### Production
 
+* URL: https://openfoodnetwork.no/
 * CPU: 2
 * Memory: 2GB
 * Provider: DigitalOcean
@@ -78,6 +93,8 @@ The Open Food Network is still developing quickly and the server requirements ch
 ### Mexico
 
 #### Staging
+
+* URL: ?
 * CPU: 2
 * Memory: 3GB
 * Provider: [Ecobytes](https://ecobytes.net/)
@@ -89,7 +106,9 @@ Please add your. Here are some hints how to gather the data.
 
 #### Example
 
-* Name: www.example.org
+##### Server name
+
+* URL: https://www.example.org
 * CPU: `cat /proc/cpuinfo`
 * CPU benchmark: `sysbench --test=cpu --cpu-max-prime=10000 run`
 * Memory: `free`
