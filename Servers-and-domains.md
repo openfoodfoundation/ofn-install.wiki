@@ -70,18 +70,18 @@ The Open Food Network is still developing quickly and the server requirements ch
 #### Production
 
 * URL: https://openfoodfrance.org/
-* CPU: 1
+* CPU: 1 x Intel Core Processor (Haswell, no TSX) 64bits 3000GHz 4096 KB cache
 * Memory: 2GB
 * Provider: OVH
-* Operating System: Ubuntu 14.04
+* Operating System: Ubuntu 14.04.05
 
 #### Staging
 
 * URL: https://staging.openfoodfrance.fr/
-* CPU: 1
+* CPU: 1 x Intel Core Processor (Haswell, no TSX) 64bits 2400GHz 4096 KB cache
 * Memory: 4GB
 * Provider: OVH
-* Operating System: Ubuntu 14.04
+* Operating System: Ubuntu 14.04.05
 
 ### Norway
 
