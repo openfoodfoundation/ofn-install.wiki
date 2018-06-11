@@ -1,4 +1,4 @@
-Vagrant can be used for testing the provisioning and deployment processes locally. You will need a recent version of Vagrant. ~~This process has been tested with Vagrant 1.8.4.~~ (A lot has changed since the last successful tests.)
+Vagrant can be used for testing the provisioning and deployment processes locally. You will need a recent version of [Vagrant](https://www.vagrantup.com/docs/installation/). Vagrant also requires a VM provider, and ours is set up to work with [Virtualbox](https://www.virtualbox.org/wiki/Downloads). ~~This process has been tested with Vagrant 1.8.4.~~ (A lot has changed since the last successful tests.)
 
 ## Building the Vagrant server
 
