@@ -54,7 +54,7 @@ The Open Food Network is still developing quickly and the server requirements ch
 * CPU: 2
 * Memory: 2GB
 * Provider: Digital Ocean
-* Operating System: Ubuntu 12.04
+* Operating System: Ubuntu 16.04
 
 ### Canada
 
