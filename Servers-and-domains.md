@@ -93,6 +93,35 @@ The Open Food Network is still developing quickly and the server requirements ch
 * Provider: DigitalOcean
 * Operating System: Ubuntu 14.04
 
+### Katuma
+
+#### Production
+
+* URL: https://alpha.katuma.org/ (I hope soon https://app.katuma.org/)
+* CPU: Intel(R) Atom(TM) CPU  C2750  @ 2.40GHz
+* CPU benchmark: `sysbench --test=cpu --cpu-max-prime=10000 run`
+* Memory: 2 GB
+* Provider: Scaleway
+* Operating System: Ubuntu 16.04.1 LTS
+* Monthly transfer: 
+* Image hosting: local
+* Backups: none
+* Email: Mandrill
+* Payments: which payment gateways do you use? none. People only by cash for now.
+
+#### Staging
+
+* URL: https://staging.katuma.org
+* CPU: Intel(R) Atom(TM) CPU C3955 @ 2.10GHz
+* CPU benchmark: `sysbench --test=cpu --cpu-max-prime=10000 run`
+* Memory: 4 GB
+* Provider: Scaleway
+* Operating System: Ubuntu 16.04.1 LTS
+* Monthly transfer: 
+* Image hosting: local
+* Backups: none
+* Email: Mandrill
+* Payments: which payment gateways do you use? none. People only by cash for now.
 
 ### Mexico
 
