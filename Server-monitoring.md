@@ -36,7 +36,7 @@ The different alert times are configured via alert groups. We have separate grou
 - Go to the "Apps" section and add _two_ apps, and add each check to one app. The name you assign to these will be displayed in any alerts, so make sure the names are descriptive, e.g. make an app called "UK DelayedJob" and assign the delayed job Check you created in the first step.
 - Go to the Admin tab to add any email contacts to receive alerts. At this point you can create a Slack integration as well. Go to: https://openfoodnetwork.slack.com/apps/manage/custom-integrations and click through "Incoming Webhooks" and "Add an integration". Choose a channel, or create a new one for your instance's alerts, e.g. `#uk-monitoring`. The page will then give you a Slack Webhook URL once it's set up. Go back to HappyApps and add a new contact under Admin / Contacts, alongside any email contacts. You can then paste the Slack Webhook URL in there and save as a new contact.
 - Go to the "Alert Rules" section in the Admin tab and set the default rule to alert on all apps/checks. Here you can choose "Add Recipients" and add each of the contacts you have created.
-- You can also add any number of users to HappyApps that con log in or configure the alerts under Admin / Users.
+- You can also add any number of users to HappyApps that can log in or configure the alerts under Admin / Users.
 
 ## Monit
 
