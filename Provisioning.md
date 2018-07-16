@@ -38,12 +38,6 @@ Run the provisioning and deploy plays with the `site.yml` playbook. The `invento
 ansible-playbook --limit=au-staging site.yml
 ```
 
-Or on Vagrant (overriding the default:
-
-```sh
-ansible-playbook -i inventory/dev --e user=vagrant site.yml
-```
-
 This step can take a long time. And you might need to tweak your SSH configuration to [prevent timeouts](http://unix.stackexchange.com/questions/3026/what-do-the-options-serveraliveinterval-and-clientaliveinterval-in-sshd-conf).
 
 
