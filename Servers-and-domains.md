@@ -8,6 +8,8 @@ The Open Food Network is still developing quickly and the server requirements ch
 
 ### Australia
 
+Main contact: [mkllnk](https://github.com/mkllnk/)
+
 #### Production
 
 ##### prod2.openfoodnetwork.org.au
@@ -36,6 +38,8 @@ The Open Food Network is still developing quickly and the server requirements ch
 
 ### UK
 
+Main contact: [Matt-Yorkley](https://github.com/Matt-Yorkley)
+
 #### Production
 
 ##### production18
@@ -58,6 +62,8 @@ The Open Food Network is still developing quickly and the server requirements ch
 
 ### Canada
 
+Main contact: [mkllnk](https://github.com/mkllnk/)
+
 * URL: https://openfoodnetwork.ca/
 * CPU: 2 x Intel(R) Xeon(R) CPU E5-2630L v2 @ 2.40GHz
 * Memory: 2GB
@@ -66,6 +72,8 @@ The Open Food Network is still developing quickly and the server requirements ch
 
 
 ### France
+
+Main contact: [François Turbelin ](https://github.com/orgs/openfoodfoundation/people/pacodelaluna)
 
 #### Production
 
@@ -85,6 +93,8 @@ The Open Food Network is still developing quickly and the server requirements ch
 
 ### Norway
 
+[Sigmund Petersen ](https://github.com/orgs/openfoodfoundation/people/sigmundpetersen)
+
 #### Production
 
 * URL: https://openfoodnetwork.no/
@@ -94,6 +104,8 @@ The Open Food Network is still developing quickly and the server requirements ch
 * Operating System: Ubuntu 14.04
 
 ### Katuma
+
+Main contact: [Pau Pérez Fabregat](https://github.com/orgs/openfoodfoundation/people/sauloperez)
 
 #### Production
 
@@ -125,6 +137,8 @@ The Open Food Network is still developing quickly and the server requirements ch
 
 ### Mexico
 
+Main contact: ?
+
 #### Staging
 
 * URL: ?
@@ -138,6 +152,8 @@ The Open Food Network is still developing quickly and the server requirements ch
 Please add your. Here are some hints how to gather the data.
 
 #### Example
+
+Main Contact: [mkllnk](https://github.com/mkllnk/)
 
 ##### Server name
 
