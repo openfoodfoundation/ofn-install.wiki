@@ -93,7 +93,7 @@ Main contact: [François Turbelin ](https://github.com/orgs/openfoodfoundation/p
 
 ### Norway
 
-[Sigmund Petersen ](https://github.com/orgs/openfoodfoundation/people/sigmundpetersen)
+Main contact: [Sigmund Petersen ](https://github.com/orgs/openfoodfoundation/people/sigmundpetersen)
 
 #### Production
 
