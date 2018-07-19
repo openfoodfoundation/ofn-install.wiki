@@ -38,7 +38,3 @@ The different alert times are configured via alert groups. We have separate grou
 - Go to the "Alert Rules" section in the Admin tab and set the default rule to alert on all apps/checks. Here you can choose "Add Recipients" and add each of the contacts you have created.
 - You can also add any number of users to HappyApps that can log in or configure the alerts under Admin / Users.
 
-## Monit
-
-Monit is configured to check that delayed job is running. See [here](https://github.com/openfoodfoundation/openfoodnetwork/wiki/Delayed-job) for more info.
-
