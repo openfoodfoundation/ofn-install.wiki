@@ -8,7 +8,7 @@ Add ssh keys for your core sysadmins, and give access to some backup sysadmins i
 
 ### Server Monitoring
 
-Set up [Server Monitoring] for receiving alerts if the server goes down. If you add an integration with Slack, you can have alerts sent to a private channel for your instance's alerts, and invite your core and backup sysadmins to that channel.
+Set up [Server Monitoring] for receiving alerts if the server goes down. If you add an integration with Slack, you can have alerts sent to a private channel for your instance's alerts, and invite your core and backup sysadmins to that channel so they receive your alerts too.
 
 
 # Tips and tricks
