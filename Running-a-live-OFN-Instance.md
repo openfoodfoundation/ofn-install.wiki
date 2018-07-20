@@ -4,7 +4,7 @@ When running a live instance you should consider the following:
 
 ### Backup sysadmins
 
-Add ssh keys for your core sysadmins, and some give access to some backup sysadmins in case your core team is unavailable during an emergency. This should be done by making a PR to ofn-install to add any new keys in [/files/keys] and naming the sysadmins in your `group_vars` file, e.g: [/inventory/group_vars/uk.yml]
+Add ssh keys for your core sysadmins, and give access to some backup sysadmins in case your core team is unavailable during an emergency. This should be done by making a PR to ofn-install to add any new keys in [/files/keys] and naming the sysadmins in your `group_vars` file, e.g: [/inventory/group_vars/uk.yml]
 
 ### Server Monitoring
 
