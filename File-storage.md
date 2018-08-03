@@ -34,7 +34,7 @@ For each server:
 * Click S3 service.
 * Click "Create Bucket".
 * Enter a suitable name, e.g. `ofn-uk-staging` (check the [rules](http://docs.aws.amazon.com/AmazonS3/latest/dev/BucketRestrictions.html)).
-* Select region `US Standard` (assumption by current scripts)
+* Select region `US East (N. Virginia)` aka `us-east-1` (currently we have to choose this default option because of the way Spree creates endpoints for S3 assets)
 * Click "Create".
 
 You can use this setup for database [[backups]] as well.
