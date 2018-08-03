@@ -24,7 +24,7 @@ bin/setup
 
 ## Setup a server instance
 
-You will need to set up an instance of [Ubuntu "Trusty Tahr" x64 server](https://wiki.ubuntu.com/TrustyTahr/ReleaseNotes) (a.k.a. *an Ubuntu Trusty 64 box*), though this may work on other Debian based systems too. See current [[servers and domains]] to get an idea of what other teams have used.
+You will need to set up an instance of [Ubuntu "Xenial Xerus" x64 server](https://wiki.ubuntu.com/XenialXerus/ReleaseNotes) (a.k.a. *an Ubuntu Xenial 64 box*), though this may work on other Debian based systems too. See current [[servers and domains]] to get an idea of what other teams have used.
 
 You will need to ensure Python2.7 is installed on your server, and that /usr/bin/python points to Python2.7. 
 
