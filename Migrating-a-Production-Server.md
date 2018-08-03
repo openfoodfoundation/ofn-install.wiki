@@ -1,7 +1,10 @@
 This entry is WIP.
 
+### Setting up the new server
 
-#### Custom assets
+Add a new entry in your copy of ofn-install in the `/inventory/hosts` file, and a new directory in `/inventory/host_vars/` for the new server. Follow the normal setup for Provisioning.
+
+### Migrating custom assets
 
 The current server may have custom assets such as instance-specific logos, or PDFs with the instance's Terms and Conditions in a localised language. These are generally located under two directories: `/home/openfoodnetwork/apps/openfoodnetwork/shared/system/` and `/home/openfoodnetwork/apps/openfoodnetwork/shared/system/assets/`.
 
