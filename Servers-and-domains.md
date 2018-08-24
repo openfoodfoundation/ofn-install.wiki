@@ -41,7 +41,7 @@ Main contact: [mkllnk](https://github.com/mkllnk/)
 * URL: https://staging.openfoodnetwork.org.au
 * CPU: 1 x Intel(R) Xeon(R) CPU E5620 @ 2.40GHz
 * CPU benchmark: total time: 11.1628s, event min: 1.09ms
-* Memory: 2GB + 64MB swap
+* Memory: 2GB + 640MB swap
 * Provider: Rimu hosting
 * Operating System: Ubuntu 16.04.5 LTS
 * Monthly transfer: ?
