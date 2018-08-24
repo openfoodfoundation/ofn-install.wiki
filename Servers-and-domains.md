@@ -32,9 +32,22 @@ Main contact: [mkllnk](https://github.com/mkllnk/)
 
 * URL: https://staging1.openfood.com.au/
 * CPU: 2 x Intel(R) Xeon(R) CPU E5-2630 0 @ 2.30GHz
-* Memory: 2GB + 4GB swap
+* Memory: 1GB + 512MB swap
 * Provider: [Web24](https://hspc.web24.net.au/)
 * Operating System: Ubuntu 12.04
+
+##### staging.openfoodnetwork.org.au
+
+* URL: https://staging.openfoodnetwork.org.au
+* CPU: 1 x Intel(R) Xeon(R) CPU E5620 @ 2.40GHz
+* CPU benchmark: total time: 11.1628s, event min: 1.09ms
+* Memory: 2GB + 64MB swap
+* Provider: Rimu hosting
+* Operating System: Ubuntu 16.04.5 LTS
+* Monthly transfer: ?
+* Image hosting: local
+* Backups: none
+* Email: Gmail
 
 ### UK
 
