@@ -27,7 +27,7 @@
 * [[File storage]]
 * [[Backups]]
 * [[Server monitoring]]
-* [[Issue reporting]]
+* [[Issue reporting (Bugsnag) | Issue reporting]]
 * [[Discourse integration]]
 
 **Contributing**
