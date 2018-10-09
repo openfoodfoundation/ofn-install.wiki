@@ -58,18 +58,24 @@ Main contact: [Matt-Yorkley](https://github.com/Matt-Yorkley)
 ##### production18
 
 * URL: https://openfoodnetwork.org.uk
-* CPU: 2
+* CPU: 4 (Intel(R) Xeon(R) CPU E5-2650L v3 @ 1.80GHz)
 * Memory: 8GB
 * Provider: Digital Ocean
 * Operating System: Ubuntu 16.04.4
+* Image hosting: Amazon S3
+* Backups: Amazon S3 (every 4 hours)
+* Email: Sendgrid
+* Payments: Stripe, Paypal
+* Monitoring: HappyApps
+* Other services: Bugsnag, Skylight, Zapier
 
 #### Staging
 
 ##### staging.openfoodnetwork.org.uk
 
 * URL: https://staging.openfoodnetwork.org.uk/
-* CPU: 2
-* Memory: 2GB
+* CPU: 4
+* Memory: 8GB
 * Provider: Digital Ocean
 * Operating System: Ubuntu 16.04
 
@@ -91,10 +97,10 @@ Main contact: [François Turbelin ](https://github.com/orgs/openfoodfoundation/p
 #### Production
 
 * URL: https://openfoodfrance.org/
-* CPU: 2 x Intel Core Processor (Haswell, no TSX) 64bits 3000GHz 4096 KB cache
-* Memory: 4GB
+* CPU: 1 x Intel Core Processor (Haswell, no TSX) 64bits 3000GHz 4096 KB cache
+* Memory: 2GB
 * Provider: OVH
-* Operating System: Ubuntu 16.04.5 LTS
+* Operating System: Ubuntu 14.04.05
 
 #### Staging
 
