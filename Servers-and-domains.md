@@ -58,7 +58,7 @@ Main contact: [Matt-Yorkley](https://github.com/Matt-Yorkley)
 ##### production18
 
 * URL: https://openfoodnetwork.org.uk
-* CPU: 4 (Intel(R) Xeon(R) CPU E5-2650L v3 @ 1.80GHz)
+* CPU: 4x Intel(R) Xeon(R) CPU E5-2650L v3 @ 1.80GHz
 * Memory: 8GB
 * Provider: Digital Ocean
 * Operating System: Ubuntu 16.04.4
@@ -74,7 +74,7 @@ Main contact: [Matt-Yorkley](https://github.com/Matt-Yorkley)
 ##### staging.openfoodnetwork.org.uk
 
 * URL: https://staging.openfoodnetwork.org.uk/
-* CPU: 4
+* CPU: 4x Intel(R) Xeon(R) CPU E5-2630L v2 @ 2.40GHz
 * Memory: 8GB
 * Provider: Digital Ocean
 * Operating System: Ubuntu 16.04
