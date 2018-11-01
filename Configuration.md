@@ -36,7 +36,7 @@ Copy and rename `inventory/group_vars/_example.yml` and add the configuration fo
 * locale: See the [list of locales](https://github.com/spree-contrib/spree_i18n/tree/master/config/locales) supported by Spree.
 * language: Use the locale and add `.UTF8`. Locale should be formatted as `en_GB`.
 * language_packages:
-* l10n_repo: Create a `l10n_xx` localization project (see Seed data below)
+* l10n_repo: Create a `l10n_xx` localization project (see [Seed data](https://github.com/openfoodfoundation/ofn-install/wiki/Setup#seed-data))
 * timezone: Run `bundle exec rake time:zones:all` to find an appropriate timezone value.
 * developer_email: Used for the Let's Encrypt email settings (SSL certificate)
 * users_sysadmin: List of usernames of [system administrators](Configuration#system-administrators) that will have access to the server through SSH
