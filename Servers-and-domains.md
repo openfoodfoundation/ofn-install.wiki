@@ -100,8 +100,13 @@ Main contact: [François Turbelin ](https://github.com/orgs/openfoodfoundation/p
 * CPU: 2 x Intel Core Processor (Haswell, no TSX) @ 2.9GHz
 * Memory: 4GB
 * Provider: OVH
-* Image hosting: Amazon S3
 * Operating System: Ubuntu 16.04
+* Image hosting: Amazon S3
+* Backups: Amazon S3 (every day)
+* Email: Sendgrid
+* Payments: Stripe
+* Monitoring: HappyApps
+* Other services: Bugsnag, Skylight
 
 #### Staging
 
