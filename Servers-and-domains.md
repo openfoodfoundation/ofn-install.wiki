@@ -28,14 +28,6 @@ Main contact: [mkllnk](https://github.com/mkllnk/)
 
 #### Staging
 
-##### staging1.openfood.com.au
-
-* URL: https://staging1.openfood.com.au/
-* CPU: 2 x Intel(R) Xeon(R) CPU E5-2630 0 @ 2.30GHz
-* Memory: 1GB + 512MB swap
-* Provider: [Web24](https://hspc.web24.net.au/)
-* Operating System: Ubuntu 12.04
-
 ##### staging.openfoodnetwork.org.au
 
 * URL: https://staging.openfoodnetwork.org.au
