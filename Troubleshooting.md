@@ -22,5 +22,5 @@ There are several solutions to this.
 
 * *Add a swap file:* If you run out of memory during a deploy or other administration tasks, extending your memory with a swap file is the easiest solution. Your tasks will be slow, but not crash. So do this only for infrequent tasks.
 * *Restart the server / the app:* If your server is running for a long time, it might occupy more memory than it actually needs. While we are working on methods to reduce the long-term memory usage, a restart may still help in the short term.
-* *Upgrade the server:* If you face memory shortages frequently, you have to upgrade the server. Have a look at our current [[Server Specifications]] to get an idea of what is needed.
+* *Upgrade the server:* If you face memory shortages frequently, you have to upgrade the server. Have a look at our current [[server specifications|Servers and domains]] to get an idea of what is needed.
 * *Optimise the code:* You are more than welcome to improve the performance of the Open Food Network and open a pull request.
