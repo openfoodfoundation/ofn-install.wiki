@@ -88,25 +88,34 @@ Main contact: [François Turbelin ](https://github.com/orgs/openfoodfoundation/p
 
 #### Production
 
-* URL: https://openfoodfrance.org/ (Pack VPS 2016 Cloud 3)
-* CPU: 4 x Intel Core Processor (Haswell, no TSX) @ 2.9GHz
+* URL: https://openfoodfrance.org
+* CPU: 4 x Intel Core Processor (Haswell, no TSX) @ 3.1GHz - 
+* CPU benchmark: total time: 7.8870s, event min: 0.79ms
 * Memory: 8GB
-* Provider: OVH
-* Operating System: Ubuntu 16.04
+* Provider: OVH - https://www.ovh.com - VPS 2016 Cloud 3
+* Operating System: Ubuntu 16.04.5 LTS
+* Monthly transfer: Good question
 * Image hosting: Amazon S3
 * Backups: Amazon S3 (every day)
 * Email: Sendgrid
 * Payments: Stripe
-* Monitoring: HappyApps
-* Other services: Bugsnag, Skylight
+* Monitoring: HappyApps (uptime), Bugsnag (errors), Skylight (resources)
 
 #### Staging
 
-* URL: https://staging.openfoodfrance.fr/
-* CPU: 1 x Intel Core Processor (Haswell, no TSX) 64bits 2400GHz 4096 KB cache
+* URL: https://staging.openfoodfrance.org (DOWN - Work in progress)
+* CPU: 1 x Intel Core Processor (Haswell, no TSX) @ 2.4GHz - 4096 KB cache
+* CPU benchmark: total time: 12.4690s, event min: 1.34ms
 * Memory: 4GB
-* Provider: OVH
-* Operating System: Ubuntu 14.04.05
+* Provider: OVH - https://www.ovh.com - VPS 2016 SSD 2
+* Operating System: Ubuntu 14.04.5 LTS
+* Monthly transfer: Not much
+* Image hosting: Local
+* Backups: None
+* Email: Sendgrid
+* Payments: Stripe
+* Monitoring: logs
+
 
 ### Norway
 
