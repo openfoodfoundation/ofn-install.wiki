@@ -88,9 +88,9 @@ Main contact: [François Turbelin ](https://github.com/orgs/openfoodfoundation/p
 
 #### Production
 
-* URL: https://openfoodfrance.org/
-* CPU: 2 x Intel Core Processor (Haswell, no TSX) @ 2.9GHz
-* Memory: 4GB
+* URL: https://openfoodfrance.org/ (Pack VPS 2016 Cloud 3)
+* CPU: 4 x Intel Core Processor (Haswell, no TSX) @ 2.9GHz
+* Memory: 8GB
 * Provider: OVH
 * Operating System: Ubuntu 16.04
 * Image hosting: Amazon S3
