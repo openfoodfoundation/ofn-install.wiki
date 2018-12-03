@@ -125,7 +125,7 @@ Main contact: [Sigmund Petersen ](https://github.com/sigmundpetersen)
 
 * URL: https://openfoodnetwork.no/
 * CPU: 2
-* Memory: 2GB
+* Memory: 4GB
 * Provider: DigitalOcean
 * Operating System: Ubuntu 14.04
 
