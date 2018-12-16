@@ -14,31 +14,18 @@ The `provision.yml` playbook installs packages such as curl and git, then instal
   [Postgresql]: https://www.postgresql.org/
   [Unicorn]: http://unicorn.bogomips.org/
 
+## First time: run the site.yml playbook
 
-## Running Ansible playbooks
-
-Add `-vvvv` for greater debug output.
-
-
-## Default user
-
-Ansible needs at least one user created on the system so that it can run and install software as that user. An `ofn-admin` user account is now created at the start of the provisioning playbook.
-
-Run the playbook `default_user` first of all to create the `ofn-admin` user and copy the SSH keys.
+If the server you are provisioning has not been set up or provisioned before, you can run the `site.yml` playbook. This will run through the three main playbooks for: `setup`, `provision`, and `deploy`. The `setup` playbook includes adding the correct user accounts to the server.
 
 ```sh
-ansible-playbook playbooks/default_user.yml --limit=staging
-```
-
-## Run the site install playbook
-
-Run the provisioning and deploy plays with the `site.yml` playbook. The `inventory/hosts` file is used by default (defined in `ansible.cfg`):
-
-```sh
-ansible-playbook --limit=au-staging site.yml
+ansible-playbook site.yml --limit=au-staging
 ```
 
 This step can take a long time. And you might need to tweak your SSH configuration to [prevent timeouts](http://unix.stackexchange.com/questions/3026/what-do-the-options-serveraliveinterval-and-clientaliveinterval-in-sshd-conf).
 
+## Running Ansible playbooks
+
+Add `-vvvv` for greater debug output.
 
 Next: [[Administration of your application server|Administration]]
