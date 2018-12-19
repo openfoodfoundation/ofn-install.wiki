@@ -25,7 +25,7 @@ But it must be set to `localhost` to work for backups.
 
 ### Files
 
-Files should be [stored on S3](File storage) directly.
+Files should be [[stored on S3|File storage]] directly.
 
 
 ## Backup to local
