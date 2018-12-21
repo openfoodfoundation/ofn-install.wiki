@@ -1,13 +1,6 @@
-|Timestamp          | Timezone   | UTC      |Instance|Server                       | Version             |
-|-------------------| ---------- | -------- |--------|---------------------------- | ------------------- |
-| yyyyMMdd-hhmmss | AEST, AEDT | +10, +11 | AU     |prod2.openfoodnetwork.org.au | 1052d9825 > v1.23.1 |
-||  |  |  |  |
-||  |  |  |  |
-||  |  |  |  |
-||  |  |  |  |
-||  |  |  |  |
-||  |  |  |  |
-||  |  |  |  |
+| Timestamp                 |Instance| Server                       | Version             |
+|---------------------------|--------|------------------------------|---------------------|
+| 2018-12-21T11:17:38+11:00 | AU     | prod2.openfoodnetwork.org.au | v1.24.0 |
 
 TODO:
 * DE
