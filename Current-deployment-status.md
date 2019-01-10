@@ -5,10 +5,10 @@
 | 2019-01-10T15:32:53+11:00 | BE     | www.openfoodnetwork.be       | v1.25.0             |
 | 2019-01-10T15:42:12+11:00 | CA     | openfoodnetwork.ca           | v1.25.0             |
 | 2019-01-10T13:20:32+00:00 | ES     | katuma.org                   | v1.25.0             |
+| 2019-01-10T15:20:42+01:00 | FR     | openfoodfrance.org           | v1.25.0             |
 
 TODO:
 * UK
-* FR
 * US
 
 ### Deploy command examples
@@ -40,3 +40,15 @@ git push canada v1.25.0:master
 ```
 ansible-playbook playbooks/deploy.yml --limit es-prod --ask-vault-pass -e "github_key=openfoodfoundation:tags/v1.25.0 @../katuma_secrets/production.yml"
 ```
+
+#### FR
+
+ssh to server and update tag in /home/ofn-admin/secrets.yml
+
+     git_version: v1.25.0
+
+back to local run:
+```
+ansible-playbook playbooks/deploy.yml --limit fr-prod -e "github_key=openfoodfoundation:tags/v1.25.0 @/home/ofn-admin/secrets.yml"
+```
+
