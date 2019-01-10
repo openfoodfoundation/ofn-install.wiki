@@ -36,7 +36,7 @@ ansible-playbook playbooks/deploy.yml --limit=be-prod
 git push canada v1.25.0:master
 ```
 
-#### Spain
+#### Katuma
 ```
 ansible-playbook playbooks/deploy.yml --limit es-prod --ask-vault-pass -e "github_key=openfoodfoundation:tags/v1.25.0 @../katuma_secrets/production.yml"
 ```
