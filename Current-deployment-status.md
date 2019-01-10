@@ -1,12 +1,37 @@
-| Timestamp                 |Instance| Server                       | Version             |
+| Timestamp `date -Iseconds`|Instance| Server                       | Version             |
 |---------------------------|--------|------------------------------|---------------------|
-| 2018-12-21T11:17:38+11:00 | AU     | prod2.openfoodnetwork.org.au | v1.24.0 |
+| 2019-01-10T15:53:14+11:00 | AU     | prod2.openfoodnetwork.org.au | v1.25.0             |
+| 2019-01-10T15:10:35+11:00 | DE     | openfoodnetwork.de           | v1.25.0             |
+| 2019-01-10T15:32:53+11:00 | BE     | www.openfoodnetwork.be       | v1.25.0             |
+| 2019-01-10T15:42:12+11:00 | CA     | openfoodnetwork.ca           | v1.25.0             |
 
 TODO:
-* DE
-* BE
 * UK
 * FR
 * KA
-* CA
 * US
+
+### Deploy command examples
+
+#### Australia
+```
+git push production v1.25.0:master
+```
+
+#### Germany
+```
+(cd ../ofn-de-secrets && git pull)
+ansible-playbook playbooks/provision.yml --limit=de-prod -e "@../ofn-de-secrets/production.yml" --ask-vault-pass
+ansible-playbook playbooks/deploy.yml --limit=de-prod -e "@../ofn-de-secrets/production.yml" --ask-vault-pass
+```
+
+#### Belgium
+```
+scp ofn-admin@openfoodnetwork.be:secrets.yml inventory/host_vars/www.openfoodnetwork.be/
+ansible-playbook playbooks/deploy.yml --limit=be-prod
+```
+
+#### Canada
+```
+git push canada v1.25.0:master
+```
