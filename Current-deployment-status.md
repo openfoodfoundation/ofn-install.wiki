@@ -22,13 +22,13 @@ git push production v1.25.0:master
 ```
 (cd ../ofn-de-secrets && git pull)
 ansible-playbook playbooks/provision.yml --limit=de-prod -e "@../ofn-de-secrets/production.yml" --ask-vault-pass
-ansible-playbook playbooks/deploy.yml --limit=de-prod -e "@../ofn-de-secrets/production.yml" --ask-vault-pass
+ansible-playbook playbooks/deploy.yml --limit=de-prod -e "@../ofn-de-secrets/production.yml" -e "git_version=v1.25.0" --ask-vault-pass
 ```
 
 #### Belgium
 ```
 scp ofn-admin@openfoodnetwork.be:secrets.yml inventory/host_vars/www.openfoodnetwork.be/
-ansible-playbook playbooks/deploy.yml --limit=be-prod
+ansible-playbook playbooks/deploy.yml --limit=be-prod -e "git_version=v1.25.0"
 ```
 
 #### Canada
