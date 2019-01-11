@@ -6,10 +6,10 @@
 | 2019-01-10T15:42:12+11:00 | CA     | openfoodnetwork.ca           | v1.25.0             |
 | 2019-01-10T13:20:32+00:00 | ES     | katuma.org                   | v1.25.0             |
 | 2019-01-10T15:20:42+01:00 | FR     | openfoodfrance.org           | v1.25.0             |
+| 2019-01-10T18:39:44-06:00 | US     | openfoodnetwork.net          | v1.25.0             |
 
 TODO:
 * UK
-* US
 
 ### Deploy command examples
 
