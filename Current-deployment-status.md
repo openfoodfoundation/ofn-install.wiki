@@ -7,9 +7,8 @@
 | 2019-01-10T13:20:32+00:00 | ES     | katuma.org                   | v1.25.0             |
 | 2019-01-10T15:20:42+01:00 | FR     | openfoodfrance.org           | v1.25.0             |
 | 2019-01-10T18:39:44-06:00 | US     | openfoodnetwork.net          | v1.25.0             |
+| 2019-02-01T23:57:42+00:00 | UK     | openfoodnetwork.org.uk       | v1.26.0             |
 
-TODO:
-* UK
 
 ### Deploy command examples
 
@@ -24,7 +23,6 @@ git push production v1.25.0:master
 ansible-playbook playbooks/provision.yml --limit=de-prod -e "@../ofn-de-secrets/production.yml" --ask-vault-pass
 ansible-playbook playbooks/deploy.yml --limit=de-prod -e "@../ofn-de-secrets/production.yml" -e "git_version=v1.25.0" --ask-vault-pass
 ```
-
 #### Belgium
 ```
 scp ofn-admin@openfoodnetwork.be:secrets.yml inventory/host_vars/www.openfoodnetwork.be/
@@ -52,3 +50,7 @@ back to local run:
 ansible-playbook playbooks/deploy.yml --limit fr-prod -e "github_key=openfoodfoundation:tags/v1.25.0 @/home/ofn-admin/secrets.yml"
 ```
 
+#### UK
+```
+scp ofn-admin@openfoodnetwork.org.uk:secrets.yml inventory/host_vars/www.openfoodnetwork.org.uk/
+ansible-playbook playbooks/deploy.yml --limit=uk-prod -e "git_version=v1.26.0"
