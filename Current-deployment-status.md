@@ -1,13 +1,13 @@
-| Timestamp `date -Iseconds`|Instance| Server                       | Version             |
-|---------------------------|--------|------------------------------|---------------------|
-| 2019-01-10T15:53:14+11:00 | AU     | prod2.openfoodnetwork.org.au | v1.25.0             |
-| 2019-01-31T13:59:53+11:00 | CA     | openfoodnetwork.ca           | v1.26.0             |
-| 2019-01-10T18:39:44-06:00 | US     | openfoodnetwork.net          | v1.25.0             |
-| 2019-01-10T15:32:53+11:00 | BE     | www.openfoodnetwork.be       | v1.25.0             |
-| 2019-01-10T15:10:35+11:00 | DE     | openfoodnetwork.de           | v1.25.0             |
-| 2019-02-11T16:42:56+00:00 | ES     | katuma.org                   | v1.26.1             |
-| 2019-01-10T15:20:42+01:00 | FR     | openfoodfrance.org           | v1.25.0             |
-| 2019-02-11T16:43:45+00:00 | UK     | openfoodnetwork.org.uk       | v1.26.1             |
+| Timestamp `date -Iseconds`|Instance| Server                              | Version             |
+|---------------------------|--------|-------------------------------------|---------------------|
+| 2019-01-10T15:53:14+11:00 | AU     | http://prod2.openfoodnetwork.org.au | v1.25.0             |
+| 2019-01-31T13:59:53+11:00 | CA     | http://openfoodnetwork.ca           | v1.26.0             |
+| 2019-01-10T18:39:44-06:00 | US     | http://openfoodnetwork.net          | v1.25.0             |
+| 2019-01-10T15:32:53+11:00 | BE     | http://www.openfoodnetwork.be       | v1.25.0             |
+| 2019-01-10T15:10:35+11:00 | DE     | http://openfoodnetwork.de           | v1.25.0             |
+| 2019-02-11T16:42:56+00:00 | ES     | http://katuma.org                   | v1.26.1             |
+| 2019-02-11T17:50:01+01:00 | FR     | http://openfoodfrance.org           | v1.26.1             |
+| 2019-02-11T16:43:45+00:00 | UK     | http://openfoodnetwork.org.uk       | v1.26.1             |
 
 
 ### Deploy command examples
