@@ -2,7 +2,7 @@
 |---------------------------|--------|-------------------------------------|---------------------|
 | 2019-01-10T15:53:14+11:00 | AU     | http://prod2.openfoodnetwork.org.au | v1.25.0             |
 | 2019-01-31T13:59:53+11:00 | CA     | http://openfoodnetwork.ca           | v1.26.0             |
-| 2019-01-10T18:39:44-06:00 | US     | http://openfoodnetwork.net          | v1.25.0             |
+| 2019-02-11T21:40:47-06:00 | US     | http://openfoodnetwork.net          | v1.26.1             |
 | 2019-01-10T15:32:53+11:00 | BE     | http://www.openfoodnetwork.be       | v1.25.0             |
 | 2019-01-10T15:10:35+11:00 | DE     | http://openfoodnetwork.de           | v1.25.0             |
 | 2019-02-11T16:42:56+00:00 | ES     | http://katuma.org                   | v1.26.1             |
