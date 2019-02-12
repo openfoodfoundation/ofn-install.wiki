@@ -1,13 +1,15 @@
-| Timestamp `date -Iseconds`|Instance| Server                              | Version             |
-|---------------------------|--------|-------------------------------------|---------------------|
-| 2019-01-10T15:53:14+11:00 | AU     | http://prod2.openfoodnetwork.org.au | v1.25.0             |
-| 2019-01-31T13:59:53+11:00 | CA     | http://openfoodnetwork.ca           | v1.26.0             |
-| 2019-02-11T21:40:47-06:00 | US     | http://openfoodnetwork.net          | v1.26.1             |
-| 2019-01-10T15:32:53+11:00 | BE     | http://www.openfoodnetwork.be       | v1.25.0             |
-| 2019-01-10T15:10:35+11:00 | DE     | http://openfoodnetwork.de           | v1.25.0             |
-| 2019-02-11T16:42:56+00:00 | ES     | http://katuma.org                   | v1.26.1             |
-| 2019-02-11T17:50:01+01:00 | FR     | http://openfoodfrance.org           | v1.26.1             |
-| 2019-02-11T16:43:45+00:00 | UK     | http://openfoodnetwork.org.uk       | v1.26.1             |
+Ordered by timezone, not considering seasonal adjustments. If there are multiple zones we guess the zone with the most users.
+
+|Timezone|Instance| Server                              | Version | Timestamp `date -Iseconds`|
+|--------|--------|-------------------------------------|---------|---------------------------|
+| UTC+11 | AU     | http://prod2.openfoodnetwork.org.au | v1.25.0 | 2019-01-10T15:53:14+11:00 |
+| UTC+01 | DE     | http://openfoodnetwork.de           | v1.26.1 | 2019-02-12T15:51:32+11:00 |
+| UTC+01 | BE     | http://www.openfoodnetwork.be       | v1.25.0 | 2019-01-10T15:32:53+11:00 |
+| UTC+01 | FR     | http://openfoodfrance.org           | v1.26.1 | 2019-02-11T17:50:01+01:00 |
+| UTC+01 | ES     | http://katuma.org                   | v1.26.1 | 2019-02-11T16:42:56+00:00 |
+| UTC+00 | UK     | http://openfoodnetwork.org.uk       | v1.26.1 | 2019-02-11T16:43:45+00:00 |
+| UTC-05 | CA     | http://openfoodnetwork.ca           | v1.26.0 | 2019-01-31T13:59:53+11:00 |
+| UTC-05 | US     | http://openfoodnetwork.net          | v1.26.1 | 2019-02-11T21:40:47-06:00 |
 
 
 ### Deploy command examples
