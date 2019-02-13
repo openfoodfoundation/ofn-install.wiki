@@ -51,6 +51,7 @@ ansible-playbook playbooks/deploy.yml --limit es-prod --ask-vault-pass -e "githu
 ```
 scp ofn-admin@openfoodnetwork.org.uk:secrets.yml inventory/host_vars/www.openfoodnetwork.org.uk/
 ansible-playbook playbooks/deploy.yml --limit=uk-prod -e "git_version=v1.26.0"
+```
 
 #### Canada
 ```
