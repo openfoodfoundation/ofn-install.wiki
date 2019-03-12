@@ -7,7 +7,7 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 | UTC+01 | BE     | http://www.openfoodnetwork.be       | v1.27.0+translations |
 | UTC+01 | FR     | http://openfoodfrance.org           | v1.28.0 |
 | UTC+01 | ES     | http://katuma.org                   | v1.28.0 |
-| UTC+00 | UK     | http://openfoodnetwork.org.uk       | v1.27.0 |
+| UTC+00 | UK     | http://openfoodnetwork.org.uk       | v1.28.0 |
 | UTC-05 | CA     | http://openfoodnetwork.ca           | v1.28.0 |
 | UTC-05 | US     | http://openfoodnetwork.net          | v1.27.0 |
 
