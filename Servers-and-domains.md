@@ -77,7 +77,7 @@ Main contact: [mkllnk](https://github.com/mkllnk/)
 
 * URL: https://openfoodnetwork.ca/
 * CPU: 2 x Intel(R) Xeon(R) CPU E5-2630L v2 @ 2.40GHz
-* Memory: 2GB
+* Memory: 4 GB
 * Provider: DigitalOcean
 * Operating System: Ubuntu 14.04
 
