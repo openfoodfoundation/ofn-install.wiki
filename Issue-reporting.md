@@ -18,3 +18,5 @@ Bugsnag.configure do |config|
   config.use_ssl = true
 end
 ```
+
+Once you have set up bugsnag on your server, you will need to integrate the slack channel from the bugsnag settings page. Choose settings> projects > 'your OFN project' > Integrations > Slack . To create a new integration you will need to confirm your identity (login) and choose a slack channel (#devops-notifications). Use the default notification settings in the configuration wizard and choose save.
