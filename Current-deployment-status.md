@@ -4,10 +4,10 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 |--------|--------|-------------------------------------|---------|
 | UTC+11 | AU     | http://prod2.openfoodnetwork.org.au | v1.29.0 |
 | UTC+01 | DE     | http://openfoodnetwork.de           | v1.29.0 |
-| UTC+01 | BE     | http://www.openfoodnetwork.be       | v1.29.0 |
-| UTC+01 | FR     | http://openfoodfrance.org           | v1.29.0 |
-| UTC+01 | ES     | http://katuma.org                   | v1.29.0 |
-| UTC+00 | UK     | http://openfoodnetwork.org.uk       | v1.29.0 |
+| UTC+01 | BE     | http://www.openfoodnetwork.be       | v1.30.0 |
+| UTC+01 | FR     | http://openfoodfrance.org           | v1.30.0 |
+| UTC+01 | ES     | http://katuma.org                   | v1.30.0 |
+| UTC+00 | UK     | http://openfoodnetwork.org.uk       | v1.30.0 |
 | UTC-05 | CA     | http://openfoodnetwork.ca           | v1.29.0 |
 | UTC-05 | US     | http://openfoodnetwork.net          | v1.28.0 |
 
