@@ -2,7 +2,7 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 
 |Timezone|Instance| Server                              | Version |
 |--------|--------|-------------------------------------|---------|
-| UTC+11 | AU     | http://prod2.openfoodnetwork.org.au | v1.29.0 |
+| UTC+11 | AU     | http://prod2.openfoodnetwork.org.au | v1.30.0 |
 | UTC+01 | DE     | http://openfoodnetwork.de           | v1.30.0 |
 | UTC+01 | BE     | http://www.openfoodnetwork.be       | v1.30.0 |
 | UTC+01 | FR     | http://openfoodfrance.org           | v1.30.0 |
@@ -17,7 +17,7 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 
 #### Australia
 ```
-git push production v1.25.0:master
+git push openfoodnetwork@prod2.openfoodnetwork.org.au:apps/openfoodnetwork/current v1.30.0:master
 ```
 
 #### Germany
