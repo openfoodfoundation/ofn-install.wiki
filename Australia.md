@@ -16,7 +16,7 @@ Some parts of the provisioning playbook have been tested and can be re-run. Othe
 - [ ] `dbserver` *untested*
 - [ ] `coopdevs.certbot_nginx` *untested*
 - [ ] `jdauphant.nginx` *untested*
-- [ ] `webserver` *untested*
+- [x] `webserver`
 - [ ] `Datadog.datadog` *untested* (no key yet)
 
 ### Deployment
