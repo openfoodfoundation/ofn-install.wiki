@@ -21,7 +21,12 @@ Some parts of the provisioning playbook have been tested and can be re-run. Othe
 
 ### Deployment
 
-Deployments are triggered via `git push`. The Git repository on the server has a custom post-receive hook. It would be overwritten by the `app` role. So please don't execute that role until we sorted out the deployment. This is the script:
+Deployments are triggered via `git push`. The Git repository on the server has a custom post-receive hook. It would be overwritten by the `app` role. So please don't execute that role until we sorted out the deployment. You can deploy from your local Git repository:
+```sh
+git push openfoodnetwork@prod2.openfoodnetwork.org.au:apps/openfoodnetwork/current v1.30.0:master
+```
+
+It will execute this is the script on the server:
 
 ```sh
 #!/bin/sh
