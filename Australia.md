@@ -7,7 +7,7 @@ Some parts of the provisioning playbook have been tested and can be re-run. Othe
 - [x] `ssh_keys`
 - [x] `geerlingguy.security`
 - [x] `oefenweb.swapfile`
-- [ ] `unicorn_user` *untested*
+- [x] `unicorn_user`
 - [x] `common`
 - [x] `compatibility`
 - [x] `language`
@@ -70,7 +70,7 @@ echo Doing asset:precompile:nondigest...
 $BUNDLE exec rake RAILS_ENV=$RAILS_ENV assets:precompile:nondigest RAILS_GROUPS=assets
 
 # Stop Delayed Job. It needs starting again.
-RAILS_ENV=$RAILS_ENV $BUNDLE exec ./script/delayed_job stop
+sudo /bin/systemctl stop delayed_job_openfoodnetwork.service
 
 # Update the DB schema
 $BUNDLE exec rake RAILS_ENV=$RAILS_ENV db:migrate
@@ -83,7 +83,7 @@ echo "Restarting unicorn..."
 /etc/init.d/"unicorn_$APP" restart
 
 # Start DJ workers
-RAILS_ENV=$RAILS_ENV $BUNDLE exec ./script/delayed_job start
+sudo /bin/systemctl start delayed_job_openfoodnetwork.service
 
 # Install cron jobs
 $BUNDLE exec whenever --set 'environment=$RAILS_ENV' --update-crontab
