@@ -14,19 +14,20 @@ Some parts of the provisioning playbook have been tested and can be re-run. Othe
 - [x] `zzet.rbenv`
 - [ ] `app` **blocked** This would override the custom post-receive hook and maybe other custom files.
 - [ ] `dbserver` *untested*
-- [ ] `coopdevs.certbot_nginx` *untested*
-- [ ] `jdauphant.nginx` *untested*
+- [ ] `coopdevs.certbot_nginx` *untested* (need to check that not two certbots are running afterwards)
+- [ ] `jdauphant.nginx` *untested* (need to check the current nginx config for customisations like additional domain names)
 - [x] `webserver`
 - [ ] `Datadog.datadog` *untested* (no key yet)
 
 ### Deployment
 
-Deployments are triggered via `git push`. The Git repository on the server has a custom post-receive hook. It would be overwritten by the `app` role. So please don't execute that role until we sorted out the deployment. You can deploy from your local Git repository:
+Deployments are triggered via `git push`. The Git repository on the server has a custom post-receive hook. It would be overwritten by the `app` role. There are also custom initialisers in the `current folder. So please don't execute the app role or try deploying with ofn-install. It would break the current configuration (like backups). You can deploy from your local Git repository to replace the code in-place:
+
 ```sh
 git push openfoodnetwork@prod2.openfoodnetwork.org.au:apps/openfoodnetwork/current v1.30.0:master
 ```
 
-It will execute this is the script on the server:
+It will execute this script on the server:
 
 ```sh
 #!/bin/sh
