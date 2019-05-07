@@ -43,3 +43,5 @@ A backup can be restored by running the following command
 ```
 bundle exec rake db2fog:restore
 ```
+
+Check the gem's [repository](https://github.com/itbeaver/db2fog) for details.
