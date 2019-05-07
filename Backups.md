@@ -35,3 +35,11 @@ A local backup of the database and files can be made using:
 ```
 ansible-playbook --limit=au-staging playbooks/backup.yml
 ```
+
+## Restore the last backup
+
+A backup can be restored by running the following command
+
+```
+bundle exec rake db2fog:restore
+```
