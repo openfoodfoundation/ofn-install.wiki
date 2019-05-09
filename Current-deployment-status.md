@@ -4,7 +4,7 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 |--------|--------|-------------------------------------|---------|
 | UTC+11 | AU     | http://prod2.openfoodnetwork.org.au | v1.31.0+[patch](https://github.com/openfoodfoundation/openfoodnetwork/pull/3824) |
 | UTC+01 | DE     | http://openfoodnetwork.de           | v1.31.0 |
-| UTC+01 | BE     | http://www.openfoodnetwork.be       | v1.30.0 |
+| UTC+01 | BE     | http://www.openfoodnetwork.be       | v1.31.0 |
 | UTC+01 | FR     | http://openfoodfrance.org           | v1.31.0 |
 | UTC+01 | ES     | http://app.katuma.org               | v2.0.0 |
 | UTC+01 | NO     | http://openfoodnetwork.no           | v1.23.0 |
