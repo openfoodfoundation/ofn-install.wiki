@@ -60,3 +60,9 @@ ansible-playbook playbooks/deploy.yml --limit=uk-prod -e "git_version=v1.26.0"
 ```
 git push canada v1.25.0:master
 ```
+
+#### US
+```
+scp ofn-admin@openfoodnetwork.net:tmp/secrets.yml inventory/host_vars/openfoodnetwork.net/
+ansible-playbook playbooks/deploy.yml --limit=us-prod -e "git_version=v1.25.0"
+```
