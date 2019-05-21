@@ -1,6 +1,6 @@
 Ordered by timezone, not considering seasonal adjustments. If there are multiple zones we guess the zone with the most users.
 
-|Timezone|Instance| Server                              | Version | globally managed |
+|Timezone| ID     | Server                              | Version | globally managed |
 |--------|--------|-------------------------------------|---------|------------------|
 | UTC+11 | AU     | http://prod2.openfoodnetwork.org.au | v1.31.0+[patch](https://github.com/openfoodfoundation/openfoodnetwork/pull/3824) | :stop_sign: Maikel |
 | UTC+01 | DE     | http://openfoodnetwork.de           | v1.31.0 | :heavy_check_mark: |
