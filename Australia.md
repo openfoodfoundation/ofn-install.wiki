@@ -13,7 +13,7 @@ Some parts of the provisioning playbook have been tested and can be re-run. Othe
 - [x] `language`
 - [x] `zzet.rbenv`
 - [ ] `app` **blocked** This would override the custom post-receive hook and maybe other custom files.
-- [ ] `dbserver` *untested*
+- [x] `dbserver`
 - [ ] `coopdevs.certbot_nginx` *untested* (need to check that not two certbots are running afterwards)
 - [ ] `jdauphant.nginx` *untested* (need to check the current nginx config for customisations like additional domain names)
 - [x] `webserver`
