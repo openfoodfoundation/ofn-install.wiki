@@ -1,16 +1,16 @@
 Ordered by timezone, not considering seasonal adjustments. If there are multiple zones we guess the zone with the most users.
 
-|Timezone|Instance| Server                              | Version |
-|--------|--------|-------------------------------------|---------|
-| UTC+11 | AU     | http://prod2.openfoodnetwork.org.au | v1.31.0+[patch](https://github.com/openfoodfoundation/openfoodnetwork/pull/3824) |
-| UTC+01 | DE     | http://openfoodnetwork.de           | v1.31.0 |
-| UTC+01 | BE     | http://www.openfoodnetwork.be       | v1.31.0 |
-| UTC+01 | FR     | http://openfoodfrance.org           | v1.31.0 |
-| UTC+01 | ES     | http://app.katuma.org               | v2.0.0 |
-| UTC+01 | NO     | http://openfoodnetwork.no           | v1.23.0 |
-| UTC+00 | UK     | http://openfoodnetwork.org.uk       | v1.31.0 |
-| UTC-05 | CA     | http://openfoodnetwork.ca           | v1.31.0 |
-| UTC-05 | US     | http://openfoodnetwork.net          | v1.31.0 |
+|Timezone|Instance| Server                              | Version | globally managed |
+|--------|--------|-------------------------------------|---------|------------------|
+| UTC+11 | AU     | http://prod2.openfoodnetwork.org.au | v1.31.0+[patch](https://github.com/openfoodfoundation/openfoodnetwork/pull/3824) | :stop_sign: Maikel |
+| UTC+01 | DE     | http://openfoodnetwork.de           | v1.31.0 | :heavy_check_mark: |
+| UTC+01 | BE     | http://www.openfoodnetwork.be       | v1.31.0 | :heavy_check_mark: |
+| UTC+01 | FR     | http://openfoodfrance.org           | v1.31.0 | :heavy_check_mark: |
+| UTC+01 | ES     | http://app.katuma.org               | v2.0.0 | :heavy_check_mark: |
+| UTC+01 | NO     | http://openfoodnetwork.no           | v1.23.0 | :stop_sign: Sigmund |
+| UTC+00 | UK     | http://openfoodnetwork.org.uk       | v1.31.0 | :heavy_check_mark: |
+| UTC-05 | CA     | http://openfoodnetwork.ca           | v1.31.0 | :stop_sign: Maikel |
+| UTC-05 | US     | http://openfoodnetwork.net          | v1.31.0 | :heavy_check_mark: |
 
 
 ### Deploy command examples
