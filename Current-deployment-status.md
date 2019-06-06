@@ -9,7 +9,7 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 | UTC+01 | ES     | http://app.katuma.org               | v2.0.0 | :heavy_check_mark: |
 | UTC+01 | NO     | http://openfoodnetwork.no           | v1.23.0 | :stop_sign: Sigmund |
 | UTC+00 | UK     | http://openfoodnetwork.org.uk       | v1.31.0 | :heavy_check_mark: |
-| UTC-05 | CA     | http://openfoodnetwork.ca           | v1.31.0 | :stop_sign: Maikel |
+| UTC-05 | CA     | http://openfoodnetwork.ca           | v1.31.0 | :heavy_check_mark: |
 | UTC-05 | US     | http://openfoodnetwork.net          | v1.31.0 | :heavy_check_mark: |
 
 
