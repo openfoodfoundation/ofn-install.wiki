@@ -18,6 +18,7 @@
 **Sysadmin**
 
 * [[Running a live OFN Instance]]
+* [[Sysadmin Guidelines]]
 * [[Performance]]
 
 **External services**
