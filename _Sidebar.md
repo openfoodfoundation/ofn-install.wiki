@@ -14,6 +14,7 @@
 
 * [[Deployment with Git]]
 * [[Deployment with Ansible]]
+* [[Deployment of v2]]
 
 **Sysadmin**
 
