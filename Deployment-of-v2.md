@@ -22,11 +22,25 @@ You can follow the steps in [Bugsnag's documentation](https://github.com/openfoo
 
 There is no special process other than the usual [deployment with Ansible](https://github.com/openfoodfoundation/ofn-install/wiki/Deployment-with-Ansible). As mentioned before it's just about the size of the change and dealing about potential issues. We've deployed this to other instances before and it's rather stable but chances are that the next instance uses an edge case that we might not have seen before.
 
-### Stopping nginx and delayed job
+### Enable maintenance mode
 
-To make things a bit faster and avoid updating the database while deployment is taking place, it's worth stopping nginx so no one gets in. Then, it could a be a good idea to stop Delayed Job which will give extra RAM but mainly because the change in schema may cause issues to jobs currently running as happened to [Belgium](https://app.bugsnag.com/open-food-network-belgium/open-food-network/errors/5cf92c932ea9e400197c3a0d?filters%5Bevent.since%5D%5B%5D=30d&filters%5Berror.status%5D%5B%5D=open&event_id=5cf92ca1004270be998e0000). The delayed job worker had the old database schema cached as expected while it changed during its lifecycle and so it could not find the expected column.
+First of all, you should first disable all traffic by enabling the maintenance mode. Run the following:
 
-### Products cache refresh
+```
+ansible-playbooks playbooks/maintenance_mode.yml --limit uk-prod
+```
+
+You can customize the message by running something like:
+
+```
+ansible-playbooks playbooks/maintenance_mode.yml --limit es-prod -e "maintenance_mode_message='Os dia! Donde fue el sitio!? No pasa nada, estamos manteniendo el servidor...'"
+```
+
+### Stop Nginx and Delayed Job
+
+To make things a bit faster and avoid updating the database while deployment is taking place, it's worth stopping Nginx and Delayed Job which will give extra RAM. Also, the schema change may cause issues to jobs currently running as happened to [Belgium](https://app.bugsnag.com/open-food-network-belgium/open-food-network/errors/5cf92c932ea9e400197c3a0d?filters%5Bevent.since%5D%5B%5D=30d&filters%5Berror.status%5D%5B%5D=open&event_id=5cf92ca1004270be998e0000). The delayed job worker had the old database schema cached as expected while it changed during its lifecycle and so it could not find the expected column.
+
+### Refresh products cache
 
 Due to the same reason, after the database schema is changed, the entire products cache will become stale leading to inconsistent shopfronts. To re-cache all order cycles simply run
 
@@ -35,3 +49,15 @@ bundle exec rake ofn:cache:warm_products
 ```
 
 as explained in [Refreshing the entire cache](https://github.com/openfoodfoundation/openfoodnetwork/wiki/Products-cache#refreshing-the-entire-cache).
+
+### Start Nginx and Delayed Job again
+
+Once everything is done, make sure you start Nginx and Delayed Job back again.
+
+### Disable maintenance mode
+
+Finally, do so with
+
+```
+ansible-playbooks playbooks/maintenance_mode.yml --limit uk-prod -e "disable_maintenance=true"
+```
