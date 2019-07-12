@@ -36,11 +36,10 @@ The new server should now be an exact copy of the current one (but not in sync).
 
 Announce some downtime to users, and get ready for the switch. At the scheduled time, follow these steps:
 
-- Stop the `nginx` service on the current server
+- Put the current server into maintenance mode with the `maintenance_mode` playbook. The default message is in English, but you can specify a custom message like so: `-e "maintenance_mode_message='Estamos manteniendo el servidor'`
 - Run the `db_backup` playbook again on the current server
 - Run the `db_restore` playbook again on the new server
 - Run the `temporary_proxy` playbook on the current server, specifying the IP address of the new server with the `extra_vars` option, eg: `-e 'proxy_target=192.168.0.1'`.
-- Start the `nginx` service again on the current server
 
 This should only take a couple of minutes, and the site will now be back up, with requests from the old server being transparently proxied to the new one.
 
