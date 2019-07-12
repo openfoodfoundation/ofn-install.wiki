@@ -9,11 +9,19 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 | UTC+01 | ES     | http://app.katuma.org               | v2.1.0  | :heavy_check_mark: |
 | UTC+01 | NO     | http://openfoodnetwork.no           | v1.23.0 | :stop_sign: Sigmund |
 | UTC+00 | UK     | http://openfoodnetwork.org.uk       | v1.31.0 | :heavy_check_mark: |
-| UTC-05 | CA     | http://openfoodnetwork.ca           | v2.1.0  | :heavy_check_mark: |
+| UTC-05 | CA     | http://openfoodnetwork.ca           | v2.2.0  | :heavy_check_mark: |
 | UTC-05 | US     | http://openfoodnetwork.net          | v1.31.0 | :heavy_check_mark: |
 
 
 ### Deploy command examples
+
+For all ofn-install deploys make sure you update your local repos ofn-install and ofn-secrets.
+```
+cd ../ofn-secrets
+git pull
+cd ../ofn-install
+git pull
+```
 
 #### Australia
 
@@ -24,14 +32,13 @@ git push openfoodnetwork@prod2.openfoodnetwork.org.au:apps/openfoodnetwork/curre
 
 #### Germany
 ```
-(cd ../ofn-de-secrets && git pull)
-ansible-playbook playbooks/provision.yml --limit=de-prod -e "@../ofn-de-secrets/production.yml" --ask-vault-pass
-ansible-playbook playbooks/deploy.yml --limit=de-prod -e "@../ofn-de-secrets/production.yml" -e "git_version=v1.25.0" --ask-vault-pass
+ansible-playbook playbooks/provision.yml --limit=de-prod -e "@../ofn-secrets/de-prod/secrets.yml" --ask-vault-pass
+ansible-playbook playbooks/deploy.yml --limit=de-prod -e "@../ofn-secrets/de-prod/secrets.yml" -e "git_version=v2.2.0" --ask-vault-pass
 ```
 #### Belgium
 ```
-scp ofn-admin@openfoodnetwork.be:secrets.yml inventory/host_vars/www.openfoodnetwork.be/
-ansible-playbook playbooks/deploy.yml --limit=be-prod -e "git_version=v1.25.0"
+ansible-playbook playbooks/provision.yml --limit=be-prod -e "@../ofn-secrets/be-prod/secrets.yml" --ask-vault-pass
+ansible-playbook playbooks/deploy.yml --limit=be-prod -e "@../ofn-secrets/be-prod/secrets.yml" -e "git_version=v2.2.0"
 ```
 
 #### FR
@@ -47,7 +54,8 @@ ansible-playbook playbooks/deploy.yml --limit fr-prod -e "github_key=openfoodfou
 
 #### Katuma
 ```
-ansible-playbook playbooks/deploy.yml --limit es-prod --ask-vault-pass -e "github_key=openfoodfoundation:tags/v1.25.0 @../katuma_secrets/production.yml"
+ansible-playbook playbooks/provision.yml --limit=es-prod  -e "@../ofn-secrets/es-prod/secrets.yml" --ask-vault-pass
+ansible-playbook playbooks/deploy.yml --limit es-prod -e "@../ofn-secrets/es-prod/secrets.yml" -e "git_version=v2.2.0" --ask-vault-pass
 ```
 
 #### UK
