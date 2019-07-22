@@ -2,7 +2,7 @@ As part of the v2's gradual [roll-out](https://community.openfoodnetwork.org/t/o
 
 ## Scheduled maintenance
 
-The only is differene is that migrating from v1 to v2 is big change particularly for the database schema and that may take the process to take a bit longer and could potential cause some issues.
+The only differene is that migrating from v1 to v2 is big change particularly for the database schema and that may take the process to take a bit longer and could potential cause some issues.
 
 To not cause any trouble to our users we should schedule a maintenance window in which we can stop the service and deal with any issues without affecting them. So first, we need to know which one is the day with the least traffic so we minimize any impact and then, set the date and communicate it to users. You can copy the [message](https://community.openfoodnetwork.org/t/ofn-v2-rollout-plan/1619/9?u=sauloperez) we sent to Katuma users as the first instance to get v2.
 
