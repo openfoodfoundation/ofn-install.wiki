@@ -55,14 +55,10 @@ bundle exec rake ofn:cache:warm_products
 
 as explained in [Refreshing the entire cache](https://github.com/openfoodfoundation/openfoodnetwork/wiki/Products-cache#refreshing-the-entire-cache).
 
-### Start Nginx and Delayed Job again
+### Start Unicorn and Delayed Job again
 
-Once everything is done, make sure you start Nginx and Delayed Job back again.
+During deploy, Ansible will start Unicorn and Delayed Job again.
 
-```
-systemctl start unicorn_openfoodnetwork.service
-systemctl start delayed_job_openfoodnetwork.service
-```
 
 ### Disable maintenance mode
 
