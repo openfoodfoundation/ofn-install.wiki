@@ -59,6 +59,11 @@ as explained in [Refreshing the entire cache](https://github.com/openfoodfoundat
 
 Once everything is done, make sure you start Nginx and Delayed Job back again.
 
+```
+systemctl start unicorn_openfoodnetwork.service
+systemctl start delayed_job_openfoodnetwork.service
+```
+
 ### Disable maintenance mode
 
 Finally, do so with
