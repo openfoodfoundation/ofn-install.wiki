@@ -36,9 +36,9 @@ You can customize the message by running something like:
 ansible-playbooks playbooks/maintenance_mode.yml --limit es-prod -e "maintenance_mode_message='Os dia! Donde fue el sitio!? No pasa nada, estamos manteniendo el servidor...'"
 ```
 
-### Stop Nginx and Delayed Job
+### Stop Unicorn and Delayed Job
 
-To make things a bit faster and avoid updating the database while deployment is taking place, it's worth stopping Nginx and Delayed Job which will give extra RAM. Also, the schema change may cause issues to jobs currently running as happened to [Belgium](https://app.bugsnag.com/open-food-network-belgium/open-food-network/errors/5cf92c932ea9e400197c3a0d?filters%5Bevent.since%5D%5B%5D=30d&filters%5Berror.status%5D%5B%5D=open&event_id=5cf92ca1004270be998e0000). The delayed job worker had the old database schema cached as expected while it changed during its lifecycle and so it could not find the expected column.
+To make things a bit faster and avoid updating the database while deployment is taking place, it's worth stopping Unicorn and Delayed Job which will give extra RAM. Also, the schema change may cause issues to jobs currently running as happened to [Belgium](https://app.bugsnag.com/open-food-network-belgium/open-food-network/errors/5cf92c932ea9e400197c3a0d?filters%5Bevent.since%5D%5B%5D=30d&filters%5Berror.status%5D%5B%5D=open&event_id=5cf92ca1004270be998e0000). The delayed job worker had the old database schema cached as expected while it changed during its life cycle and so it could not find the expected column.
 
 ### Refresh products cache
 
