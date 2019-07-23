@@ -40,6 +40,11 @@ ansible-playbooks playbooks/maintenance_mode.yml --limit es-prod -e "maintenance
 
 To make things a bit faster and avoid updating the database while deployment is taking place, it's worth stopping Unicorn and Delayed Job which will give extra RAM. Also, the schema change may cause issues to jobs currently running as happened to [Belgium](https://app.bugsnag.com/open-food-network-belgium/open-food-network/errors/5cf92c932ea9e400197c3a0d?filters%5Bevent.since%5D%5B%5D=30d&filters%5Berror.status%5D%5B%5D=open&event_id=5cf92ca1004270be998e0000). The delayed job worker had the old database schema cached as expected while it changed during its life cycle and so it could not find the expected column.
 
+```sh
+systemctl stop unicorn_openfoodnetwork.service
+systemctl stop delayed_job_openfoodnetwork.service
+```
+
 ### Refresh products cache
 
 Due to the same reason, after the database schema is changed, the entire products cache will become stale leading to inconsistent shopfronts. To re-cache all order cycles simply run
