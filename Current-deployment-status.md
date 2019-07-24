@@ -3,7 +3,7 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 |Timezone| ID     | Server                              | Version | globally managed |
 |--------|--------|-------------------------------------|---------|------------------|
 | UTC+11 | AU     | http://prod2.openfoodnetwork.org.au | v1.31.0+[patch](https://github.com/openfoodfoundation/openfoodnetwork/pull/3824) | :stop_sign: Maikel |
-| UTC+01 | DE     | http://openfoodnetwork.de           | v2.2.0  | :heavy_check_mark: |
+| UTC+01 | DE     | http://openfoodnetwork.de           | v2.2.1  | :heavy_check_mark: |
 | UTC+01 | BE     | http://www.openfoodnetwork.be       | v2.2.1  | :heavy_check_mark: |
 | UTC+01 | FR     | http://openfoodfrance.org           | v2.2.1 | :heavy_check_mark: |
 | UTC+01 | ES     | http://app.katuma.org               | v2.2.0  | :heavy_check_mark: |
