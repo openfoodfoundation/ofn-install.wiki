@@ -1,34 +1,21 @@
-The Australian production server was provisioned with ofn-install in February 2018. It has not been updated (re-provisioned) in a long time. But parts of the provisioning have been run recently. Deployments are executed by a Git post-receive hook.
+The Australian production server is provisioned and deployed with ofn-install.
 
-### Provisioning
 
-Some parts of the provisioning playbook have been tested and can be re-run. Other parts can't are either untested or can't be run because they would destroy a custom configuration.
+### Other services
 
-- [x] `ssh_keys`
-- [x] `geerlingguy.security`
-- [x] `oefenweb.swapfile`
-- [x] `unicorn_user`
-- [x] `common`
-- [x] `compatibility`
-- [x] `language`
-- [x] `zzet.rbenv`
-- [ ] `app` **blocked** This would override the custom post-receive hook and maybe other custom files.
-- [x] `dbserver`
-- [x] `coopdevs.certbot_nginx` *untested* (need to check that not two certbots are running afterwards)
-- [x] `brotli`
-- [x] `jdauphant.nginx`
-- [x] `webserver`
-- [x] `Datadog.datadog`
+The global website is hosted on this server as well. It's Wordpress with Mysql and stored under the `openfoodnetwork-org` user.
 
-### Deployment
+The Australian Wordpress site is hosted here as well.
 
-Deployments are triggered via `git push`. The Git repository on the server has a custom post-receive hook. It would be overwritten by the `app` role. There are also custom initialisers in the `current folder. So please don't execute the app role or try deploying with ofn-install. It would break the current configuration (like backups). You can deploy from your local Git repository to replace the code in-place:
+### Old deployment strategy
+
+Deployments used to be triggered via `git push`. The Git repository on the server had a custom post-receive hook.
 
 ```sh
 git push openfoodnetwork@prod2.openfoodnetwork.org.au:apps/openfoodnetwork/current v1.30.0:master
 ```
 
-It will execute this script on the server:
+It executed this script on the server:
 
 ```sh
 #!/bin/sh
@@ -104,9 +91,3 @@ fi
 
 echo Done.
 ```
-
-### Other services
-
-The global website is hosted on this server as well. It's Wordpress with Mysql and stored under the `openfoodnetwork-org` user.
-
-The Australian Wordpress site is hosted here as well.
