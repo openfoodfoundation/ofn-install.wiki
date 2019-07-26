@@ -17,17 +17,15 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 
 For all ofn-install deploys make sure you update your local repos ofn-install and ofn-secrets.
 ```
-cd ../ofn-secrets
-git pull
-cd ../ofn-install
-git pull
+git checkout master && git pull
+(cd ../ofn-secrets && git checkout master && git pull)
 ```
 
 #### Australia
 
-This server was provisioned with ofn-install in February 2018. It has not been updated (re-provisioned) in a long time. The current status is documented on the [[Australia]] page. Deployments are executed by a Git post-receive hook which is simply triggered by pushing the desired commit to the server:
+Other services on the same server are documented on the [[Australia]] page.
 ```
-git push openfoodnetwork@prod2.openfoodnetwork.org.au:apps/openfoodnetwork/current v1.30.0:master
+ansible-playbook playbooks/deploy.yml --limit=au-prod -e "@../ofn-secrets/au-prod/secrets.yml" -e "git_version=v2.2.1" --ask-vault-pass
 ```
 
 #### Germany
