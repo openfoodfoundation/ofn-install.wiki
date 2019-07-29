@@ -27,13 +27,13 @@ There is no special process other than the usual [deployment with Ansible](https
 First of all, you should first disable all traffic by enabling the maintenance mode. Run the following:
 
 ```
-ansible-playbooks playbooks/maintenance_mode.yml --limit uk-prod
+ansible-playbook playbooks/maintenance_mode.yml --limit uk-prod
 ```
 
 You can customize the message by running something like:
 
 ```
-ansible-playbooks playbooks/maintenance_mode.yml --limit es-prod -e "maintenance_mode_message='Os dia! Donde fue el sitio!? No pasa nada, estamos manteniendo el servidor...'"
+ansible-playbook playbooks/maintenance_mode.yml --limit es-prod -e "maintenance_mode_message='Os dia! Donde fue el sitio!? No pasa nada, estamos manteniendo el servidor...'"
 ```
 
 ### Stop Unicorn and Delayed Job
