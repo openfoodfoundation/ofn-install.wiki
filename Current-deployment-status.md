@@ -12,62 +12,30 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 | UTC-05 | CA     | http://openfoodnetwork.ca           | v2.2.1  | :heavy_check_mark: |
 | UTC-05 | US     | http://openfoodnetwork.net          | v2.2.1 | :heavy_check_mark: |
 
+:warning: **For all ofn-install tasks make sure you update your local repos ofn-install and ofn-secrets.**
 
-### Deploy command examples
+### Provisioning
 
-For all ofn-install deploys make sure you update your local repos ofn-install and ofn-secrets.
+To provision you just need to run the following command. Unfortunately, there's no way to provision multiple servers at the same time yet.
 ```
-git checkout master && git pull
-(cd ../ofn-secrets && git checkout master && git pull)
-```
-
-#### Australia
-
-Other services on the same server are documented on the [[Australia]] page.
-```
-ansible-playbook playbooks/deploy.yml --limit=au-prod -e "@../ofn-secrets/au-prod/secrets.yml" -e "git_version=v2.2.1" --ask-vault-pass
+ansible-playbook playbooks/provision.yml --limit=<host> -e "@../ofn-secrets/de-prod/secrets.yml" --ask-vault-pass
 ```
 
-#### Germany
-```
-ansible-playbook playbooks/provision.yml --limit=de-prod -e "@../ofn-secrets/de-prod/secrets.yml" --ask-vault-pass
-ansible-playbook playbooks/deploy.yml --limit=de-prod -e "@../ofn-secrets/de-prod/secrets.yml" -e "git_version=v2.2.0" --ask-vault-pass
-```
-#### Belgium
-```
-ansible-playbook playbooks/provision.yml --limit=be-prod -e "@../ofn-secrets/be-prod/secrets.yml" --ask-vault-pass
-ansible-playbook playbooks/deploy.yml --limit=be-prod -e "@../ofn-secrets/be-prod/secrets.yml" -e "git_version=v2.2.0"
-```
+Note provisioning requires accessing the host's secrets file therefore they should be up to date as mentioned above.
 
-#### FR
+### Deployment
 
-ssh to server and update tag in /home/ofn-admin/secrets.yml
+To deploy a particular server run
 
-     git_version: v1.25.0
+```
+ansible-playbook playbooks/deploy.yml --limit=au-prod -e "git_version=v2.2.2" --ask-vault-pass
+```
+Note deploys don't require access to secrets files.
 
-back to local run:
-```
-ansible-playbook playbooks/deploy.yml --limit fr-prod -e "github_key=openfoodfoundation:tags/v1.25.0 @/home/ofn-admin/secrets.yml"
-```
+#### Server groups
 
-#### Katuma
-```
-ansible-playbook playbooks/provision.yml --limit=es-prod  -e "@../ofn-secrets/es-prod/secrets.yml" --ask-vault-pass
-ansible-playbook playbooks/deploy.yml --limit es-prod -e "@../ofn-secrets/es-prod/secrets.yml" -e "git_version=v2.2.0" --ask-vault-pass
-```
+You can make is of the existing server groups to execute multiple deployments in parallel, so far only Europe. You can use it as follows:
 
-#### UK
 ```
-ansible-playbook playbooks/deploy.yml --limit=uk-prod -e "git_version=v1.26.0 @../ofn-secrets/uk-prod/secrets.yml"
-```
-
-#### Canada
-```
-ansible-playbook playbooks/deploy.yml --limit=ca-prod -e "git_version=v1.26.0 @../ofn-secrets/ca-prod/secrets.yml"
-```
-
-#### US
-```
-scp ofn-admin@openfoodnetwork.net:tmp/secrets.yml inventory/host_vars/openfoodnetwork.net/
-ansible-playbook playbooks/deploy.yml --limit=us-prod -e "git_version=v1.25.0"
+ansible-playbook playbooks/deploy.yml --limit=europe -e "github_key=openfoodfoundation:v2.2.2"
 ```
