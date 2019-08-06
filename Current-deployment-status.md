@@ -2,7 +2,7 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 
 |Timezone| ID  | Server                              | Version | Globally managed   |
 |--------|-----|-------------------------------------|---------|--------------------|
-| UTC+11 | AU  | http://prod2.openfoodnetwork.org.au | v2.2.2  | :heavy_check_mark: |
+| UTC+11 | AU  | https://www.openfoodnetwork.org.au/ | v2.2.2  | :heavy_check_mark: |
 | UTC+01 | DE  | http://openfoodnetwork.de           | v2.2.2  | :heavy_check_mark: |
 | UTC+01 | BE  | http://www.openfoodnetwork.be       | v2.2.2  | :heavy_check_mark: |
 | UTC+01 | FR  | http://openfoodfrance.org           | v2.2.2  | :heavy_check_mark: |
