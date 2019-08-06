@@ -1,16 +1,15 @@
 Ordered by timezone, not considering seasonal adjustments. If there are multiple zones we guess the zone with the most users.
 
-|Timezone| ID     | Server                              | Version | globally managed |
-|--------|--------|-------------------------------------|---------|------------------|
-| UTC+11 | AU     | http://prod2.openfoodnetwork.org.au | v1.31.0+[patch](https://github.com/openfoodfoundation/openfoodnetwork/compare/au-prod) | :heavy_check_mark: |
-| UTC+01 | DE     | http://openfoodnetwork.de           | v2.2.2  | :heavy_check_mark: |
-| UTC+01 | BE     | http://www.openfoodnetwork.be       | v2.2.2  | :heavy_check_mark: |
-| UTC+01 | FR     | http://openfoodfrance.org           | v2.2.2 | :heavy_check_mark: |
-| UTC+01 | ES     | http://app.katuma.org               | v2.2.2  | :heavy_check_mark: |
-| UTC+01 | NO     | http://openfoodnetwork.no           | v1.23.0 | :stop_sign: Sigmund |
-| UTC+00 | UK     | http://openfoodnetwork.org.uk       | v2.2.2  | :heavy_check_mark: |
-| UTC-05 | CA     | http://openfoodnetwork.ca           | v2.2.2  | :heavy_check_mark: |
-| UTC-05 | US     | http://openfoodnetwork.net          | v2.2.2 | :heavy_check_mark: |
+|Timezone| ID  | Server                              | Version | Globally managed   |
+|--------|-----|-------------------------------------|---------|--------------------|
+| UTC+11 | AU  | http://prod2.openfoodnetwork.org.au | v2.2.2  | :heavy_check_mark: |
+| UTC+01 | DE  | http://openfoodnetwork.de           | v2.2.2  | :heavy_check_mark: |
+| UTC+01 | BE  | http://www.openfoodnetwork.be       | v2.2.2  | :heavy_check_mark: |
+| UTC+01 | FR  | http://openfoodfrance.org           | v2.2.2  | :heavy_check_mark: |
+| UTC+01 | ES  | http://app.katuma.org               | v2.2.2  | :heavy_check_mark: |
+| UTC+00 | UK  | http://openfoodnetwork.org.uk       | v2.2.2  | :heavy_check_mark: |
+| UTC-05 | CA  | http://openfoodnetwork.ca           | v2.2.2  | :heavy_check_mark: |
+| UTC-05 | US  | http://openfoodnetwork.net          | v2.2.2  | :heavy_check_mark: |
 
 :warning: **For all ofn-install tasks make sure you update your local repos ofn-install and ofn-secrets.**
 
