@@ -37,7 +37,7 @@ OFN is installed with Australia's states by default. The Open Food Foundation co
 
 If you are the first to run an OFN app for a country, you have to create a repository with that data first. It should contain a file called [states.yml].
 
-Publish that repository somewhere accessible for your server. The Open Food Foundation will be happy to put your repository amongst the others. Then change the `l10n_repo` variable in your vars file to match your repository.
+Publish that repository somewhere accessible for your server. The Open Food Foundation will be happy to put your repository amongst the others. Then change the `l10n_repo` variable in your inventory to match your repository.
 
 [localisation data repositories]: https://github.com/openfoodfoundation/?query=l10n_
 [l10n_gb]: https://github.com/openfoodfoundation/l10n_gb
