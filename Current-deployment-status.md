@@ -29,6 +29,13 @@ export FETCH_OFN_SECRETS="TRUE"
 ansible-playbook playbooks/provision.yml --limit=<host>
 ```
 
+To provision all globally managed instances, you can use the `all-prod` group:
+
+```sh
+export FETCH_OFN_SECRETS="TRUE"
+ansible-playbook playbooks/provision.yml --limit=all-prod
+```
+
 ### Deployment
 
 To deploy a particular server run
@@ -36,7 +43,14 @@ To deploy a particular server run
 ```
 ansible-playbook playbooks/deploy.yml --limit=au-prod -e "git_version=v2.2.2" --ask-vault-pass
 ```
+
 Note deploys don't require access to secrets files.
+
+To deploy to all globally managed instances, you can use the `all-prod` group:
+
+```sh
+ansible-playbook playbooks/deploy.yml --limit=all-prod -e "github_key=openfoodfoundation:v2.5.0"
+```
 
 #### Server groups
 
