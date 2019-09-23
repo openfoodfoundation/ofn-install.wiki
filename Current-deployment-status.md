@@ -33,7 +33,7 @@ ansible-playbook playbooks/provision.yml --limit=<host>
 
 #### Server groups
 
-To provision all globally managed instances, you can use the `all-prod` group:
+To provision all globally managed servers, you can use the `all-prod` group:
 
 ```sh
 export FETCH_OFN_SECRETS="TRUE"
@@ -58,7 +58,7 @@ You can make is of the existing server groups to execute multiple deployments in
 ansible-playbook playbooks/deploy.yml --limit=europe -e "github_key=openfoodfoundation:v2.2.2"
 ```
 
-To deploy to all globally managed instances, you can use the `all-prod` server group:
+To deploy to all globally managed servers, you can use the `all-prod` server group:
 
 ```sh
 ansible-playbook playbooks/deploy.yml --limit=all-prod -e "github_key=openfoodfoundation:v2.5.0"
