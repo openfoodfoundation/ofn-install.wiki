@@ -22,6 +22,8 @@ ansible-playbook playbooks/provision.yml --limit=<host> -e "@../ofn-secrets/de-p
 
 Note provisioning requires accessing the host's secrets file therefore they should be up to date as mentioned above.
 
+#### Using `ofn-secrets`
+
 If you have access to the `ofn-secrets` Github repository, you can automatically fetch updated secrets and then provision with the following command:
 
 ```sh
