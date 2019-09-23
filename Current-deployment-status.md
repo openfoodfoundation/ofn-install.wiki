@@ -15,12 +15,19 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 
 ### Provisioning
 
-To provision you just need to run the following command. Unfortunately, there's no way to provision multiple servers at the same time yet.
+To provision you just need to run the following command:
 ```
 ansible-playbook playbooks/provision.yml --limit=<host> -e "@../ofn-secrets/de-prod/secrets.yml" --ask-vault-pass
 ```
 
 Note provisioning requires accessing the host's secrets file therefore they should be up to date as mentioned above.
+
+If you have access to the `ofn-secrets` Github repository, you can automatically fetch updated secrets and then provision with the following command:
+
+```sh
+export FETCH_OFN_SECRETS="TRUE"
+ansible-playbook playbooks/provision.yml --limit=<host>
+```
 
 ### Deployment
 
