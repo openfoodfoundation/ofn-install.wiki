@@ -29,6 +29,8 @@ export FETCH_OFN_SECRETS="TRUE"
 ansible-playbook playbooks/provision.yml --limit=<host>
 ```
 
+#### Server groups
+
 To provision all globally managed instances, you can use the `all-prod` group:
 
 ```sh
@@ -46,16 +48,16 @@ ansible-playbook playbooks/deploy.yml --limit=au-prod -e "git_version=v2.2.2" --
 
 Note deploys don't require access to secrets files.
 
-To deploy to all globally managed instances, you can use the `all-prod` group:
-
-```sh
-ansible-playbook playbooks/deploy.yml --limit=all-prod -e "github_key=openfoodfoundation:v2.5.0"
-```
-
 #### Server groups
 
 You can make is of the existing server groups to execute multiple deployments in parallel, so far only Europe. You can use it as follows:
 
 ```
 ansible-playbook playbooks/deploy.yml --limit=europe -e "github_key=openfoodfoundation:v2.2.2"
+```
+
+To deploy to all globally managed instances, you can use the `all-prod` server group:
+
+```sh
+ansible-playbook playbooks/deploy.yml --limit=all-prod -e "github_key=openfoodfoundation:v2.5.0"
 ```
