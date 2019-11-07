@@ -14,7 +14,7 @@ sudo cat /root/ofn-vault-pass
 - Add this line to your `~/bash.rc` file: `export ANSIBLE_VAULT_PASSWORD_FILE="$HOME/ofn-vault-pass.sh"`
 - Log out and back in again, or pick up the bashrc changes with: `source ~/.bashrc` (first time only)
 
-You will now be asked for your `sudo` password when provisioning or deploying, and the script will send the password to Ansible whenever it's needed. You can also use `ansible-vault <encrypt/decrypt> <some-encrypted_file>` at any time to quickly encrypt/decrypt secrets files. :tada:
+You will now be asked for your `sudo` password when provisioning or deploying, and the script will send the password to Ansible whenever it's needed. You can also use `ansible-vault <encrypt/decrypt> <some-encrypted_file>` at any time to quickly encrypt/decrypt secrets files when viewing or editing them. :tada:
 
 ## Automatic secrets inclusion when provisioning
 
