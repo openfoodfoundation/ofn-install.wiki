@@ -1,0 +1,30 @@
+This guide is only for sysadmins in the `core devs` OFN team. Here's a couple of things we can use to make server administration a lot smoother. 
+
+## Ansible Vault password management
+
+This allows automatic inclusion of the `ansible-vault` password in operations involving secrets, without having to paste it into the command line all the time from Bitwarden.
+
+- Create a script in `~/ofn-vault-pass.sh` and add the following lines:
+```
+#!/bin/bash
+
+sudo cat /root/ofn-vault-pass
+```
+- Create a file owned by `root`, under ` /root/ofn-vault-pass` and add the ansible-vault password used to encrypyt/decrypt secrets (see Bitwarden). The file contents should be a **single line** and contain only the password, in pain text.
+- Add this line to your `~/bash.rc` file: `export ANSIBLE_VAULT_PASSWORD_FILE="$HOME/ofn-vault-pass.sh"`
+- Log out and back in again, or pick up the bashrc changes with: `source ~/.bashrc` (first time only)
+
+You will now be asked for your `sudo` password when provisioning or deploying, and the script will send the password to Ansible whenever it's needed. You can also use `ansible-vault <encrypt/decrypt> <some-encrypted_file>` at any time to quickly encrypt/decrypt secrets files. :tada:
+
+## Automatic secrets inclusion when provisioning
+
+This allows for automatic inclusion of the correct secrets files when provisioning a server, or provisioning multiple servers at once.
+
+- Make sure your Github account has your ssh key.
+- Add this line in your `~/.bashrc` file: `export FETCH_OFN_SECRETS="TRUE"`
+- Log out and back in again, or pick up the bashrc changes with: `source ~/.bashrc` (first time only)
+- Run the provision playbook as normal, eg `ansible-playbook playbooks/provision.yml --limit uk-staging`
+
+The latest secrets files will now be automatically fetched from Github when you provision, and you never have to manually include secrets files again. :tada:
+
+Maybe test it on Staging the first time you use this, and make sure you see tasks related to the `fetch_secrets` role.
