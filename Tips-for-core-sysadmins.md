@@ -23,7 +23,7 @@ This allows for automatic inclusion of the correct secrets files when provisioni
 - Make sure your Github account has your ssh key.
 - Add this line in your `~/.bashrc` file: `export FETCH_OFN_SECRETS="TRUE"`
 - Log out and back in again, or pick up the bashrc changes with: `source ~/.bashrc` (first time only)
-- Run the provision playbook as normal, eg `ansible-playbook playbooks/provision.yml --limit uk-staging`
+- Run the provision playbook as normal (without secrets), eg `ansible-playbook playbooks/provision.yml --limit uk-staging`
 
 The latest secrets files will now be automatically fetched from Github when you provision, and you never have to manually include secrets files again. :tada:
 
