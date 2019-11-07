@@ -27,6 +27,6 @@ This allows for automatic inclusion of the correct secrets files when provisioni
 - Log out and back in again, or pick up the bashrc changes with: `source ~/.bashrc` (first time only)
 - Run the provision playbook as normal (without secrets), eg `ansible-playbook playbooks/provision.yml --limit uk-staging`
 
-The latest secrets files will now be automatically fetched from Github when you provision, and you never have to manually include secrets files again. :tada: 
+The latest secrets files will now be automatically fetched from Github whenever you provision, and you never have to manually include secrets files again. :tada: 
 
-You can also provision multiple servers at once for example with `--limit europe` or `--limit all-staging`, and the correct secrets will be automatically applied to each server. :tada:
+You can also provision multiple servers at once, for example with `--limit europe` or `--limit all-staging`, and the correct secrets will be automatically applied to each server. :tada:
