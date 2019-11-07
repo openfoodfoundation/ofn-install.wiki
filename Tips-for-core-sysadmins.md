@@ -4,6 +4,8 @@ This guide is only for sysadmins in the `core devs` OFN team. Here's a couple of
 
 This allows automatic inclusion of the `ansible-vault` password in operations involving secrets, without having to paste it into the command line all the time from Bitwarden.
 
+### Setup
+
 - Create a script in `~/ofn-vault-pass.sh` and add the following lines:
 ```
 #!/bin/bash
@@ -21,6 +23,8 @@ You can also use `ansible-vault <encrypt/decrypt> <some-encrypted_file>` at any 
 ## Automatic secrets inclusion when provisioning
 
 This allows for automatic inclusion of the correct secrets files when provisioning a server, or provisioning multiple servers at once.
+
+### Setup
 
 - Make sure your Github account has your ssh key.
 - Add this line in your `~/.bashrc` file: `export FETCH_OFN_SECRETS="TRUE"`
