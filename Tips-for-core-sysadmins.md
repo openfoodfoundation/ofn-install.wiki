@@ -14,7 +14,9 @@ sudo cat /root/ofn-vault-pass
 - Add this line to your `~/bash.rc` file: `export ANSIBLE_VAULT_PASSWORD_FILE="$HOME/ofn-vault-pass.sh"`
 - Log out and back in again, or pick up the bashrc changes with: `source ~/.bashrc` (first time only)
 
-You will now be asked for your `sudo` password when provisioning or deploying, and the script will send the password to Ansible whenever it's needed. You can also use `ansible-vault <encrypt/decrypt> <some-encrypted_file>` at any time to quickly encrypt/decrypt secrets files when viewing or editing them. :tada:
+You will now be asked for your `sudo` password when provisioning or deploying, and the script will send the password to Ansible whenever it's needed. :tada:
+
+You can also use `ansible-vault <encrypt/decrypt> <some-encrypted_file>` at any time to quickly encrypt/decrypt secrets files when viewing or editing them. :tada:
 
 ## Automatic secrets inclusion when provisioning
 
@@ -25,4 +27,6 @@ This allows for automatic inclusion of the correct secrets files when provisioni
 - Log out and back in again, or pick up the bashrc changes with: `source ~/.bashrc` (first time only)
 - Run the provision playbook as normal (without secrets), eg `ansible-playbook playbooks/provision.yml --limit uk-staging`
 
-The latest secrets files will now be automatically fetched from Github when you provision, and you never have to manually include secrets files again. :tada: You can also provision multiple servers at once for example with `--limit europe` or `--limit all-staging`, and the correct secrets will be automatically applied to each server. :tada:
+The latest secrets files will now be automatically fetched from Github when you provision, and you never have to manually include secrets files again. :tada: 
+
+You can also provision multiple servers at once for example with `--limit europe` or `--limit all-staging`, and the correct secrets will be automatically applied to each server. :tada:
