@@ -26,5 +26,3 @@ This allows for automatic inclusion of the correct secrets files when provisioni
 - Run the provision playbook as normal (without secrets), eg `ansible-playbook playbooks/provision.yml --limit uk-staging`
 
 The latest secrets files will now be automatically fetched from Github when you provision, and you never have to manually include secrets files again. :tada:
-
-Maybe test it on Staging the first time you use this, and make sure you see tasks related to the `fetch_secrets` role.
