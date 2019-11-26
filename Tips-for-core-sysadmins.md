@@ -34,3 +34,12 @@ This allows for automatic inclusion of the correct secrets files when provisioni
 The latest secrets files will now be automatically fetched from Github whenever you provision, and you never have to manually include secrets files again. :tada: 
 
 You can also provision multiple servers at once, for example with `--limit europe` or `--limit all-staging`, and the correct secrets will be automatically applied to each server. :tada:
+
+## Using Ansible's Ad-Hoc Commands
+
+You can use Ansible's ad-hoc commands to run commands across all servers at once, in the format: `ansible <server group> -u <remote user> -a <command>` (from the ofn-install directory).
+
+For example, to check the status of certbot certificates on all production servers: 
+``` 
+ansible all-prod -u ofn-admin -a "sudo certbot certificates" 
+```
