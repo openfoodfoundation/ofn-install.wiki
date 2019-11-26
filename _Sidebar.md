@@ -20,6 +20,7 @@
 
 * [[Running a live OFN Instance]]
 * [[Sysadmin Guidelines]]
+* [[Tips for Core Sysadmins]]
 * [[Performance]]
 
 **External services**
