@@ -37,7 +37,7 @@ You can also provision multiple servers at once, for example with `--limit europ
 
 ## Using Ansible's Ad-Hoc Commands
 
-You can use Ansible's ad-hoc commands to run commands across all servers at once, in the format: `ansible <server group> -u <remote user> -a <command>` (from the ofn-install directory).
+You can use Ansible's ad-hoc commands to run commands across a group of servers all at once, in the format: `ansible <server group> -u <remote user> -a <command>` (from the ofn-install directory).
 
 For example, to check the status of certbot certificates on all production servers: 
 ``` 
