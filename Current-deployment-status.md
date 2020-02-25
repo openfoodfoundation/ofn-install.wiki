@@ -47,7 +47,7 @@ ansible-playbook playbooks/provision.yml --limit=all-prod
 To deploy a particular server run
 
 ```
-ansible-playbook playbooks/deploy.yml --limit=au-prod -e "git_version=v2.2.2" --ask-vault-pass
+ansible-playbook playbooks/deploy.yml --limit=au-prod -e "git_version=v2.2.2"
 ```
 
 Note deploys don't require access to secrets files.
