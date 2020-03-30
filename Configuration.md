@@ -23,6 +23,8 @@ au-prod
 au-staging
 ```
 
+Then, add your server group to the `ofn_servers` group.
+
 This is not needed for Vagrant.
 
 
