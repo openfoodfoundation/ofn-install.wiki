@@ -30,7 +30,7 @@ This is not needed for Vagrant.
 
 Copy and rename `inventory/group_vars/_example.yml` and add the configuration for your country. Below is extra info on how to configure the variables.
 
-* checkout_zone: See the [Spree User Guide for more](https://guides.spreecommerce.com/user/zones.html).
+* checkout_zone: See the [Spree User Guide for more](https://guides.spreecommerce.org/user/shipments/zones.html).
 * country_code: See the [list of 2-letter country codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
 * currency: See the [list of currency codes](http://en.wikipedia.org/wiki/ISO_4217)
 * locale: See the [list of locales](https://github.com/spree-contrib/spree_i18n/tree/master/config/locales) supported by Spree.
