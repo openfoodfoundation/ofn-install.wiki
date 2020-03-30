@@ -8,4 +8,4 @@ The golden rule! All production servers should start as a fresh Ubuntu image, an
 
 When deploying to a server, we always use releases. This versioning means we know exactly what code is on which server. Releases are listed [here](https://github.com/openfoodfoundation/openfoodnetwork/releases) and you should use the release tag, e.g: `v2.1.0`. You can specify the release to deploy like so:
 
-`ansible-playbooks playbooks/deploy.yml --limit uk-prod -e "git_version=v2.1.0"` 
+`ansible-playbook playbooks/deploy.yml --limit uk-prod -e "git_version=v2.1.0"` 
