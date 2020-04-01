@@ -18,7 +18,7 @@ sudo cat /root/ofn-vault-pass
 
 You will now be asked for your `sudo` password when provisioning or deploying, and the script will send the password to Ansible whenever it's needed. :tada:
 
-You can also use `ansible-vault <encrypt/decrypt> <some-encrypted_file>` at any time to quickly encrypt/decrypt secrets files when viewing or editing them. :tada:
+You can also use `ansible-vault <encrypt|decrypt> <some-encrypted-file>` at any time to quickly encrypt/decrypt secrets files when viewing or editing them. :tada:
 
 ## Automatic secrets inclusion when provisioning
 
