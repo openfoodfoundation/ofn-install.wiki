@@ -12,6 +12,11 @@ This allows automatic inclusion of the `ansible-vault` password in operations in
 
 sudo cat /root/ofn-vault-pass
 ```
+- Make sure this script is executable
+```
+sudo chmod u+x ~/ofn-vault-pass.sh
+```
+
 - Create a file owned by `root`, under ` /root/ofn-vault-pass` and add the ansible-vault password used to encrypyt/decrypt secrets (see Bitwarden). The file contents should be a **single line** and contain only the password, in plain text.
 - Add this line to your `~/bash.rc` file: `export ANSIBLE_VAULT_PASSWORD_FILE="$HOME/ofn-vault-pass.sh"`
 - Log out and back in again, or pick up the bashrc changes with: `source ~/.bashrc` (first time only)
