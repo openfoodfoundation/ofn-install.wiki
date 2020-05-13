@@ -23,9 +23,9 @@ In the `hosts` file, add the new entry alongside the current entry and it helps 
 openfoodnetwork.org.au ansible_host=43.239.97.238
 ```
 
-### Before provisioning :warning:
+### Provisioning the new server :warning:
 
-Run the `letsencrypt_proxy.yml` playbook on the _current_ production server, and specify `proxy_target` with the domain (without the `http://` prefix) or the IP address of the new server, eg:
+Before provisioning, run the `letsencrypt_proxy.yml` playbook on the _current_ production server, and specify `proxy_target` with the domain (without the `http://` prefix) or the IP address of the new server, eg:
 
 ```
 ansible-playbook playbooks/letsencrypt_proxy.yml --limit au-prod -e "proxy_target=migration.openfoodnetwork.org.au"
@@ -33,7 +33,7 @@ OR
 ansible-playbook playbooks/letsencrypt_proxy.yml --limit au-prod -e "proxy_target=123.456.78.9"
 ```
 
-When that's done, follow the normal steps for `setup`, `provision`, and `deploy` on the new server. The above hack should ensure the new server can successfully create a Letsencrypt certificate during provisioning that will be valid for _any_ of the domain names.
+When that's done, follow the normal steps for `setup` and `provision` on the new server. The above hack should ensure the new server can successfully create a Letsencrypt certificate during provisioning that will be valid for _any_ of the domain names.
 
 Make sure you deploy the same release as the current server!
 
