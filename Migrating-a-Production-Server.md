@@ -16,11 +16,26 @@ certbot_domains:
 certbot_cert_name: openfoodnetwork.com # Current domain name
 ```
 
-In the `hosts` file, add the new entry and make sure both IP addresses are defined. You should also define the `ofn_80` variable in the host_vars of the current server and set it to proxy the Letsencrypt check to the new server's domain (or IP address). Examples for the above are here: https://github.com/openfoodfoundation/ofn-install/pull/454/files 
+In the `hosts` file, add the new entry alongside the current entry and it helps to make sure both IP addresses are defined with `ansible_host`, eg: 
 
-When that's done, follow the normal steps for `setup`, `provision`, and `deploy` on the new server. The above hack should ensure the new server can successfully create a Letsencrypt certificate during provisioning on the new server that will be valid for _any_ of the domain names. You can remove the proxying hack on the current server after this is done. 
+```
+[au-prod]
+openfoodnetwork.org.au ansible_host=43.239.97.238
+```
 
-Make sure you deploy the same release as the current server.
+### Before provisioning :warning:
+
+Run the `letsencrypt_proxy.yml` playbook on the _current_ production server, and specify `proxy_target` with the domain (without the `http://` prefix) or the IP address of the new server, eg:
+
+```
+ansible-playbook playbooks/letsencrypt_proxy.yml --limit au-prod -e "proxy_target=migration.openfoodnetwork.org.au"
+OR 
+ansible-playbook playbooks/letsencrypt_proxy.yml --limit au-prod -e "proxy_target=123.456.78.9"
+```
+
+When that's done, follow the normal steps for `setup`, `provision`, and `deploy` on the new server. The above hack should ensure the new server can successfully create a Letsencrypt certificate during provisioning that will be valid for _any_ of the domain names.
+
+Make sure you deploy the same release as the current server!
 
 ### Migrating custom assets
 
