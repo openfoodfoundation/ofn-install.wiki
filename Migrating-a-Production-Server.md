@@ -33,9 +33,9 @@ OR
 ansible-playbook playbooks/letsencrypt_proxy.yml --limit au-prod -e "proxy_target=123.456.78.9"
 ```
 
-When that's done, follow the normal steps for `setup` and `provision` on the new server. The above hack should ensure the new server can successfully create a Letsencrypt certificate during provisioning that will be valid for _any_ of the domain names.
+The above hack (and the earlier config steps) should ensure the _new_ server can successfully create a Letsencrypt certificate during provisioning that will be valid for any of the listed subdomains.
 
-Make sure you deploy the same release as the current server!
+When that's done, follow the normal steps for `setup`, `provision`, and `deploy` on the new server. Make sure you deploy the same release as the current server!
 
 ### Migrating custom assets
 
