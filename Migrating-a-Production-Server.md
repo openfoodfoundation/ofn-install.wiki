@@ -49,10 +49,10 @@ Announce some downtime to users, and get ready for the switch. At the scheduled 
 
 - Put the current server into maintenance mode with the `maintenance_mode` playbook. The default message is in English, but you can specify a custom message like so: `-e "maintenance_mode_message='Estamos manteniendo el servidor'`
 - ~~Run the `db_backup` playbook again on the current server, then run the `db_restore` playbook again on the new server.~~ Take a look at the `db_transfer.yml` playbook for a faster way to dump, transfer, and then restore the database on the new server :rocket:.
+- It's probably a good idea to restart `unicorn` and `delayed_job` on the new server at this point to pick up the newly imported data, like mail configs and site settings.
 - Run the `temporary_proxy` playbook on the current server, specifying the IP address of the new server with the `extra_vars` option, eg: `-e 'proxy_target=123.456.7.8'`.
-- You might need to do a unicorn restart at this point to pick up the new data, like mail configs and site settings.
 
-This should only take a couple of minutes, and the site will now be back up, with requests to the old server being transparently proxied to the new one.
+This should not take too long, and after the last step the site will now be back up, with requests to the old server being transparently proxied to the new one.
 
 ### Finishing up
 
