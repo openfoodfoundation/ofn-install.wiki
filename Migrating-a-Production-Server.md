@@ -16,7 +16,7 @@ certbot_domains:
 certbot_cert_name: openfoodnetwork.com # Current domain name
 ```
 
-In the `hosts` file, add the new entry alongside the current entry and it helps to make sure both IP addresses are defined with `ansible_host`, eg: 
+In the `hosts` file, add the new entry alongside the current entry. It helps to make sure both IP addresses are defined with `ansible_host`, eg: 
 
 ```
 [au-prod]
