@@ -18,7 +18,9 @@ certbot_cert_name: openfoodnetwork.com # Current domain name
 
 In the `hosts` file, add the new entry and make sure both IP addresses are defined. You should also define the `ofn_80` variable in the host_vars of the current server and set it to proxy the Letsencrypt check to the new server's domain (or IP address). Examples for the above are here: https://github.com/openfoodfoundation/ofn-install/pull/454/files 
 
-When that's done, follow the normal steps for setup, provisioning, and deployment of the new server. Make sure you deploy the same release as the current server.
+When that's done, follow the normal steps for setup, provisioning, and deployment of the new server. The above hack should ensure the new server can successfully create a Letsencrypt certificate during provisioning that will be valid for any of the domain names. You can remove the proxying after it's done. 
+
+Make sure you deploy the same release as the current server.
 
 ### Migrating custom assets
 
