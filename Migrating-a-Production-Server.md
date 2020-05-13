@@ -42,9 +42,9 @@ This should only take a couple of minutes, and the site will now be back up, wit
 
 ### Finishing up
 
-If it's all working, you can change the DNS of the domain name from the old server's IP to the new server's IP. It'll take up to 48 hours to actually propagate, but the change will appear instant to users as we are using `temporary_proxy.yml`. 
+If it's all working, you can change the DNS of the domain name from the old server's IP to the new server's IP. It can theoretically take up to 48 hours to propagate, but the change will appear instant to users because of the `temporary_proxy.yml` playbook. 
 
-You can also run the playbooks for asset migration again (push and pull) to pick up any changes, if the images are hosted on the server. The tasks in the playbook are idempotent and should cleanly update only the changed or missing assets. 
+You can also run the playbooks for asset migration again (push and pull) to pick up any new changes, if the images are hosted on the server. The tasks in the playbook are idempotent and should cleanly update only the changed or missing assets. 
 
 After 48 hours you can shut down the old server, and make sure the entries in `ofn-install` are up to date: remove the temporary entry made for the migration, and set the new IP address.
 
