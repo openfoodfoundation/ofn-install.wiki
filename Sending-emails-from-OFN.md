@@ -5,36 +5,27 @@ To properly configure OFN we need to be able to send emails from the application
 1. Create an account in an SMTP service provider like [SendGrid](https://sendgrid.com/), [Mandrill](https://mandrillapp.com), etc.
 2. Register your domain in the SMTP provider following its specific documentation
 
-## Configuring a mail method automatically
+## Configuring mail settings automatically
 
-Since https://github.com/openfoodfoundation/openfoodnetwork/pull/2148 and https://github.com/openfoodfoundation/ofn-install/pull/134 the mail method gets automatically configured but some environmental variables need to be provided for it to work.
+Mail settings get automatically configured but some environmental variables need to be provided for it to work.
 
-In the [secrets.yml](https://github.com/openfoodfoundation/ofn-install/blob/master/inventory/host_vars/_example.com/secrets.example.yml) of your OFN instance, make sure you set the appropriate values for the variables `mail_host, mail_port, smtp_username, smtp_password`. These will be provided by your SMTP service provider.
+In the [secrets.yml](https://github.com/openfoodfoundation/ofn-install/blob/master/inventory/host_vars/_example.com/secrets.example.yml) of your OFN instance, make sure you set the appropriate values for the variables `mail_host, mail_port, smtp_username, smtp_password`. You can also configure variable `mail_secure_connection`. These values will be provided by your SMTP service provider.
 
-Once done, you need to provision your instance. This will make them available for the OFN app. When deploying from `ofn-install` the `db:seed` rake task will create and configure the mail method with these values.
+Once done, you need to provision your instance. This will make them available for the OFN app. When deploying from `ofn-install` the `db:seed` rake task will create and configure the mail settings with these values.
 
  :warning: **Delayed Job needs to be restarted for these new values to be picked up** :warning: 
 
 ## Creating a mail method from the UI
 
-You still can add the mail method yourself from the UI following the steps below:
-
-1. Create a new mail method in OFN visiting `/admin/mail_methods` and clicking on ➕ **New mail method** button
-2. Select the appropriate environment from the list
-3. Check `Enable mail sending`
-4. Set `Send mails as` as your domain email like `no-reply@ofn.coop`
-5. Set `SMTP domain` as your domain like `ofn.coop`
-6. Set `SMTP mail host` as your SMTP provider host like `smtp.mandrillapp.com`
-7. Set `SMTP port` as suggested by your SMTP provider like `587`
-8. Set `Secure connection type` to `None`
-10. Set `SMTP authentication type` to `login`
-11. Set `SMTP username` with your SMTP username
-12. Set `SMTP password` to your SMTP provider API key
-13. Save
+You no longer can configure the basic mail settings in the UI.
+You can configure a few values in the UI:
+- `Enable mail delivery` - you can use to enable/disable mail delivery in the app
+- `Send mails as` as your domain email like `no-reply@ofn.coop`
+- `Send copy of all emails` and `Intercept email address`
 
 ## Test
-1. Click on ✉️ icon on the right of the recently created mail method
-2. A green banner on the top should appear communicating that a test email has been sent to the super admin email address (`spree@example.com` by default in development)
+1. Click "Send Test Email" on the top right corner
+2. A green banner on the top should appear communicating that a test email has been sent to the super admin email address (`ofn@example.com` by default in development)
 3. Check your email to ensure that the email has been sent (check SPAM folder also)
 
 ## Troubleshooting
