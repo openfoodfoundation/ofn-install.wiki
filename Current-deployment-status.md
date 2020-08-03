@@ -7,7 +7,7 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 | UTC+01 | DE  | https://openfoodnetwork.de          | v3.2.0  | :heavy_check_mark: |
 | UTC+01 | BE  | https://www.openfoodnetwork.be      | v3.2.0  | :heavy_check_mark: |
 | UTC+01 | FR  | https://openfoodfrance.org          | v3.2.0  | :heavy_check_mark: |
-| UTC+01 | ES  | https://app.katuma.org              | v3.2.0  | :heavy_check_mark: |
+| UTC+01 | ES  | https://app.katuma.org              | v3.2.1  | :heavy_check_mark: |
 | UTC+02 | ZA  | https://www.openfoodnetwork.org.za  | v2.9.10  |  |
 | UTC+00 | UK  | https://openfoodnetwork.org.uk      | v2.10.1  | :heavy_check_mark: |
 | UTC-05 | CA  | https://openfoodnetwork.ca          | v2.10.1  | :heavy_check_mark: |
