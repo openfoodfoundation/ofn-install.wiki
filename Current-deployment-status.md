@@ -11,7 +11,7 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 | UTC+02 | ZA  | https://www.openfoodnetwork.org.za  | v2.9.10  |  |
 | UTC+00 | UK  | https://openfoodnetwork.org.uk      | v3.2.1  | :heavy_check_mark: |
 | UTC-05 | CA  | https://openfoodnetwork.ca          | v3.2.1  | :heavy_check_mark: |
-| UTC-05 | US  | https://openfoodnetwork.net         | v2.10.1  | :heavy_check_mark: |
+| UTC-05 | US  | https://openfoodnetwork.net         | v3.2.1  | :heavy_check_mark: |
 
 :warning: **For all ofn-install tasks make sure you update your local repos ofn-install and ofn-secrets.**
 
