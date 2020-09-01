@@ -3,15 +3,15 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 |Timezone| ID  | Server                              | Version | Globally managed   |
 |--------|-----|-------------------------------------|---------|--------------------|
 | UTC+12 | NZ  | https://www.openfoodnetwork.org.nz/ | v2.9.9  |  |
-| UTC+11 | AU  | https://www.openfoodnetwork.org.au/ | v3.2.4  | :heavy_check_mark: |
-| UTC+01 | DE  | https://openfoodnetwork.de          | v3.2.4  | :heavy_check_mark: |
-| UTC+01 | BE  | https://www.openfoodnetwork.be      | v3.2.4  | :heavy_check_mark: |
-| UTC+01 | FR  | https://openfoodfrance.org          | v3.2.4  | :heavy_check_mark: |
-| UTC+01 | ES  | https://app.katuma.org              | v3.2.4  | :heavy_check_mark: |
+| UTC+11 | AU  | https://www.openfoodnetwork.org.au/ | v3.2.5  | :heavy_check_mark: |
+| UTC+01 | DE  | https://openfoodnetwork.de          | v3.2.5  | :heavy_check_mark: |
+| UTC+01 | BE  | https://www.openfoodnetwork.be      | v3.2.5  | :heavy_check_mark: |
+| UTC+01 | FR  | https://openfoodfrance.org          | v3.2.5  | :heavy_check_mark: |
+| UTC+01 | ES  | https://app.katuma.org              | v3.2.5  | :heavy_check_mark: |
 | UTC+02 | ZA  | https://www.openfoodnetwork.org.za  | v2.9.10  |  |
-| UTC+00 | UK  | https://openfoodnetwork.org.uk      | v3.2.4  | :heavy_check_mark: |
-| UTC-05 | CA  | https://openfoodnetwork.ca          | v3.2.4  | :heavy_check_mark: |
-| UTC-05 | US  | https://openfoodnetwork.net         | v3.2.4  | :heavy_check_mark: |
+| UTC+00 | UK  | https://openfoodnetwork.org.uk      | v3.2.5  | :heavy_check_mark: |
+| UTC-05 | CA  | https://openfoodnetwork.ca          | v3.2.5  | :heavy_check_mark: |
+| UTC-05 | US  | https://openfoodnetwork.net         | v3.2.5  | :heavy_check_mark: |
 
 :warning: **For all ofn-install tasks make sure you update your local repos ofn-install and ofn-secrets.**
 
