@@ -6,10 +6,10 @@ These are the instances managed by the global team:
 | UTC+11 | AU  | https://www.openfoodnetwork.org.au/ | v3.2.9  |
 | UTC+01 | DE  | https://openfoodnetwork.de          | v3.3.1 |
 | UTC+01 | BE  | https://www.openfoodnetwork.be      | v3.3.1  |
-| UTC+01 | FR  | https://www.coopcircuits.fr/          | same as above  |
+| UTC+01 | FR  | https://www.coopcircuits.fr/        | same as above  |
 | UTC+01 | ES  | https://app.katuma.org              | v3.3.1  |
-| UTC+00 | UK  | https://openfoodnetwork.org.uk      | same as above  |
-| UTC-05 | CA  | https://openfoodnetwork.ca          | same as above  |
+| UTC+00 | UK  | https://openfoodnetwork.org.uk      | v3.3.1  |
+| UTC-05 | CA  | https://openfoodnetwork.ca          | v3.3.1  |
 | UTC-05 | US  | https://openfoodnetwork.net         | v3.3.1  |
 
 We have other instances managed by local teams, for example, NZ, ZA, RU, BR, etc. These instances may not be running the same versions.
