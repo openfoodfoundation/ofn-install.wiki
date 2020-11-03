@@ -4,10 +4,10 @@ These are the instances managed by the global team:
 |Timezone| ID  | Server                              | Version |
 |--------|-----|-------------------------------------|---------|
 | UTC+11 | AU  | https://www.openfoodnetwork.org.au/ | v3.2.9  |
-| UTC+01 | DE  | https://openfoodnetwork.de          | same as above |
+| UTC+01 | DE  | https://openfoodnetwork.de          | v3.3.1 |
 | UTC+01 | BE  | https://www.openfoodnetwork.be      | v3.3.1  |
 | UTC+01 | FR  | https://openfoodfrance.org          | same as above  |
-| UTC+01 | ES  | https://app.katuma.org              | same as above  |
+| UTC+01 | ES  | https://app.katuma.org              | v3.3.1  |
 | UTC+00 | UK  | https://openfoodnetwork.org.uk      | same as above  |
 | UTC-05 | CA  | https://openfoodnetwork.ca          | same as above  |
 | UTC-05 | US  | https://openfoodnetwork.net         | v3.3.1  |
