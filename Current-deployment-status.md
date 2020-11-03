@@ -3,10 +3,10 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 These are the instances managed by the global team:
 |Timezone| ID  | Server                              | Version |
 |--------|-----|-------------------------------------|---------|
-| UTC+11 | AU  | https://www.openfoodnetwork.org.au/ | v3.2.9  |
-| UTC+01 | DE  | https://openfoodnetwork.de          | v3.3.1 |
+| UTC+11 | AU  | https://www.openfoodnetwork.org.au/ | v3.3.1  |
+| UTC+01 | DE  | https://openfoodnetwork.de          | v3.3.1  |
 | UTC+01 | BE  | https://www.openfoodnetwork.be      | v3.3.1  |
-| UTC+01 | FR  | https://www.coopcircuits.fr/        | same as above  |
+| UTC+01 | FR  | https://www.coopcircuits.fr/        | v3.3.1  |
 | UTC+01 | ES  | https://app.katuma.org              | v3.3.1  |
 | UTC+00 | UK  | https://openfoodnetwork.org.uk      | v3.3.1  |
 | UTC-05 | CA  | https://openfoodnetwork.ca          | v3.3.1  |
