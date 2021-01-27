@@ -8,7 +8,7 @@ These are the instances managed by the global team:
 | UTC+01 | BE  | https://www.openfoodnetwork.be      | v3.5.5  |
 | UTC+01 | FR  | https://www.coopcircuits.fr/        | v3.5.4  |
 | UTC+01 | ES  | https://app.katuma.org              | v3.5.5  |
-| UTC+00 | UK  | https://openfoodnetwork.org.uk      | v3.5.4  |
+| UTC+00 | UK  | https://openfoodnetwork.org.uk      | v3.5.5  |
 | UTC-05 | CA  | https://openfoodnetwork.ca          | v3.5.5  |
 | UTC-05 | US  | https://openfoodnetwork.net         | v3.5.5  |
 
