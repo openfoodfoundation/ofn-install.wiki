@@ -88,8 +88,8 @@ Main contact: [François Turbelin ](https://github.com/orgs/openfoodfoundation/p
 
 #### Production
 
-* URL: https://openfoodfrance.org
-* CPU: 4 x Intel Core Processor (Haswell, no TSX) @ 3.1GHz - 
+* URL: https://www.coopcircuits.fr
+* CPU: 4 x Intel Core Processor (Haswell, no TSX) @ 3.1GHz
 * CPU benchmark: total time: 7.8870s, event min: 0.79ms
 * Memory: 8GB
 * Provider: OVH - https://www.ovh.com - VPS 2016 Cloud 3
@@ -99,22 +99,22 @@ Main contact: [François Turbelin ](https://github.com/orgs/openfoodfoundation/p
 * Backups: Amazon S3 (every day)
 * Email: Sendgrid
 * Payments: Stripe
-* Monitoring: HappyApps (uptime), Bugsnag (errors), Skylight (resources)
+* Monitoring: HappyApps (uptime), Bugsnag (errors), DataDog (resources), Matomo (data)
 
 #### Staging
 
-* URL: https://staging.openfoodfrance.org (DOWN - Work in progress)
-* CPU: 1 x Intel Core Processor (Haswell, no TSX) @ 2.4GHz - 4096 KB cache
-* CPU benchmark: total time: 12.4690s, event min: 1.34ms
+* URL: https://staging.coopcircuits.fr
+* CPU: 2 x Intel(R) Core(TM) i5-7200U CPU @ 2.50GHz
+* CPU benchmark: total time: 10.0004s, event min: 1.06ms
 * Memory: 4GB
-* Provider: OVH - https://www.ovh.com - VPS 2016 SSD 2
-* Operating System: Ubuntu 14.04.5 LTS
+* Provider: OVH - https://www.ovh.com - VPS vps2020-essential-2-4-80
+* Operating System: Ubuntu 18.04
 * Monthly transfer: Not much
 * Image hosting: Local
 * Backups: None
 * Email: Sendgrid
 * Payments: Stripe
-* Monitoring: logs
+* Monitoring: Nginx and Rails logs
 
 
 ### Norway
