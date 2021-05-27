@@ -9,6 +9,7 @@
 * [[Provisioning]]
 * [[Using Vagrant]]
 * [[Administration]]
+* [[UK's split infrastructure]]
 
 **Deployment**
 
