@@ -1,5 +1,3 @@
-# UK's split infrastructure
-
 As the instance with the largest traffic and the most scalability issues, UK's server has been chosen to pilot a new infrastructure setup with the changes introduced by https://github.com/openfoodfoundation/ofn-install/pull/734.
 
 As opposed to all the other instances, UK has now a web server and a DB hosted by its service provider, Digital Ocean, using a VPC. We go into detail on how this is achieved below.
