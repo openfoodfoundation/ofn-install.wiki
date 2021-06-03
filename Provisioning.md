@@ -6,12 +6,14 @@ The `provision.yml` playbook installs packages such as curl and git, then instal
 * [rbenv]
 * [Ruby]
 * [Postgresql]
+* [Redis]
 * [Unicorn]
 
   [Nginx]: http://nginx.org/
   [rbenv]: https://github.com/sstephenson/rbenv
   [ruby]: https://www.ruby-lang.org/en/
   [Postgresql]: https://www.postgresql.org/
+  [Redis]: https://redis.io/
   [Unicorn]: http://unicorn.bogomips.org/
 
 ## First time: run the site.yml playbook
