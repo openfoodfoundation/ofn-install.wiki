@@ -20,7 +20,7 @@ We have other instances managed by local teams, for example, NZ, ZA, RU, BR, etc
 
 To provision you just need to run the following command:
 ```
-ansible-playbook playbooks/provision.yml --limit=<host> -e "@../ofn-secrets/de-prod/secrets.yml" --ask-vault-pass
+ansible-playbook playbooks/provision.yml --limit=<host> -e "@../ofn-secrets/<host>-prod/secrets.yml" --ask-vault-pass
 ```
 
 Note provisioning requires accessing the host's secrets file therefore they should be up to date as mentioned above.
