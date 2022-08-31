@@ -20,21 +20,22 @@ We have other instances managed by local teams, e.g. BR, CH etc. These instances
 
 ## Server specs
 
-Here are the specifications of servers currently running OFN.
+Here are the specifications of some of the servers currently running OFN.
 
-### Australia
+### Production servers
 
+#### Australia
+<details><br>
+ 
 Main contact: [mkllnk](https://github.com/mkllnk/)
-
-#### Production
 
 ##### prod2.openfoodnetwork.org.au
 
 * URL: https://openfoodnetwork.org.au
+* Provider: Rimu hosting VPS with SSD
 * CPU: 4 x Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz
 * CPU benchmark: total time: 13.0084s, event min: 1.29ms
 * Memory: 7.5GB + 1GB swap
-* Provider: Rimu hosting VPS with SSD
 * Operating System: Ubuntu 16.04.3 LTS
 * Monthly transfer: ~ 100 GB (before on AWS we got this breakdown: 31 GB visitor traffic + 30 GB backups + 20 GB assets on S3)
 * Image hosting: Amazon S3
@@ -42,7 +43,90 @@ Main contact: [mkllnk](https://github.com/mkllnk/)
 * Email: Gmail (orders@openfoodnetwork.org.au)
 * Payments: Stripe
 
-#### Staging
+</details>
+
+#### UK
+
+<details><br>
+
+Main contact: [Matt-Yorkley](https://github.com/Matt-Yorkley)
+
+##### production18
+
+* URL: https://openfoodnetwork.org.uk
+* Provider: Digital Ocean
+* CPU: 4x Intel(R) Xeon(R) CPU E5-2650L v3 @ 1.80GHz
+* Operating System: Ubuntu 16.04.4
+* Memory: 8GB
+* Image hosting: Amazon S3
+* Backups: Amazon S3 (every 4 hours)
+* Email: Sendgrid
+* Payments: Stripe, Paypal
+* Monitoring: HappyApps
+* Other services: Bugsnag, Skylight, Zapier
+
+</details>
+
+#### Canada
+
+<details><br>
+
+Main contact: [mkllnk](https://github.com/mkllnk/)
+
+* URL: https://openfoodnetwork.ca/
+* Provider: DigitalOcean
+* CPU: 2 x Intel(R) Xeon(R) CPU E5-2630L v2 @ 2.40GHz
+* Memory: 4 GB
+* Operating System: Ubuntu 14.04
+
+</details>
+
+#### France
+
+<details><br>
+
+Main contact: [François Turbelin ](https://github.com/orgs/openfoodfoundation/people/pacodelaluna)
+
+* URL: https://www.coopcircuits.fr
+* Provider: OVH - VPS 2016 Cloud 3
+* CPU: 4 x Intel Core Processor (Haswell, no TSX) @ 3.1GHz
+* CPU benchmark: total time: 7.8870s, event min: 0.79ms
+* Memory: 8GB
+* Operating System: Ubuntu 16.04.5 LTS
+* Monthly transfer: Good question
+* Image hosting: Amazon S3
+* Backups: Amazon S3 (every day)
+* Email: Sendgrid
+* Payments: Stripe
+* Monitoring: HappyApps (uptime), Bugsnag (errors), DataDog (resources), Matomo (data)
+
+</details>
+
+#### Katuma
+
+<details><br>
+
+Main contact: [Pau Pérez Fabregat](https://github.com/orgs/openfoodfoundation/people/sauloperez)
+
+* URL: https://alpha.katuma.org/ (I hope soon https://app.katuma.org/)
+* Provider: Scaleway
+* CPU: Intel(R) Atom(TM) CPU  C2750  @ 2.40GHz
+* CPU benchmark: `sysbench --test=cpu --cpu-max-prime=10000 run`
+* Memory: 2 GB
+* Operating System: Ubuntu 16.04.1 LTS
+* Monthly transfer: 
+* Image hosting: local
+* Backups: none
+* Email: Mandrill
+* Payments: which payment gateways do you use? none. People only by cash for now.
+
+</details>
+
+### Staging servers
+
+#### AU
+
+<details>
 
 ##### staging.openfoodnetwork.org.au
 
@@ -57,27 +141,11 @@ Main contact: [mkllnk](https://github.com/mkllnk/)
 * Backups: none
 * Email: Gmail
 
-### UK
+</details>
 
-Main contact: [Matt-Yorkley](https://github.com/Matt-Yorkley)
+#### UK
 
-#### Production
-
-##### production18
-
-* URL: https://openfoodnetwork.org.uk
-* CPU: 4x Intel(R) Xeon(R) CPU E5-2650L v3 @ 1.80GHz
-* Memory: 8GB
-* Provider: Digital Ocean
-* Operating System: Ubuntu 16.04.4
-* Image hosting: Amazon S3
-* Backups: Amazon S3 (every 4 hours)
-* Email: Sendgrid
-* Payments: Stripe, Paypal
-* Monitoring: HappyApps
-* Other services: Bugsnag, Skylight, Zapier
-
-#### Staging
+<details>
 
 ##### staging.openfoodnetwork.org.uk
 
@@ -87,43 +155,17 @@ Main contact: [Matt-Yorkley](https://github.com/Matt-Yorkley)
 * Provider: Digital Ocean
 * Operating System: Ubuntu 16.04
 
-### Canada
+</details>
 
-Main contact: [mkllnk](https://github.com/mkllnk/)
+#### FR
 
-* URL: https://openfoodnetwork.ca/
-* CPU: 2 x Intel(R) Xeon(R) CPU E5-2630L v2 @ 2.40GHz
-* Memory: 4 GB
-* Provider: DigitalOcean
-* Operating System: Ubuntu 14.04
-
-
-### France
-
-Main contact: [François Turbelin ](https://github.com/orgs/openfoodfoundation/people/pacodelaluna)
-
-#### Production
-
-* URL: https://www.coopcircuits.fr
-* CPU: 4 x Intel Core Processor (Haswell, no TSX) @ 3.1GHz
-* CPU benchmark: total time: 7.8870s, event min: 0.79ms
-* Memory: 8GB
-* Provider: OVH - https://www.ovh.com - VPS 2016 Cloud 3
-* Operating System: Ubuntu 16.04.5 LTS
-* Monthly transfer: Good question
-* Image hosting: Amazon S3
-* Backups: Amazon S3 (every day)
-* Email: Sendgrid
-* Payments: Stripe
-* Monitoring: HappyApps (uptime), Bugsnag (errors), DataDog (resources), Matomo (data)
-
-#### Staging
+<details><br>
 
 * URL: https://staging.coopcircuits.fr
+* Provider: OVH - VPS vps2020-essential-2-4-80
 * CPU: 2 x Intel(R) Core(TM) i5-7200U CPU @ 2.50GHz
 * CPU benchmark: total time: 10.0004s, event min: 1.06ms
 * Memory: 4GB
-* Provider: OVH - https://www.ovh.com - VPS vps2020-essential-2-4-80
 * Operating System: Ubuntu 18.04
 * Monthly transfer: Not much
 * Image hosting: Local
@@ -132,56 +174,33 @@ Main contact: [François Turbelin ](https://github.com/orgs/openfoodfoundation/p
 * Payments: Stripe
 * Monitoring: Nginx and Rails logs
 
+</details>
+
+### Other servers
 
 ### Norway
+
+<details><br>
 
 Main contact: [Sigmund Petersen ](https://github.com/sigmundpetersen)
 
 #### Production
 
 * URL: https://openfoodnetwork.no/
+* Provider: DigitalOcean
 * CPU: 2
 * Memory: 4GB
-* Provider: DigitalOcean
 * Operating System: Ubuntu 14.04
 
-### Katuma
+</details>
 
-Main contact: [Pau Pérez Fabregat](https://github.com/orgs/openfoodfoundation/people/sauloperez)
+#### Mexico
 
-#### Production
-
-* URL: https://alpha.katuma.org/ (I hope soon https://app.katuma.org/)
-* CPU: Intel(R) Atom(TM) CPU  C2750  @ 2.40GHz
-* CPU benchmark: `sysbench --test=cpu --cpu-max-prime=10000 run`
-* Memory: 2 GB
-* Provider: Scaleway
-* Operating System: Ubuntu 16.04.1 LTS
-* Monthly transfer: 
-* Image hosting: local
-* Backups: none
-* Email: Mandrill
-* Payments: which payment gateways do you use? none. People only by cash for now.
-
-#### Staging
-
-* URL: https://staging.katuma.org
-* CPU: Intel(R) Atom(TM) CPU C3955 @ 2.10GHz
-* CPU benchmark: `sysbench --test=cpu --cpu-max-prime=10000 run`
-* Memory: 4 GB
-* Provider: Scaleway
-* Operating System: Ubuntu 16.04.1 LTS
-* Monthly transfer: 
-* Image hosting: local
-* Backups: none
-* Email: Mandrill
-* Payments: which payment gateways do you use? none. People only by cash for now.
-
-### Mexico
+<details><br>
 
 Main contact: ?
 
-#### Staging
+##### Staging
 
 * URL: ?
 * CPU: 2
@@ -189,9 +208,13 @@ Main contact: ?
 * Provider: [Ecobytes](https://ecobytes.net/)
 * Operating System: Ubuntu 16.04.1 LTS (in [LXD](https://linuxcontainers.org/lxd/introduction/) container)
 
+</details>
+
 ### Template
 
 Please add your. Here are some hints how to gather the data.
+
+<details>
 
 #### Example
 
@@ -210,6 +233,8 @@ Main Contact: [mkllnk](https://github.com/mkllnk/)
 * Backups: none, local ore Amazon S3
 * Email: SendGrid, Mandrill, Gmail, custom, ...
 * Payments: which payment gateways do you use?
+
+</details>
 
 :warning: **For all ofn-install tasks make sure you update your local repos ofn-install and ofn-secrets.**
 
