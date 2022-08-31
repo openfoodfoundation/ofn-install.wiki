@@ -12,9 +12,9 @@
 
 **Deployment**
 
-* [[Deployment with Git]]
 * [[Deployment with Ansible]]
-* [[Deployment of v2]]
+  * [[Deployment of v2]]
+* [[Deployment with Git]]
 
 **Sysadmin**
 
