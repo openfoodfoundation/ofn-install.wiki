@@ -9,6 +9,8 @@ This gets a copy of [openfoodnetwork](https://github.com/openfoodfoundation/open
 
 This list isn't comprehensive; those are the highlights.
 
+:warning: **For all ofn-install tasks make sure you update your local repos ofn-install and ofn-secrets.**
+
 ## Running the deploy playbook
 
 Assuming you want to deploy to `es-staging` host, run the following command:
