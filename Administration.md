@@ -18,9 +18,8 @@ Add a taxonomy to classify products. An icon collection for these can be found i
 
 ## Updates and deploying new releases
 
-There are a lot of ways how update your Open Food Network installation. Two methods are described here:
+There are a lot of ways how update your Open Food Network installation. The main method is described here:
  * [[Deployment with Ansible]]
- * [[Deployment with BuildKite]]
 
 ## External services
 
