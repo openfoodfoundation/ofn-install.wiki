@@ -1,16 +1,16 @@
 Ordered by timezone, not considering seasonal adjustments. If there are multiple zones we guess the zone with the most users.
 
 These are the instances managed by the global team:
-|Timezone| ID  | Server                              | Version |
-|--------|-----|-------------------------------------|---------|
-| UTC+11 | AU  | https://www.openfoodnetwork.org.au/ | v3.6.7  |
-| UTC+01 | DE  | https://openfoodnetwork.de          | v3.6.7  |
-| UTC+01 | BE  | https://www.openfoodnetwork.be      | v3.6.7  |
-| UTC+01 | FR  | https://www.coopcircuits.fr/        | v3.6.7  |
-| UTC+01 | ES  | https://app.katuma.org              | v3.6.7  |
-| UTC+00 | UK  | https://openfoodnetwork.org.uk      | v3.6.7  |
-| UTC-05 | CA  | https://openfoodnetwork.ca          | v3.6.7  |
-| UTC-05 | US  | https://openfoodnetwork.net         | v3.6.7  |
+|Timezone| ID  | Server                              |
+|--------|-----|-------------------------------------|
+| UTC+11 | AU  | https://www.openfoodnetwork.org.au/ |
+| UTC+01 | DE  | https://openfoodnetwork.de          |
+| UTC+01 | BE  | https://www.openfoodnetwork.be      |
+| UTC+01 | FR  | https://www.coopcircuits.fr/        |
+| UTC+01 | ES  | https://app.katuma.org              |
+| UTC+00 | UK  | https://openfoodnetwork.org.uk      |
+| UTC-05 | CA  | https://openfoodnetwork.ca          |
+| UTC-05 | US  | https://openfoodnetwork.net         |
 
 We have other instances managed by local teams, for example, NZ, ZA, RU, BR, etc. These instances may not be running the same versions.
 
