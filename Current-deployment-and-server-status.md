@@ -1,4 +1,4 @@
-## Globally managed instances
+# Globally managed instances
 These are the instances managed by the global team.
 Ordered by timezone, not considering seasonal adjustments. If there are multiple zones we guess the zone with the most users.
 
@@ -14,8 +14,6 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 | UTC-05 | US  | https://openfoodnetwork.net         |
 
 We have other instances managed by local teams, for example, NZ, ZA, RU, BR, etc. These instances may not be running the same versions.
-
-:warning: **For all ofn-install tasks make sure you update your local repos ofn-install and ofn-secrets.**
 
 ## Server specs
 
@@ -210,6 +208,7 @@ Main Contact: [mkllnk](https://github.com/mkllnk/)
 * Email: SendGrid, Mandrill, Gmail, custom, ...
 * Payments: which payment gateways do you use?
 
+:warning: **For all ofn-install tasks make sure you update your local repos ofn-install and ofn-secrets.**
 
 ### Provisioning
 
