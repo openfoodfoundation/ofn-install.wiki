@@ -1,7 +1,7 @@
 Ordered by timezone, not considering seasonal adjustments. If there are multiple zones we guess the zone with the most users.
 
 These are the instances managed by the global team:
-|Timezone| ID  | URL                                 |
+|Timezone| ID  | Address                             |
 |--------|-----|-------------------------------------|
 | UTC+11 | AU  | https://www.openfoodnetwork.org.au/ |
 | UTC+01 | DE  | https://openfoodnetwork.de          |
