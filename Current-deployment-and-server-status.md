@@ -223,10 +223,10 @@ Main Contact: [mkllnk](https://github.com/mkllnk/)
 ##### Server name
 
 * URL: https://www.example.org
+* Provider: The person set up the server should know
 * CPU: `cat /proc/cpuinfo`
 * CPU benchmark: `sysbench --test=cpu --cpu-max-prime=10000 run`
 * Memory: `free`
-* Provider: The person set up the server should know
 * Operating System: `lsb_release -a`
 * Monthly transfer: Look at your bills or your control panel. There is also some software to track this, but you have to install it first and then collect data for a while.
 * Image hosting: local or Amazon S3
