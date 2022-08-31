@@ -13,7 +13,7 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 | UTC-05 | CA  | https://openfoodnetwork.ca          |
 | UTC-05 | US  | https://openfoodnetwork.net         |
 
-We have other instances managed by local teams, for example, NZ, ZA, RU, BR, etc. These instances may not be running the same versions.
+We have other instances managed by local teams, e.g. BR, CH etc. These instances may not be running the same/latest versions.
 
 ## Server specs
 
