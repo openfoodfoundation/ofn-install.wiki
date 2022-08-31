@@ -1,4 +1,4 @@
-# Globally managed instances
+## Globally managed instances
 These are the instances managed by the global team.
 Ordered by timezone, not considering seasonal adjustments. If there are multiple zones we guess the zone with the most users.
 
