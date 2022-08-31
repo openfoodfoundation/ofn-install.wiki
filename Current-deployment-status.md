@@ -16,6 +16,8 @@ We have other instances managed by local teams, for example, NZ, ZA, RU, BR, etc
 
 :warning: **For all ofn-install tasks make sure you update your local repos ofn-install and ofn-secrets.**
 
+## Server specs
+
 Here are the specifications of servers currently running OFN.
 
 ### Australia
