@@ -4,12 +4,15 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 
 |Timezone| ID  | Address                             |
 |--------|-----|-------------------------------------|
-| UTC+11 | AU  | https://www.openfoodnetwork.org.au/ |
+| UTC+12 | NZ  | https://www.openfoodnetwork.org.nz/ |
+| UTC+10 | AU  | https://www.openfoodnetwork.org.au/ |
 | UTC+01 | DE  | https://openfoodnetwork.de          |
 | UTC+01 | BE  | https://www.openfoodnetwork.be      |
 | UTC+01 | FR  | https://www.coopcircuits.fr/        |
 | UTC+01 | ES  | https://app.katuma.org              |
+| UTC+01 | HU  | https://www.openfoodnetwork.hu/     |
 | UTC+00 | UK  | https://openfoodnetwork.org.uk      |
+| UTC+00 | IE  | https://www.openfoodnetwork.ie/     |
 | UTC-05 | CA  | https://openfoodnetwork.ca          |
 | UTC-05 | US  | https://openfoodnetwork.net         |
 
