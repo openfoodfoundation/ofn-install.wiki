@@ -21,6 +21,8 @@ Replace `es-staging` with your own host as specified in `inventory/hosts` file.
 
 There is a timestamped backup process included in deployment and a rollback version saved each time.
 
+Note deploys don't require access to secrets files.
+
 ## Setting the version to deploy
 
 By [default](https://github.com/openfoodfoundation/ofn-install/blob/master/inventory/group_vars/all.yml#L16) the `deploy` playbook will deploy OFN as it is in `master` branch.
@@ -29,6 +31,23 @@ To deploy a specific version just modifiy the `git_version` in `inventory/group_
 
 ```sh
 ansible-playbook playbooks/deploy.yml --limit es-staging -e "github_key=mkllnk:4018-synchronise-checkout"
+```
+```
+ansible-playbook playbooks/deploy.yml --limit=au-prod -e "git_version=v2.2.2"
+```
+
+#### Server groups
+
+You can make use of the existing server groups to execute multiple deployments in parallel, so far only Europe. You can use it as follows:
+
+```
+ansible-playbook playbooks/deploy.yml --limit=europe -e "github_key=openfoodfoundation:v2.2.2"
+```
+
+To deploy to all globally managed servers, you can use the `all-prod` server group:
+
+```sh
+ansible-playbook playbooks/deploy.yml --limit=all-prod -e "github_key=openfoodfoundation:v2.5.0"
 ```
 
 ### Rollback
