@@ -178,7 +178,7 @@ Main contact: [Pau Pérez Fabregat](https://github.com/orgs/openfoodfoundation/p
 
 ### Other servers
 
-### Norway
+#### Norway
 
 <details><br>
 
