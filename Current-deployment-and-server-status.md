@@ -62,7 +62,7 @@ Main contact: [Matt-Yorkley](https://github.com/Matt-Yorkley)
 * Backups: Amazon S3 (every 4 hours)
 * Email: Sendgrid
 * Payments: Stripe, Paypal
-* Monitoring: HappyApps
+* Monitoring: Wormly
 * Other services: Bugsnag, Skylight, Zapier
 
 </details>
@@ -98,7 +98,7 @@ Main contact: [François Turbelin ](https://github.com/orgs/openfoodfoundation/p
 * Backups: Amazon S3 (every day)
 * Email: Sendgrid
 * Payments: Stripe
-* Monitoring: HappyApps (uptime), Bugsnag (errors), DataDog (resources), Matomo (data)
+* Monitoring: Kuma (uptime), Bugsnag (errors), DataDog (resources), Matomo (data)
 
 </details>
 
