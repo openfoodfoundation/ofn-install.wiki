@@ -29,15 +29,15 @@ Here are the specifications of some of the servers currently running OFN.
  
 Main contact: [mkllnk](https://github.com/mkllnk/)
 
-##### prod2.openfoodnetwork.org.au
+##### prod3.openfoodnetwork.org.au
 
 * URL: https://openfoodnetwork.org.au
 * Provider: Rimu hosting VPS with SSD
-* CPU: 4 x Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz
-* CPU benchmark: total time: 13.0084s, event min: 1.29ms
-* Memory: 7.5GB + 1GB swap
-* Operating System: Ubuntu 16.04.3 LTS
-* Monthly transfer: ~ 100 GB (before on AWS we got this breakdown: 31 GB visitor traffic + 30 GB backups + 20 GB assets on S3)
+* CPU: 4 x Intel(R) Xeon(R) CPU E5-2630 v2 @ 2.60GHz
+* CPU benchmark: total time: 10.0011s, event min: 0.00ms
+* Memory: 11.9GB + 1GB swap
+* Operating System: Ubuntu 18.04.4 LTS
+* Monthly transfer: ~ 121 GB (before on AWS we got this breakdown: 31 GB visitor traffic + 30 GB backups + 20 GB assets on S3)
 * Image hosting: Amazon S3
 * Backups: Amazon S3 (every 4 hours)
 * Email: Gmail (orders@openfoodnetwork.org.au)
