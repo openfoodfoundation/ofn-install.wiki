@@ -55,9 +55,9 @@ Main contact: [Matt-Yorkley](https://github.com/Matt-Yorkley)
 
 * URL: https://openfoodnetwork.org.uk
 * Provider: Digital Ocean
-* CPU: 4x Intel(R) Xeon(R) CPU E5-2650L v3 @ 1.80GHz
+* CPU: 6x Intel(R) Xeon(R) CPU E5-2650L v3 @ 1.80GHz
 * Operating System: Ubuntu 16.04.4
-* Memory: 8GB
+* Memory: 16GB
 * Image hosting: Amazon S3
 * Backups: Amazon S3 (every 4 hours)
 * Email: Sendgrid
