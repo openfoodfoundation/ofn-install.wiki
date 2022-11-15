@@ -1,26 +1,6 @@
-## Install Ansible
+## Installation
 
-You need Ansible on your computer to run the playbooks. You don't need to install Ansible on your server.
-
-You will need a recent version of Ansible. These playbooks have been tested with Ansible 2.7.
-
-Follow the [official Ansible installation](http://docs.ansible.com/ansible/intro_installation.html) documentation. It describes the best way to install Ansible on your operating system. There are packages for apt, yum, portage and more.
-
-
-## Setup of the Ansible playbooks
-
-* Fork the `ofn-install` repository.
-* Clone the forked copy:
-
-```
-git clone https://github.com/<your-org>/ofn-install.git
-```
-
-Run this inside `/ofn-install` to install the community role dependencies of the playbooks.
-
-```sh
-bin/setup
-```
+See the [readme](https://github.com/openfoodfoundation/ofn-install#setup) to ensure you have all project dependencies set up.
 
 ## Setup a server instance
 
