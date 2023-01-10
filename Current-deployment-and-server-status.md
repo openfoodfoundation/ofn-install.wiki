@@ -63,7 +63,7 @@ Main contact: [Matt-Yorkley](https://github.com/Matt-Yorkley)
 * Email: Sendgrid
 * Payments: Stripe, Paypal
 * Monitoring: Wormly
-* Other services: Bugsnag, Skylight, Zapier
+* Other services: Bugsnag, Skylight, Zapier, Suricata
 
 </details>
 
