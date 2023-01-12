@@ -154,6 +154,7 @@ Main contact: [Pau Pérez Fabregat](https://github.com/orgs/openfoodfoundation/p
 * Memory: 8GB
 * Provider: Digital Ocean
 * Operating System: Ubuntu 16.04
+* Other services: Suricata, ...
 
 </details>
 
