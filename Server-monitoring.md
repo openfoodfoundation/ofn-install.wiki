@@ -31,5 +31,5 @@ This is no longer used?
 ## DataDog
 This is used for advanced monitoring of server statistics and could potentially be set up for Slack alerts.
 
-# Uptime Kuma
+## Uptime Kuma
 also used for monitoring on some servers.
