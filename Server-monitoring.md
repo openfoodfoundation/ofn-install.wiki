@@ -17,6 +17,7 @@ An account costs [AUD 25 per month](https://www.wormly.com/plans). That includes
 The different alert times are configured via alert groups. We have separate groups for delayed job and SSL/TLS certificates so that a dev doesn't freak out when a certificate will expire in 20 days. They then have time to fix the configuration.
 
 ## HappyApps
+This is no longer used?
 
 [HappyApps](https://happyapps.io/) is an alternative to Wormly for server monitoring. You can sign up for a free account there which should be enough for our current needs. Once you have an account the configuration is quite simple:
 
@@ -27,3 +28,8 @@ The different alert times are configured via alert groups. We have separate grou
 - Go to the "Alert Rules" section in the Admin tab and set the default rule to alert on all apps/checks. Here you can choose "Add Recipients" and add each of the contacts you have created.
 - You can also add any number of users to HappyApps that can log in or configure the alerts under Admin / Users.
 
+## DataDog
+This is used for advanced monitoring of server statistics and could potentially be set up for Slack alerts.
+
+# Uptime Kuma
+also used for monitoring on some servers.
