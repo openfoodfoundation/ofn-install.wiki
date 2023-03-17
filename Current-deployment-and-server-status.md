@@ -122,6 +122,26 @@ Main contact: [Pau Pérez Fabregat](https://github.com/orgs/openfoodfoundation/p
 
 </details>
 
+#### US
+
+<details><br>
+
+Main contact: [Laurie Wayne](https://github.com/orgs/openfoodfoundation/people/lauriewayne)
+
+* URL: https://openfoodnetwork.net/ 
+* Provider: Digital Ocean
+* CPU: 
+* CPU benchmark: `sysbench --test=cpu --cpu-max-prime=10000 run`
+* Memory: 
+* Operating System: 
+* Monthly transfer: 
+* Image hosting: local
+* Backups: none
+* Email: Sendgrid
+* Payments: Stripe connect, Paypal
+
+</details>
+
 ### Staging servers
 
 #### AU
