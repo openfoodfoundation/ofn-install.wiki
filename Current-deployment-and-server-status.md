@@ -106,9 +106,9 @@ Main contact: [François Turbelin ](https://github.com/orgs/openfoodfoundation/p
 
 <details><br>
 
-Main contact: [Pau Pérez Fabregat](https://github.com/orgs/openfoodfoundation/people/sauloperez)
+Main contact: @Eugeni [info@katuma.org](mailto:info@katuma.org)
 
-* URL: https://alpha.katuma.org/ (I hope soon https://app.katuma.org/)
+* URL: https://app.katuma.org/
 * Provider: Scaleway
 * CPU: Intel(R) Atom(TM) CPU  C2750  @ 2.40GHz
 * CPU benchmark: `sysbench --test=cpu --cpu-max-prime=10000 run`
