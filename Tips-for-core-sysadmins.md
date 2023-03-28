@@ -25,18 +25,16 @@ You will now be asked for your `sudo` password when provisioning or deploying, a
 
 You can also use `ansible-vault <encrypt|decrypt> <some-encrypted-file>` at any time to quickly encrypt/decrypt secrets files when viewing or editing them. :tada:
 
-## Automatic secrets inclusion when provisioning
+## Ensure up-to-date secrets when provisioning
 
-This allows for automatic inclusion of the correct secrets files when provisioning a server, or provisioning multiple servers at once.
+There is a playbook to load the secret files into the host_vars directory, to save needing to explicitly include each secrets file.
+Always run this before provisioning any playbook using secrets, to avoid accidentally pushing old values to the server.
 
 ### Setup
 
 - Make sure your Github account has your ssh key.
-- Add this line in your `~/.bashrc` file: `export FETCH_OFN_SECRETS="TRUE"`
-- Log out and back in again, or pick up the bashrc changes with: `source ~/.bashrc` (first time only)
+- Run: `ansible-playbook playbooks/fetch_secrets.yml`
 - Run the provision playbook as normal (without secrets), eg `ansible-playbook playbooks/provision.yml --limit uk-staging`
-
-The latest secrets files will now be automatically fetched from Github whenever you provision, and you never have to manually include secrets files again. :tada: 
 
 You can also provision multiple servers at once, for example with `--limit europe` or `--limit all-staging`, and the correct secrets will be automatically applied to each server. :tada:
 
