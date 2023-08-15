@@ -28,7 +28,9 @@ This is no longer used?
 - Go to the "Alert Rules" section in the Admin tab and set the default rule to alert on all apps/checks. Here you can choose "Add Recipients" and add each of the contacts you have created.
 - You can also add any number of users to HappyApps that can log in or configure the alerts under Admin / Users.
 
-## DataDog
+## New Relic
+In the past we used Datadog, we are now trialling [New Relic](https://newrelic.com/).
+
 This is used for advanced monitoring of server statistics and could potentially be set up for Slack alerts.
 
 ## Uptime Kuma
