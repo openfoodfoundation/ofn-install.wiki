@@ -24,3 +24,7 @@ This is used for advanced monitoring of server statistics and could potentially 
 ## Uptime Kuma
 
 Simple availability checker: https://kuma.openfoodnetwork.org.uk/status/global
+
+## Datadog
+
+We used Datadog for several years but it got too expensive because they charge per host and each country has its own server. So we switched to [New Relic](#new-relic).
