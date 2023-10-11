@@ -22,4 +22,5 @@ In the past we used Datadog, we are now trialling [New Relic](https://newrelic.c
 This is used for advanced monitoring of server statistics and could potentially be set up for Slack alerts.
 
 ## Uptime Kuma
-also used for monitoring on some servers.
+
+Simple availability checker: https://kuma.openfoodnetwork.org.uk/status/global
