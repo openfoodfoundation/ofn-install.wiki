@@ -17,9 +17,18 @@ An account costs [AUD 25 per month](https://www.wormly.com/plans). That includes
 The different alert times are configured via alert groups. We have separate groups for delayed job and SSL/TLS certificates so that a dev doesn't freak out when a certificate will expire in 20 days. They then have time to fix the configuration.
 
 ## New Relic
-In the past we used Datadog, we are now trialling [New Relic](https://newrelic.com/).
 
-This is used for advanced monitoring of server statistics and could potentially be set up for Slack alerts.
+All managed instances are monitored by [New Relic](https://newrelic.com/). Application Performance Monitoring (APM) is only activated for au-prod because it slows down server response times by 30% and our plan may not allow for all the data of all instances.
+
+Alerts are set up for three infrastructure conditions:
+
+* Host not responding - selected hosts only, you need to add new hosts to this.
+* Memory almost full - all hosts (90%)
+* Disk almost full - all hosts (90%)
+
+Notifications go to Slack channel `#devops-alerts`. You can also set up your email or mobile phone app to receive notifications.
+
+Our account has not-for-profit status through the Open Food Foundation in Australia.
 
 ## Uptime Kuma
 
