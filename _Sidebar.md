@@ -2,7 +2,6 @@
 
 **Provisioning**
 
-* [[Servers and domains]]
 * [[Current deployment and server status]]
 * [[Setup]]
 * [[Configuration]]
