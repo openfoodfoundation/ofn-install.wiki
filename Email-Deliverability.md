@@ -6,7 +6,7 @@ On top of [configuring your instance to send emails](https://github.com/openfood
 SPF is a DNS record on your dns register that lists the domains and IPs authorized to send email on behalf of your main domain.
 IF you use sendgrid or google to send the emails from OFN you will need to add the respective SPF records.
 - For gmail, follow [this guide](https://support.google.com/a/answer/33786?hl=en) and add something like: v=spf1 include:_spf.google.com ~all.
-- For sendgrid, follow [this guide](https://sendgrid.com/docs/glossary/spf/) and add something like this: v=spf1 include:sendgrid.net ~all
+- For sendgrid, follow [this guide](https://docs.sendgrid.com/ui/account-and-settings/spf-records) and add something like this: v=spf1 include:sendgrid.net ~all
 
 ### DMARC record
 A dmarc record is dns record like this
