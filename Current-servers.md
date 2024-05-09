@@ -6,6 +6,7 @@ Ordered by timezone, not considering seasonal adjustments. If there are multiple
 |--------|-----|-------------------------------------|
 | UTC+12 | NZ  | https://openfoodnetwork.org.nz/ |
 | UTC+10 | AU  | https://openfoodnetwork.org.au/ |
+| UTC+05:30| IN| https://openfoodnetwork.in/ |
 | UTC+01 | DE  | https://openfoodnetwork.de          |
 | UTC+01 | BE  | https://openfoodnetwork.be      |
 | UTC+01 | FR  | https://coopcircuits.fr/        |
@@ -194,6 +195,15 @@ Main contact: [Laurie Wayne](https://github.com/orgs/openfoodfoundation/people/l
 * Email: Sendgrid
 * Payments: Stripe
 * Monitoring: Nginx and Rails logs
+
+</details>
+
+#### IN
+
+<details><br>
+
+* URL: https://openfoodnetwork.in/
+* Provider: AWS ec2 30GB m6i.xlarge ami-0c011873ab2445182
 
 </details>
 
