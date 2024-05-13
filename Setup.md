@@ -4,7 +4,7 @@ See the [readme](https://github.com/openfoodfoundation/ofn-install#setup) to ens
 
 ## Setup a server instance
 
-You will need to set up an instance of [Ubuntu "Xenial Xerus" x64 server](https://wiki.ubuntu.com/XenialXerus/ReleaseNotes) (a.k.a. *an Ubuntu 16.04 Xenial 64 box*), though this may work on other Debian based systems too. See current [[servers and domains]] to get an idea of what other teams have used.
+The current recommended OS is Ubuntu 20. Other versions, or other Debian based systems may work too. See current [[servers and domains]] to get an idea of what other teams have used.
 
 You will need to ensure Python2.7 is installed on your server, and that /usr/bin/python points to Python2.7. 
 
