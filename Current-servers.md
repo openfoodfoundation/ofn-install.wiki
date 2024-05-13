@@ -143,6 +143,15 @@ Main contact: [Laurie Wayne](https://github.com/orgs/openfoodfoundation/people/l
 
 </details>
 
+#### IN
+
+<details><br>
+
+* URL: https://openfoodnetwork.in/
+* Provider: AWS ec2 30GB m6i.xlarge ami-0c011873ab2445182
+
+</details>
+
 ### Staging servers
 
 #### AU
@@ -195,15 +204,6 @@ Main contact: [Laurie Wayne](https://github.com/orgs/openfoodfoundation/people/l
 * Email: Sendgrid
 * Payments: Stripe
 * Monitoring: Nginx and Rails logs
-
-</details>
-
-#### IN
-
-<details><br>
-
-* URL: https://openfoodnetwork.in/
-* Provider: AWS ec2 30GB m6i.xlarge ami-0c011873ab2445182
 
 </details>
 
