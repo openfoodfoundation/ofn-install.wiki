@@ -4,7 +4,7 @@ See the [readme](https://github.com/openfoodfoundation/ofn-install#setup) to ens
 
 ## Setup a server instance
 
-The current recommended OS is Ubuntu 20. Other versions, or other Debian based systems may work too. See current [[servers and domains]] to get an idea of what other teams have used.
+The current recommended OS is Ubuntu 20. Other versions, or other Debian based systems may work too. See [[current servers]] to get an idea of what other teams have used.
 
 You will need to ensure Python2.7 is installed on your server, and that /usr/bin/python points to Python2.7. 
 
