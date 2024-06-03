@@ -32,7 +32,6 @@
 * [[Backups]]
 * [[Server monitoring]]
 * [[Issue reporting (Bugsnag) | Issue reporting]]
-* [[Discourse integration]]
 
 **Contributing**
 
