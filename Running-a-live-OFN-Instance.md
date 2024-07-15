@@ -26,3 +26,15 @@ There are various issues you might encounter whilst running a live instance.
 [/inventory/group_vars/uk.yml]: https://github.com/openfoodfoundation/ofn-install/blob/master/inventory/group_vars/uk.yml
 [Server Monitoring]: https://github.com/openfoodfoundation/ofn-install/wiki/Server-monitoring
 
+
+## Hard drive full
+When your hard drive gets full, use a tool like `ncdu` to locate problem areas. Common causes:
+* Check for large temp files in places like `ncdu /home/openfoodnetwork`
+* Remove old Rubies and Gems: (todo: [automate this](https://github.com/openfoodfoundation/ofn-install/issues/894))
+  * `/home/openfoodnetwork/.rbenv/versions` 
+  * `/home/openfoodnetwork/.gem/ruby` 
+* `/tmp/v8-compile-cache-1001` - This seems to be stored each and every deployment. Remove them all!
+
+Otherwise you may simply need more space. Check your hosting provider console and increase the hard drive.
+
+Also consider using an external [[file storage]] method if not already.
