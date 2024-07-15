@@ -12,15 +12,15 @@ Ansible is configured using YAML. If you're not familiar with YAML, read the [An
 Edit the `inventory/hosts` file to add new production and staging servers, e.g.:
 
 ```
-[au-prod]
+[au_prod]
 www.openfoodnetwork.org.au
 
-[au-staging]
+[au_staging]
 staging1.openfoodnetwork.com.au
 
 [au:children]
-au-prod
-au-staging
+au_prod
+au_staging
 ```
 
 Then, add your server group to the `ofn_servers` group.
@@ -76,9 +76,9 @@ The `ofn-install` project stores all configuration for OFN instances. We recomme
 
 ### Multilingual
 
-To enable the multilingual functionality you will need to ensure you have the following line in your application.yml file, specifying the language files you want to include. This example will enable default English (which is Australian English) and French:
+To enable the multilingual functionality you will need to ensure you have the following line in your .env file, specifying the language files you want to include. This example will enable default English (which is Australian English) and French:
 
-`AVAILABLE_LOCALES: en,fr`
+`AVAILABLE_LOCALES=en,fr`
 
 You'll also need to ensure that the language files you are using contain a first line like:
 

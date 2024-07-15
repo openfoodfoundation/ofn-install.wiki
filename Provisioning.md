@@ -16,7 +16,7 @@ The `provision.yml` playbook installs packages such as curl and git, then instal
 If the server you are provisioning has not been set up or provisioned before, you can run the `site.yml` playbook. This will run through the three main playbooks for: `setup`, `provision`, and `deploy`. The `setup` playbook includes adding the correct user accounts to the server.
 
 ```sh
-ansible-playbook site.yml --limit=au-staging
+ansible-playbook site.yml --limit=au_staging
 ```
 
 This step can take a long time. And you might need to tweak your SSH configuration to [prevent timeouts](http://unix.stackexchange.com/questions/3026/what-do-the-options-serveraliveinterval-and-clientaliveinterval-in-sshd-conf).

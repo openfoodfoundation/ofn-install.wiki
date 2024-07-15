@@ -33,7 +33,7 @@ Files should be [[stored on S3|File storage]] directly.
 A local backup of the database and files can be made using:
 
 ```
-ansible-playbook --limit=au-staging playbooks/backup.yml
+ansible-playbook --limit=au_staging playbooks/backup.yml
 ```
 
 ## Restore the last backup

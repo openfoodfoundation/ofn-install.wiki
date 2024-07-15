@@ -42,7 +42,7 @@ OFN comes with several language files in `config/locales`. If you want to change
 ```sh
 ssh example.com
 cd apps/openfoodnetwork/current
-vi config/application.yml  # change LOCALE
+vi config/.env  # change LOCALE
 bundle exec rake RAILS_ENV=staging assets:clean
 bundle exec rake RAILS_ENV=staging assets:precompile:primary RAILS_GROUPS=assets
 bundle exec rake RAILS_ENV=staging assets:precompile:nondigest RAILS_GROUPS=assets
