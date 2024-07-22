@@ -23,4 +23,8 @@ end
 
 ### Slack integration
 
-Once you have set up bugsnag on your server, you will need to integrate the slack channel from the bugsnag settings page. Choose settings > projects > 'your OFN project' > Integrations > Slack . To create a new integration you will need to confirm your identity (login) and choose a slack channel (#devops-notifications or #devops-notifications-js). Use the default notification settings in the configuration wizard and choose save.
+Once you have set up bugsnag on your server, you will need to integrate the slack channel from the bugsnag settings page. Choose settings > projects > 'your OFN project' > Integrations > Slack . 
+To create a new integration you will need to confirm your identity (login) and choose a slack channel (#devops-notifications or #devops-notifications-js). 
+Use the default notification settings in the configuration wizard and choose save. For example:
+![Screenshot 2024-07-22 at 12 12 11 pm](https://github.com/user-attachments/assets/f195e19b-b09c-402c-a579-a9062dff46b0)
+
