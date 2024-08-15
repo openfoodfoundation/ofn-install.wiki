@@ -21,6 +21,7 @@
 * [[Sysadmin Guidelines]]
 * [[Tips for Core Sysadmins]]
 * [[Performance]]
+* [[Refreshing a staging server]]
 
 **External services**
 
