@@ -34,8 +34,9 @@ df -h # check usage before
 df -h # and after
 ```
 
-Other things to look for are:
+A tool like `ncdu` is helpful for tracking  down large files. Other things to look for are: 
 * Ruby versions (`~/.rbenv/versions/`)
+* Unused temporary files like database dumps in `/tmp` or anywhere under the home dir.
 * Backups from previous releases (`apps/openfoodnetwork/releases-old/`, these include lots of `node_modules`)
 
 If the instance is configured to store images in the filesystem, there might be a lot there. Are old images cleaned up?
