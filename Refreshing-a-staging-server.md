@@ -1,6 +1,36 @@
-Sometimes we want to update the database on a staging server. The actual process may differ each time, but here's an example for reference. Read to the end for ideas to do it quicker.
+Sometimes we want to update the database on a staging server. The actual process may differ each time, but here's a shortcut script which should cover most cases. Read on an example for reference. Read to the end for ideas to do it quicker.
 
-## Copy anonymised data from production to staging (dcook Aug 2024)
+## Direct transfer
+```sh
+# 0. Grant ssh access from staging to prod
+# On staging: ssh-keygen -t ed25519
+# On prod: vim .ssh/authorized_keys
+
+# 1. Stop services
+# Best to ensure all jobs are cleared first
+ssh openfoodnetwork@staging.coopcircuits.fr
+RAILS_ENV=staging bundle exec rake ofn:reset_sidekiq
+
+ssh ofn-admin@staging.coopcircuits.fr
+sudo systemctl stop puma sidekiq
+
+# 2. Transfer data from prod to staging (5min)
+ansible-playbook playbooks/db_transfer.yml --limit=fr_prod -e=rsync_to=fr_staging
+
+# 3. Clean up data on staging
+ssh ofn-admin@staging.coopcircuits.fr
+cd apps/openfoodnetwork/current
+RAILS_ENV=staging bundle exec rake ofn:data:truncate # this might crash, so run it separately
+RAILS_ENV=staging bundle exec rake ofn:data:anonymize
+
+# 4. Start 'er up
+sudo systemctl start puma sidekiq
+
+# 5. Remove SSH access
+# On prod: vim .ssh/authorized_keys
+```
+
+## Manual method
 
 ```sh
 # 1. Copy and clean up data
@@ -34,8 +64,3 @@ comment out first part of `roles/db_restore/tasks/main.yml`
 
 ~/projects/ofn-install $ ansible-playbook playbooks/db_restore.yml --limit=uk_staging --tag=restore -e"database_dump_path=/tmp/openfoodnetwork.org.uk-anonymised.sql 
 ```
-
-### Notes for next time
-Instead, why not use playbooks db_backup, do the sanitise, then db_restore.
-Or even quicker: grant ssh access between the servers and use `db_transfer.yml`, then sanitise in place on the staging server.
-
