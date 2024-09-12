@@ -10,7 +10,7 @@ The `provision.yml` playbook installs packages such as curl and git, then instal
 * [Unicorn](http://unicorn.bogomips.org/)
 
 > [!IMPORTANT]
-> For all ofn-install tasks make sure you update your local repos ofn-install and ofn-secrets (see fetch secrets below).
+> For all ofn-install tasks make sure you update your local repos ofn-install and ofn-secrets (see fetch secrets below). Ensure correct version of [dependencies and roles](https://github.com/openfoodfoundation/ofn-install#setup) are installed.
 
 ## First time: run the site.yml playbook
 
