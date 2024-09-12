@@ -6,7 +6,7 @@ See the [readme](https://github.com/openfoodfoundation/ofn-install#setup) to ens
 
 The current recommended OS is Ubuntu 20. Other versions, or other Debian based systems may work too. See [[current servers]] to get an idea of what other teams have used.
 
-You will need to ensure Python2.7 is installed on your server, and that /usr/bin/python points to Python2.7. 
+You will need to ensure Python2.7 is installed on your server, and that /usr/bin/python points to Python2.7. (playbook `site.yml` should do this for you when provisioning)
 
 If you are going through this process the first time, you probably want to test it on your local machine first. Jump to [[Using Vagrant]] to create a local virtual machine and run the provisioning on that. You will have a real installation of the Open Food Network app on that virtual machine and will be able to test everything first.
 
