@@ -20,6 +20,9 @@ If the server you are provisioning has not been set up or provisioned before, yo
 ansible-playbook site.yml --limit=au_staging
 ```
 
+> [!TIP]
+> Hosted Ubuntu servers often have remote access to `root` disabled, so for first-time setup, use the `ubuntu` user like so: `-e "ansible_user=ubuntu"`
+
 This step can take a long time. And you might need to tweak your SSH configuration to [prevent timeouts](http://unix.stackexchange.com/questions/3026/what-do-the-options-serveraliveinterval-and-clientaliveinterval-in-sshd-conf).
 
 ## Running Ansible playbooks
