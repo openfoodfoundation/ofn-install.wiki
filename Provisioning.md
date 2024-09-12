@@ -9,7 +9,8 @@ The `provision.yml` playbook installs packages such as curl and git, then instal
 * [Redis](https://redis.io/)
 * [Unicorn](http://unicorn.bogomips.org/)
 
-:warning: **For all ofn-install tasks make sure you update your local repos ofn-install and ofn-secrets.**
+> [!IMPORTANT]
+> For all ofn-install tasks make sure you update your local repos ofn-install and ofn-secrets (see fetch secrets below).
 
 ## First time: run the site.yml playbook
 
