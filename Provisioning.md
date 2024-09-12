@@ -43,8 +43,7 @@ A more convenient way to include up-to-date secrets for one or many servers is t
 To provision all globally managed servers, you can use the `all-prod` group:
 
 ```sh
-export FETCH_OFN_SECRETS="TRUE"
-ansible-playbook playbooks/provision.yml --limit=all-prod
+ansible-playbook playbooks/fetch_secrets.yml && ansible-playbook playbooks/provision.yml --limit=all-prod
 ```
 
 
