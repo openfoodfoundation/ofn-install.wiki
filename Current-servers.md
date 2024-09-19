@@ -177,15 +177,20 @@ Main contact: [Laurie Wayne](https://github.com/orgs/openfoodfoundation/people/l
 
 <details>
 
-##### staging.openfoodnetwork.org.uk
+##### staging2.openfoodnetwork.org.uk
 
-* URL: https://staging.openfoodnetwork.org.uk/
-* CPU: 4x Intel(R) Xeon(R) CPU E5-2630L v2 @ 2.40GHz
-* Memory: 8GB
-* Provider: Digital Ocean
-* Operating System: Ubuntu 16.04
-* Other services: Suricata, ...
+Main contact: [Garethe](https://github.com/raggedstaff)
 
+* URL: https://staging2.openfoodnetwork.org.uk/
+* CPU: 4x VCPU
+* Memory: 8 GB
+* Disk: 166 GB
+* Provider: Infomaniak
+* Operating System: Ubuntu 20.04.6 LTS with Ubuntu Pro Livepatch (Garethe's account)
+* Other services: Suricata (provisioned from ofn-security), 
+* Email: Sendgrid (hello@staging.openfoodnetwork.org.uk)
+
+Note: Redis version [is pinned](https://github.com/openfoodfoundation/ofn-install/pull/937#issuecomment-2359661868): `/etc/apt/preferences.d/redislabs-ubuntu-redis-focal`
 </details>
 
 #### FR
