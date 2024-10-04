@@ -92,7 +92,7 @@ Main contact: [François Turbelin ](https://github.com/orgs/openfoodfoundation/p
 * Provider: OVH - VPS vps2020-elite-8-16-160
 * CPU: 8 x Intel Core Processor (Haswell, no TSX) @ 3.1GHz
 * CPU benchmark: ~total time: 7.8870s, event min: 0.79ms~
-* Memory: 16GB
+* Memory: 16GB + 1GB swap
 * Operating System: Ubuntu 20.04
 * Monthly transfer: Good question
 * Image hosting: Amazon S3
