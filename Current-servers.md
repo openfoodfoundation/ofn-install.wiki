@@ -177,11 +177,11 @@ Main contact: [Laurie Wayne](https://github.com/orgs/openfoodfoundation/people/l
 
 <details>
 
-##### staging2.openfoodnetwork.org.uk
+##### staging.openfoodnetwork.org.uk
 
 Main contact: [Garethe](https://github.com/raggedstaff)
 
-* URL: https://staging2.openfoodnetwork.org.uk/
+* URL: https://staging.openfoodnetwork.org.uk/
 * CPU: 4x VCPU
 * Memory: 8 GB
 * Disk: 166 GB
