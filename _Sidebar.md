@@ -21,7 +21,9 @@
 * [[Sysadmin Guidelines]]
 * [[Tips for Core Sysadmins]]
 * [[Performance]]
-* [[Refreshing a staging server]]
+* Staging servers
+  * [[Refreshing data on a staging server]]
+  * [[Set up remote deployment for new server (GitHub Actions)]]
 
 **External services**
 
