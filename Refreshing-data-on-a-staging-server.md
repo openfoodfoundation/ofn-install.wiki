@@ -3,8 +3,8 @@ Sometimes we want to update the database on a staging server. The actual process
 ## Direct transfer
 ```sh
 # 0. Grant ssh access from staging to prod
-# On staging: ssh-keygen -t ed25519
-# On prod: vim .ssh/authorized_keys
+# ofn-admin@staging: ssh-keygen -t ed25519
+# ofn-admin@prod: vim .ssh/authorized_keys
 
 # 1. Stop services
 # Best to ensure all jobs are cleared first
@@ -27,7 +27,7 @@ RAILS_ENV=staging bundle exec rake ofn:data:anonymize
 sudo systemctl start puma sidekiq
 
 # 5. Remove SSH access
-# On prod: vim .ssh/authorized_keys
+# ofn-admin@prod: vim .ssh/authorized_keys
 ```
 
 ## Manual method
