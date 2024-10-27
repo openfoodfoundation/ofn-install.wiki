@@ -41,7 +41,7 @@ When that's done, follow the normal steps for `setup`, `provision`, and `deploy`
 
 The current server may have custom assets such as instance-specific logos, or PDFs with the instance's Terms and Conditions in a localised language. These are generally located under: `/home/openfoodnetwork/apps/openfoodnetwork/shared/`.
 
-Use the `assets_pull.yml` playbook on the _current_ server, then `assets_push.yml` on the _new_ server. The assets will show up on the new site when it's deployed again.
+Use the `pull_assets.yml` playbook on the _current_ server, then `push_assets.yml` on the _new_ server. The assets will show up on the new site when it's deployed again.
 
 ### The switchover :warning: 
 
