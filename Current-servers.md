@@ -72,13 +72,20 @@ Main contact: [Matt-Yorkley](https://github.com/Matt-Yorkley)
 
 <details><br>
 
-Main contact: [mkllnk](https://github.com/mkllnk/)
+Main contact: [David-OFN-CA](https://github.com/David-OFN-CA)
 
 * URL: https://openfoodnetwork.ca/
 * Provider: DigitalOcean
-* CPU: 2 x Intel(R) Xeon(R) CPU E5-2630L v2 @ 2.40GHz
-* Memory: 4 GB
-* Operating System: Ubuntu 14.04
+* CPU: 4 vCPUs
+* Memory: 8 GB
+* Disk: 160 GB 
+* Operating System: Ubuntu 20.04
+* Image hosting: local
+* Backups: none
+* Email: Google SMTP Relay
+* Payments: Stripe
+* Monitoring: New Relic, Wormly, Bugsnag
+* Additional services: `/etc/nginx/sites-enabled/discover-api.conf`
 
 </details>
 
