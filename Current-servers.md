@@ -85,7 +85,7 @@ Main contact: [David-OFN-CA](https://github.com/David-OFN-CA)
 * Email: Google SMTP Relay
 * Payments: Stripe
 * Monitoring: New Relic, Wormly, Bugsnag
-* Additional services: `/etc/nginx/sites-enabled/discover-api.conf`
+* Additional services: Waterloo API caching (see `/etc/nginx/sites-enabled/discover-api.conf`, eg [assurance_partners](https://api.waterlooregionfood.ca/webhook/regen_CAN/assurance_partners))
 
 </details>
 
