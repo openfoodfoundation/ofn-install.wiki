@@ -27,10 +27,13 @@ But it must be set to `localhost` to work for backups.
 
 Files should be [[stored on S3|File storage]] directly.
 
+### Schedule
+The S3 backup is scheduled every 4 hours in [config/schedule.rb](https://github.com/openfoodfoundation/openfoodnetwork/blob/master/config/schedule.rb)
+
 
 ## Backup to local
 
-A local backup of the database and files can be made using:
+A one-off backup of the database and files can be downloaded to your computer using:
 
 ```
 ansible-playbook --limit=au_staging playbooks/backup.yml
