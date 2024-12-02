@@ -50,21 +50,23 @@ Main contact: [mkllnk](https://github.com/mkllnk/)
 
 <details><br>
 
-Main contact: [Matt-Yorkley](https://github.com/Matt-Yorkley)
+Main contact: [Garethe](https://github.com/raggedstaff)
 
 ##### production18
 
 * URL: https://openfoodnetwork.org.uk
-* Provider: Digital Ocean
-* CPU: 6x Intel(R) Xeon(R) CPU E5-2650L v3 @ 1.80GHz
-* Operating System: Ubuntu 16.04.4
-* Memory: 16GB
+* Provider: Infomaniak
+* Location: Satigny
+* CPU: 6 CPU
+* Operating System: Ubuntu 20.04 lts 64-bits
+* Memory: 18GB
+* Disk: 250 GB
 * Image hosting: Amazon S3
 * Backups: Amazon S3 (every 4 hours)
 * Email: Sendgrid
 * Payments: Stripe, Paypal
 * Monitoring: Wormly
-* Other services: Bugsnag, Skylight, Zapier, Suricata
+* Other services: Bugsnag, Zapier
 
 </details>
 
@@ -156,6 +158,28 @@ Main contact: [Laurie Wayne](https://github.com/orgs/openfoodfoundation/people/l
 
 * URL: https://openfoodnetwork.in/
 * Provider: AWS ec2 30GB m6i.xlarge ami-0c011873ab2445182
+
+</details>
+
+#### Germany (DE)
+
+<details><br>
+
+Main contact: [Konrad](https://github.com/drummer83)
+
+* URL: https://openfoodnetwork.de
+* Provider: Hetzner
+* Location: Nuremberg
+* CPU: 2 vCPU
+* Operating System: Ubuntu 20.04
+* Memory: 4 GB
+* Disk: 40 GB
+* Image hosting: Local
+* Backups: None
+* Email: Sendgrid
+* Payments: Stripe, Paypal
+* Monitoring: Wormly
+* Other services: Bugsnag
 
 </details>
 
