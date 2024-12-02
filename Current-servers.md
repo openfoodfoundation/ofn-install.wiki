@@ -68,6 +68,7 @@ Main contact: [Garethe](https://github.com/raggedstaff)
 * Monitoring: Wormly
 * Other services: Bugsnag, Zapier
 
+Note: Redis version [is pinned](https://github.com/openfoodfoundation/ofn-install/pull/937#issuecomment-2359661868): `/etc/apt/preferences.d/redislabs-ubuntu-redis-focal`
 </details>
 
 #### Canada
