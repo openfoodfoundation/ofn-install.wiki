@@ -197,7 +197,7 @@ Main contact: [Konrad](https://github.com/drummer83)
 * CPU benchmark: total time: 11.1628s, event min: 1.09ms
 * Memory: 2GB + 640MB swap
 * Provider: Rimu hosting
-* Operating System: Ubuntu 16.04.5 LTS
+* Operating System: Ubuntu 20.04
 * Monthly transfer: ?
 * Image hosting: local
 * Backups: none
