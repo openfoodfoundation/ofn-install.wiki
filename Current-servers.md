@@ -141,13 +141,12 @@ Main contact: [Laurie Wayne](https://github.com/orgs/openfoodfoundation/people/l
 
 * URL: https://openfoodnetwork.net/ 
 * Provider: Digital Ocean
-* CPU: 
-* CPU benchmark: `sysbench --test=cpu --cpu-max-prime=10000 run`
-* Memory: 
-* Operating System: 
+* CPU: 4
+* Memory: 8 GB
+* Operating System: Ubuntu 20.04
 * Monthly transfer: 
-* Image hosting: local
-* Backups: none
+* Image hosting: S3
+* Backups: S3
 * Email: Sendgrid
 * Payments: Stripe connect, Paypal
 
