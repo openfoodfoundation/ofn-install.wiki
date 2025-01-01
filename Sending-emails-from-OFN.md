@@ -1,8 +1,8 @@
 ## Requirements
 
-To properly configure OFN we need to be able to send emails from the application using an SMTP server. First, follow these steps below:
+To properly configure OFN we need to be able to send emails from the application using an SMTP server. You may have an existing SMTP service to use (eg [Google Workspace can be configured with SMTP](https://support.google.com/a/answer/176600?hl=en&fl=1&sjid=3875119389181586001-NC)). But for more advanced abilities like tracking email deliverability, a third party service is suggested:
 
-1. Create an account in an SMTP service provider like [SendGrid](https://sendgrid.com/), [Mandrill](https://mandrillapp.com), etc.
+1. Create an account in an SMTP service provider like [SendGrid](https://sendgrid.com/), [Mandrill](https://mandrillapp.com), etc. 
 2. Register your domain in the SMTP provider following its specific documentation
 
 ## Configuring mail settings automatically
