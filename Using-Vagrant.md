@@ -1,4 +1,13 @@
-Vagrant can be used for testing the provisioning and deployment processes locally. You will need a recent version of [Vagrant](https://www.vagrantup.com/docs/installation/) installed, as well as Ansible. Vagrant also requires a VM provider, and ours is set up to work with [Virtualbox](https://www.virtualbox.org/wiki/Downloads). Tested with Ansible 2.7, Vagrant 2.1.1 and Virtualbox 5.2.10.
+Vagrant can be used for testing the provisioning and deployment processes locally. You will need a recent version of [Vagrant](https://www.vagrantup.com/docs/installation/) installed, as well as Ansible. Vagrant also requires a VM provider, and ours is set up to work with [Virtualbox](https://www.virtualbox.org/wiki/Downloads).
+
+#### Tested versions
+
+|Ansible  |Ubuntu|Vagrant|Virtualbox| Dev OS    |comment|
+|-------  |------|-------|----------| ------    |-------|
+| 2.10.17 | 20   | 2.3.4 | 7.0.12   | Debian 12 | [Install Virtualbox](https://wiki.debian.org/VirtualBox) |
+| 2.7     | ?    | 2.1.1 | 5.2.10   | ?         |       |
+
+
 
 Vagrant will create a virtual Ubuntu server on your local machine that behaves like a real server. You can then use it to test Ansible playbooks and general sysadmin operations in a dev environment.
 
