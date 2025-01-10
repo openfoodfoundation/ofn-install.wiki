@@ -1,4 +1,7 @@
-In order to get the map in `/map` working you need to configure a Google Maps API key:
+
+In order to get the map in `/map` working you need to set up either:
+
+## Google Maps
 
 1. Create an account in https://console.developers.google.com
 2. Create a new project
@@ -16,3 +19,6 @@ In order to get the map in `/map` working you need to configure a Google Maps AP
 In the credentials section, Google will show an :warning: icon since by default there are no restrictions on the API key. This is a security issue since anybody could steal your API key from your JS code in the browser and make calls to Google possibly stealing your API calls quota.
 
 Unfortunately, the current restrictions model doesn't allow us to use the same key for Google Maps and geocoding. So we need to keep the key without restrictions.
+
+##  Open Street Maps
+See here for information https://github.com/openfoodfoundation/openfoodnetwork/issues/5542
