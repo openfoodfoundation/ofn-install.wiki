@@ -30,7 +30,7 @@
 * [[Sending emails from OFN]]
 * [[Email Deliverability]]
 * [[SSL certificates]]
-* [[Google Maps]]
+* [[Maps]]
 * [[File storage]]
 * [[Backups]]
 * [[Server monitoring]]
