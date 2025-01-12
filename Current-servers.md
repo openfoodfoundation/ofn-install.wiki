@@ -43,6 +43,7 @@ Main contact: [mkllnk](https://github.com/mkllnk/)
 * Backups: Amazon S3 (every 4 hours)
 * Email: Gmail (orders@openfoodnetwork.org.au)
 * Payments: Stripe
+* Maps: Google Maps
 * Additional services: Discover Regenerative API caching (see `/etc/nginx/sites-enabled/discover-api.conf`, eg [producers](https://api.regenerative.org.au/webhook/regen/producers))
 
 </details>
