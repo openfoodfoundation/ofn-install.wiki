@@ -126,7 +126,7 @@ Main contact: @Eugeni [info@katuma.org](mailto:info@katuma.org)
 * CPU: Intel(R) Atom(TM) CPU  C2750  @ 2.40GHz
 * CPU benchmark: `sysbench --test=cpu --cpu-max-prime=10000 run`
 * Memory: 2 GB
-* Operating System: Ubuntu 16.04.1 LTS
+* Operating System: Ubuntu 18.04.4 LTS
 * Monthly transfer: 
 * Image hosting: local
 * Backups: none
@@ -182,6 +182,28 @@ Main contact: [Konrad](https://github.com/drummer83)
 * Payments: Stripe, Paypal
 * Monitoring: Wormly
 * Other services: Bugsnag
+
+</details>
+
+
+
+#### Belgium
+<details><br>
+
+Main Contact: [dacook](https://github.com/dacook/) (temporary 2025)
+
+* URL: https://openfoodnetwork.be/
+* Provider: is*hosting
+* Location: Belgium
+* CPU: Xeon 3x2.90 GHz
+* Memory: 8 Gb
+* Disk: 40GB NVMe
+* Operating System: Ubuntu 20.04.6 LTS
+* Monthly transfer: Unmetered
+* Image hosting: Amazon S3 (login details unkown)
+* Backups: Amazon S3
+* Email: SendGrid
+* Payments: Stripe
 
 </details>
 
