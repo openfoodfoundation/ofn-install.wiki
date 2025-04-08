@@ -2,6 +2,8 @@
 These are the instances managed by the global team.
 Ordered by timezone, not considering seasonal adjustments. If there are multiple zones we guess the zone with the most users.
 
+Scroll down for more details on each server below. If you have access, New Relic also has a helpful up to date [list of hosts](https://one.eu.newrelic.com/infra/infrastructure/hosts?account=4028699&duration=1800000&state=9f750480-47ae-02d4-da50-8ac088117092).
+
 |Timezone| ID  | Address                             |
 |--------|-----|-------------------------------------|
 | UTC+12 | NZ  | https://openfoodnetwork.org.nz/ |
