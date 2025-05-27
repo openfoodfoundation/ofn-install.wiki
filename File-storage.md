@@ -48,6 +48,24 @@ It is necessary to setup a CORS configuration on the S3 buckets:
 * Click "Add/Edit CORS Configuration"
 * Add a configuration similar to this:
 
+In JSON format:
+```
+[
+    {
+        "AllowedHeaders": [
+            "Authorization"
+        ],
+        "AllowedMethods": [
+            "GET"
+        ],
+        "AllowedOrigins": [
+            "https://openfoodnetwork.org.uk"
+        ],
+        "MaxAgeSeconds": 3000
+    }
+]
+```
+In XML format:
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <CORSConfiguration xmlns="http://s3.amazonaws.com/doc/2006-03-01/">
