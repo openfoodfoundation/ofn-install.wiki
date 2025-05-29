@@ -9,6 +9,7 @@ Scroll down for more details on each server below. If you have access, New Relic
 | UTC+12 | NZ  | https://openfoodnetwork.org.nz/ |
 | UTC+10 | AU  | https://openfoodnetwork.org.au/ |
 | UTC+05:30| IN| https://openfoodnetwork.in/ |
+| UTC+02 | FI  | https://openfoodnetwork.fi          |
 | UTC+01 | DE  | https://openfoodnetwork.de          |
 | UTC+01 | BE  | https://openfoodnetwork.be      |
 | UTC+01 | FR  | https://coopcircuits.fr/        |
@@ -302,6 +303,25 @@ Main contact: ?
 * Operating System: Ubuntu 16.04.1 LTS (in [LXD](https://linuxcontainers.org/lxd/introduction/) container)
 
 </details>
+
+### Finland
+
+<details>
+
+#### Production
+
+Main Contact: [jarihu](https://github.com/jarihu/)
+
+##### Server name
+
+* URL: https://www.openfoodnetwork.fi
+* Provider: Hetzner
+* CPU: 4
+* Memory: 8GB
+* Operating System: Ubuntu 24.04
+
+</details>
+
 
 ### Template
 
