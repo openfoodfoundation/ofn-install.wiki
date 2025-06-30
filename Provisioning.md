@@ -31,12 +31,13 @@ Add `-vvvv` for greater debug output.
 
 ### Provisioning
 
-To provision you just need to run the following command (ensuring secrets are up to date):
+To provision you just need to run the following command:
 ```
-ansible-playbook playbooks/provision.yml --limit=<host> -e "@../ofn-secrets/<host>-prod/secrets.yml" --ask-vault-pass
+ansible-playbook playbooks/provision.yml --limit=<host> -e "@../ofn-secrets/<host>_prod/secrets.yml" --ask-vault-pass
 ```
 
-A more convenient way to include up-to-date secrets for one or many servers is the [fetch_secrets.yml playbook](/openfoodfoundation/ofn-install/wiki/Tips-for-core-sysadmins#ensure-up-to-date-secrets-when-provisioning).
+Ensuring secrets are up to date (see [[Configuration]] on how to build a new secrets file).
+If you are a member of the core dev team, you can use a more convenient way to include up-to-date secrets, see [fetch_secrets.yml playbook](/openfoodfoundation/ofn-install/wiki/Tips-for-core-sysadmins#ensure-up-to-date-secrets-when-provisioning).
 
 #### Server groups
 
