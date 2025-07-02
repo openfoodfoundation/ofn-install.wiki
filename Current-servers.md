@@ -47,7 +47,10 @@ Main contact: [mkllnk](https://github.com/mkllnk/)
 * Email: Gmail (orders@openfoodnetwork.org.au)
 * Payments: Stripe
 * Maps: Google Maps
-* Additional services: Discover Regenerative API caching (see `/etc/nginx/sites-enabled/discover-api.conf`, eg [producers](https://api.regenerative.org.au/webhook/regen/producers))
+* Additional services: 
+   1. Discover Regenerative API caching (see `/etc/nginx/sites-enabled/discover-api.conf`, eg [producers](https://api.regenerative.org.au/webhook/regen/producers))
+   2. `10  0 10   *   *   /home/openfoodnetwork/create-montly-csv.sh`
+   3. `*/15 * *   *   *   /home/openfoodnetwork/order_cycle_producer_csv.sh`
 
 </details>
 
