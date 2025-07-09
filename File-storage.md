@@ -3,6 +3,8 @@ We suggest to use [Amazon S3](http://aws.amazon.com/s3/). A couple of reasons ar
 * S3 is cheaper (cost per storage, and also for data transfer) than hosting the images on a VPS.
 * Hosting the images on S3 reduces the number of requests the web server has to handle, increasing its overall responsiveness.
 
+This is configured in ofn-install with `s3_*` variables.
+
 Follow these steps to set this up:
 
 ## Users and policies
