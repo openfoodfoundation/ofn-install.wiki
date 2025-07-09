@@ -121,23 +121,22 @@ Main contact: [François Turbelin ](https://github.com/orgs/openfoodfoundation/p
 
 </details>
 
-#### Katuma
+#### Katuma (aka es_prod)
 
 <details><br>
 
 Main contact: @Eugeni [info@katuma.org](mailto:info@katuma.org)
 
 * URL: https://app.katuma.org/
-* Provider: Scaleway
-* CPU: Intel(R) Atom(TM) CPU  C2750  @ 2.40GHz
-* CPU benchmark: `sysbench --test=cpu --cpu-max-prime=10000 run`
-* Memory: 2 GB
-* Operating System: Ubuntu 18.04.4 LTS
+* Provider:
+* CPU: 4
+* Memory: 7.57G
+* Operating System: Ubuntu 24.04.2 LTS (GNU/Linux 6.8.0-62-generic x86_64)
 * Monthly transfer: 
 * Image hosting: local
-* Backups: none
-* Email: Mandrill
-* Payments: which payment gateways do you use? none. People only by cash for now.
+* Backups: Amazon S3 katuma-production-backups
+* Email: Postmarkapp
+* Payments: Stripe
 
 </details>
 
