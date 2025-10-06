@@ -3,11 +3,11 @@ For a step-by-step checklist see the issue template: https://github.com/openfood
 
 Note that it is more efficient to migrate without provisioning with the temporary subdomain, but a process for that hasn't been recorded.
 
-### Setting up the new server
+## Setting up the new server
 
 Check all the requirements for server (for example system specs, and are any other services running on it?)
 
-Get a new server. Create a uniqe subdomain for it, eg. `prod2.openfoodnetwork.com`. The DNS will take a while to propagate, but you can start with just the new IP address.
+Get a new server. Create a temporary subdomain for it, eg. `prod2.openfoodnetwork.com`. The DNS will take a while to propagate, but you can start with just the new IP address.
 
 Add a new entry in your copy of ofn-install in the `/inventory/hosts` file, and a new directory in `/inventory/host_vars/` for the new server.
 
@@ -40,6 +40,8 @@ Before provisioning, run the `letsencrypt_proxy.yml` playbook on the _current_ p
 
 ```
 ansible-playbook playbooks/letsencrypt_proxy.yml -l x_prod -e "proxy_target=prod2.openfoodnetwork.com"
+OR 
+ansible-playbook playbooks/letsencrypt_proxy.yml -l x_prod -e "proxy_target=146.190.252.221"
 ```
 
 The above hack (and the earlier config steps) should ensure the _new_ server can successfully create a Letsencrypt certificate during provisioning that will be valid for any of the listed subdomains.
@@ -60,11 +62,13 @@ For db_transfer:
 `ofn-admin@x-prod2: ssh-keygen -t ed25519 && cat ~/.ssh/id_ed25519.pub`
 `ofn-admin@x-prod: vim .ssh/authorized_keys`
 
-For transfer_assets:
+For transfer_assets (only necessary if product images are stored locally instead of s3):
 `openfoodnetwork@x-prod2: ssh-keygen -t ed25519 && cat ~/.ssh/id_ed25519.pub`
 `openfoodnetwork@x-prod: vim .ssh/authorized_keys`
 
 You might need to manually ssh first to ensure it's added to known_hosts
+
+TODO: consider moving transfer_assets to a shell script. Use ofn-install user for simplicity.
 
 ### Custom assets
 
@@ -87,13 +91,10 @@ It's important to copy the sidekiq redis DB. But keep sidekiq offline for now, t
 ```
 # old server: this file will be dumped when redis-jobs is stopped.
 ofn-admin@ca-prod:~$ sudo systemctl stop redis-jobs
-ofn-admin@ca-prod:~$ sudo cp /var/lib/redis-jobs/dump.rdb ~/
-ofn-admin@ca-prod:~$ sudo chown ofn-admin: ~/dump.rdb
+ofn-admin@ca-prod:~$ sudo cp /var/lib/redis-jobs/dump.rdb ~/ && sudo chown ofn-admin: ~/dump.rdb
 # new server: 
 ofn-admin@ca-prod2:~$ sudo systemctl stop redis-jobs
-ofn-admin@ca-prod2:~$ rsync openfoodnetwork.com:dump.rdb ~/
-ofn-admin@ca-prod2:~$ sudo cp ~/dump.rdb /var/lib/redis-jobs/
-ofn-admin@ca-prod2:~$ sudo systemctl start redis-jobs
+ofn-admin@ca-prod2:~$ rsync openfoodnetwork.org.au:dump.rdb ~/ && sudo cp ~/dump.rdb /var/lib/redis-jobs/ && sudo systemctl start redis-jobs
 ```
 When redis starts, it will automatically load this file.
 

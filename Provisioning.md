@@ -31,9 +31,9 @@ Add `-vvvv` for greater debug output.
 
 ### Provisioning
 
-To provision you just need to run the following command:
+To provision you just need to run the following command (this will automatically load secrets from the host_vars subfolder):
 ```
-ansible-playbook playbooks/provision.yml --limit=<host> -e "@../ofn-secrets/<host>_prod/secrets.yml" --ask-vault-pass
+ansible-playbook playbooks/provision.yml --limit=<host>
 ```
 
 Ensuring secrets are up to date (see [[Configuration]] on how to build a new secrets file).
