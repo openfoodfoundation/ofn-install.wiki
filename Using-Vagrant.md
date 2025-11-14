@@ -5,6 +5,7 @@ Vagrant can be used for testing the provisioning and deployment processes locall
 |Ansible  |Ubuntu|Vagrant|Virtualbox| Dev OS    |comment|
 |-------  |------|-------|----------| ------    |-------|
 | 2.10.17 | 20   | 2.3.4 | 7.0.12   | Debian 12 | [Install Virtualbox](https://wiki.debian.org/VirtualBox) |
+| 2.15.13 | 24   | 2.4.9 | 7.1.14   | Mint 21.3 (Based on Ubuntu 22.04) | [Install Virtualbox](https://itsfoss.gitlab.io/post/how-to-install-virtualbox-70-on-linux-mint-22-21-or-20/) |
 | 2.7     | ?    | 2.1.1 | 5.2.10   | ?         |       |
 
 
