@@ -17,10 +17,8 @@ You should see a backup file in your S3 bucket now.
 
 #### Alternative to AWS S3 storage
 
-It is actually possible to use an alternative to AWS S3 to backup the database, as long as the new provide is S3-compatible.
-Then you will need to provide specific variables for the `db2fog` configuration.
-
-The variables are:
+It is actually possible to use an alternative to AWS S3 to backup the database, as long as the new provider is compatible with S3 API.
+You will just need to provide these specific variables for the `db2fog` configuration:
 - S3_BACKUPS_HOST
 - S3_BACKUPS_ACCESS_KEY
 - S3_BACKUPS_SECRET
