@@ -15,6 +15,20 @@ bundle exec rake db2fog:backup RAILS_ENV=production
 You should see a backup file in your S3 bucket now.
 
 
+#### Alternative to AWS S3 storage
+
+It is actually possible to use an alternative to AWS S3 to backup the database, as long as the new provide is S3-compatible.
+Then you will need to provide specific variables for the `db2fog` configuration.
+
+The variables are:
+- S3_BACKUPS_HOST
+- S3_BACKUPS_ACCESS_KEY
+- S3_BACKUPS_SECRET
+- S3_BACKUPS_BUCKET
+- S3_BACKUPS_SCHEME
+
+Once these variables provided, it will worked directly.
+
 #### Known errors
 ```
 pg_dump: [archiver (db)] connection to database "openfoodnetwork" failed: fe_sendauth: no password supplied
