@@ -193,22 +193,25 @@ Main contact: [Konrad](https://github.com/drummer83)
 
 
 #### Belgium
+
 <details><br>
 
-Main Contact: [dacook](https://github.com/dacook/) (temporary 2025)
+Main Contact: [Francois](https://github.com/pacodelaluna)
 
 * URL: https://openfoodnetwork.be/
-* Provider: is*hosting
-* Location: Belgium
-* CPU: Xeon 3x2.90 GHz
+* Provider: OVH VPS
+* Location: Gravelines (France)
+* CPU: Intel Haswell 2GHz x4
 * Memory: 8 Gb
-* Disk: 40GB NVMe
-* Operating System: Ubuntu 20.04.6 LTS
+* Disk: 80GB NVMe
+* Operating System: Ubuntu 24.04.4 LTS
 * Monthly transfer: Unmetered
-* Image hosting: Amazon S3 (login details unkown)
-* Backups: Amazon S3
+* Image hosting: OVH Object Storage
+* Backups: OVH Object Storage
 * Email: SendGrid
 * Payments: Stripe
+* Monitoring: Bugsnag, DataDog
+* Other services: Matomo
 
 </details>
 
@@ -257,18 +260,21 @@ Note: Redis version [is pinned](https://github.com/openfoodfoundation/ofn-instal
 
 <details><br>
 
+Main Contact: [Francois](https://github.com/pacodelaluna)
+
 * URL: https://staging.coopcircuits.fr
-* Provider: OVH - VPS vps2020-essential-2-4-80
-* CPU: 2 x Intel(R) Core(TM) i5-7200U CPU @ 2.50GHz
-* CPU benchmark: total time: 10.0004s, event min: 1.06ms
-* Memory: 4GB
-* Operating System: Ubuntu 18.04
-* Monthly transfer: Not much
-* Image hosting: Local
-* Backups: None
-* Email: Sendgrid
+* Provider: OVH VPS
+* Location: Milano (Italia)
+* CPU: Intel Haswell 2GHz x4
+* Memory: 8 Gb
+* Disk: 80GB NVMe
+* Operating System: Ubuntu 24.04.4 LTS
+* Monthly transfer: Unmetered
+* Image hosting: OVH Object Storage
+* Backups: OVH Object Storage
+* Email: SendGrid
 * Payments: Stripe
-* Monitoring: Nginx and Rails logs
+* Monitoring: Nginx, Rails logs
 
 </details>
 
