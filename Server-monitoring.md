@@ -26,14 +26,17 @@ Alerts are set up for three infrastructure conditions:
 * Memory almost full - all hosts (90%)
 * Disk almost full - all hosts (90%)
 
+We have also tried HTTP checks with Synthetic Monitoring, but are currently limited to 500 checks/month on the Free tier, so can't meaningfully test for uptime with it.
+
 Notifications go to Slack channel `#devops-alerts`. You can also set up your email or mobile phone app to receive notifications.
 
+We currently use the Free tier.
 Our account has not-for-profit status through the Open Food Foundation in Australia.
 
-## Uptime Kuma
+## ~~Uptime Kuma~~
 
-Simple availability checker: https://kuma.openfoodnetwork.org.uk/status/global
+In the past we used Uptime Kuma to check availability, which was hosted on Cloudron.
 
-## Datadog
+## ~~Datadog~~
 
 We used Datadog for several years but it got too expensive because they charge per host and each country has its own server. So we switched to [New Relic](#new-relic).
