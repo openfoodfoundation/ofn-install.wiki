@@ -1,7 +1,7 @@
 ## Wormly
 
-[Wormly](https://www.wormly.com/) is used for basic monitoring to verify a site is alive.
-An account costs [AUD 25 per month](https://www.wormly.com/plans). That includes alerts via SMS when a server is down. Here are some examples of the Australian configuration:
+[Wormly](https://www.wormly.com/) is used for basic HTTP checks to verify that some sites are alive. 
+That includes alerts via SMS when a server is down. Here are some examples of the Australian configuration:
 
 - `https://openfoodnetwork.org.au` (check every 30 seconds, alert after 5 minutes)
   * Expected text: Food, unincorporated
@@ -15,6 +15,8 @@ An account costs [AUD 25 per month](https://www.wormly.com/plans). That includes
   * Expected HTTP response: 200 OK
 
 The different alert times are configured via alert groups. We have separate groups for delayed job and SSL/TLS certificates so that a dev doesn't freak out when a certificate will expire in 20 days. They then have time to fix the configuration.
+
+It appears that the Australian account has more room to make more checks if needed.
 
 ## New Relic
 
@@ -31,7 +33,13 @@ We have also tried HTTP checks with Synthetic Monitoring, but are currently limi
 Notifications go to Slack channel `#devops-alerts`. You can also set up your email or mobile phone app to receive notifications.
 
 We currently use the Free tier.
-Our account has not-for-profit status through the Open Food Foundation in Australia.
+
+### Non-profit entitlements
+Our account has not-for-profit status through the Open Food Foundation in Australia. But we currently don't make use of the non-profit entitlements of a Standard Plan. We can request pricing through this page: https://newrelic.com/social-impact/signup.
+
+We considered what we could get for the included 10k checks/month, it would be enough to:
+* check 13 websites every hour, or 
+* 6 (core instance) websites every half-hour.
 
 ## ~~Uptime Kuma~~
 
