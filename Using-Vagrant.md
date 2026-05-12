@@ -24,7 +24,7 @@ You can then run a full setup, provision, and deploy of the virtual server with 
 ansible-playbook site.yml --limit vagrant
 ```
 
-This operation can take about 20 minutes! If everything was successful, you can then see the site at [[http://localhost:8080/]]. Be aware that the installation of a TLS certificate is skipped here, you can only test https connections on a live server.
+This operation can take about 20 minutes! If everything was successful, you can then see the site at [[https://localhost:4433/]]. Be aware that the installation of a TLS certificate is skipped here, you can only test https connections on a live server.
 
 With the server set up, it will then behave like an OFN production server, so you can test operations like deploying a specific release version to the server with the `deploy` playbook:
 
